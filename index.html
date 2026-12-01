@@ -1,0 +1,1115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HYSYS Simulation H&amp;MB Research Desk</title>
+  <style>
+    :root {
+      --bg: #f4f6f9;
+      --card: #ffffff;
+      --ink: #0f172a;
+      --muted: #475569;
+      --border: #cbd5e1;
+      --navy: #0f2942;
+      --accent: #0284c7;
+      --accent-dark: #0369a1;
+      --pass-bg: #dcfce7;
+      --pass-ink: #166534;
+      --warn-bg: #fef3c7;
+      --warn-ink: #92400e;
+      --crit-bg: #fee2e2;
+      --crit-ink: #991b1b;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.45;
+    }
+    header {
+      background: linear-gradient(135deg, #0b1f33 0%, #163a5f 100%);
+      color: #fff;
+      padding: 18px 24px;
+      border-bottom: 3px solid var(--accent);
+    }
+    .header-inner {
+      max-width: 1380px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    header h1 { margin: 0; font-size: 1.35rem; letter-spacing: -0.01em; }
+    header p { margin: 4px 0 0; font-size: 0.86rem; color: #cbd5e1; }
+    .badges { display: flex; gap: 8px; flex-wrap: wrap; }
+    .badge {
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(255,255,255,0.14);
+      border: 1px solid rgba(255,255,255,0.25);
+      color: #e2e8f0;
+    }
+    .badge.green { background: rgba(34,197,94,0.22); border-color: #4ade80; color: #dcfce7; }
+    main { max-width: 1380px; margin: 18px auto 48px; padding: 0 20px; }
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 16px;
+      margin-bottom: 16px;
+      box-shadow: 0 1px 2px rgba(15,23,42,0.04);
+    }
+    .btn-group { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    button {
+      cursor: pointer;
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--ink);
+      font-weight: 600;
+      font-size: 0.84rem;
+      padding: 8px 13px;
+      border-radius: 7px;
+      transition: all 0.15s ease;
+    }
+    button:hover:not(:disabled) { background: #f1f5f9; border-color: #94a3b8; }
+    button:disabled { opacity: 0.45; cursor: not-allowed; }
+    button.primary { background: var(--accent); color: #fff; border-color: var(--accent); }
+    button.primary:hover:not(:disabled) { background: var(--accent-dark); }
+    button.success { background: #15803d; color: #fff; border-color: #15803d; }
+    button.success:hover:not(:disabled) { background: #166534; }
+    button.dark { background: var(--navy); color: #fff; border-color: var(--navy); }
+    button.dark:hover:not(:disabled) { background: #1e3a5f; }
+    .folder-status { font-size: 0.8rem; color: var(--muted); }
+    .drop-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 14px;
+      margin-bottom: 16px;
+    }
+    .dropzone {
+      background: var(--card);
+      border: 2px dashed #94a3b8;
+      border-radius: 10px;
+      padding: 18px;
+      text-align: center;
+      transition: all 0.15s ease;
+      cursor: pointer;
+      position: relative;
+    }
+    .dropzone:hover, .dropzone.dragover { border-color: var(--accent); background: #f0f9ff; }
+    .dropzone.loaded { border-style: solid; border-color: #16a34a; background: #f0fdf4; }
+    .dropzone.loaded.alt-viol { border-color: #dc2626; background: #fef2f2; }
+    .dropzone h3 { margin: 0 0 4px; font-size: 0.98rem; }
+    .dropzone p { margin: 0; font-size: 0.82rem; color: var(--muted); }
+    .pin-tag {
+      display: inline-block;
+      margin-top: 8px;
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 6px;
+      background: #e2e8f0;
+      color: #334155;
+    }
+    .alert-banner {
+      padding: 14px 18px;
+      border-radius: 10px;
+      margin-bottom: 16px;
+      border-left: 5px solid var(--accent);
+      background: #e0f2fe;
+      color: #0c4a6e;
+      font-size: 0.9rem;
+    }
+    .alert-banner.pass { background: var(--pass-bg); border-left-color: #16a34a; color: var(--pass-ink); }
+    .alert-banner.crit { background: var(--crit-bg); border-left-color: #dc2626; color: var(--crit-ink); }
+    .tabs {
+      display: flex;
+      gap: 6px;
+      border-bottom: 2px solid var(--border);
+      margin-bottom: 14px;
+    }
+    .tab-btn {
+      border: none;
+      background: transparent;
+      padding: 10px 16px;
+      border-radius: 8px 8px 0 0;
+      font-size: 0.88rem;
+      color: var(--muted);
+      border-bottom: 3px solid transparent;
+      margin-bottom: -2px;
+    }
+    .tab-btn.active { color: var(--navy); border-bottom-color: var(--accent); background: #fff; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 16px;
+      margin-bottom: 16px;
+      box-shadow: 0 1px 2px rgba(15,23,42,0.04);
+    }
+    .card h2 { margin: 0 0 10px; font-size: 1.05rem; color: var(--navy); }
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(195px, 1fr));
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+    .kpi-box {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 11px 13px;
+    }
+    .kpi-box .label { font-size: 0.74rem; color: var(--muted); font-weight: 600; text-transform: uppercase; }
+    .kpi-box .val { font-size: 1.15rem; font-weight: 700; margin-top: 3px; font-variant-numeric: tabular-nums; }
+    .kpi-box .sub { font-size: 0.76rem; color: var(--muted); margin-top: 2px; }
+    .table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 8px; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.82rem; font-variant-numeric: tabular-nums; }
+    th, td { padding: 8px 10px; border-bottom: 1px solid #e2e8f0; text-align: left; white-space: nowrap; }
+    th { background: #f1f5f9; color: var(--navy); font-weight: 700; position: sticky; top: 0; }
+    tbody tr:hover { background: #f8fafc; }
+    .pill {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 0.74rem;
+      font-weight: 700;
+    }
+    .pill.PASS { background: var(--pass-bg); color: var(--pass-ink); }
+    .pill.WARNING { background: var(--warn-bg); color: var(--warn-ink); }
+    .pill.CRITICAL { background: var(--crit-bg); color: var(--crit-ink); }
+    .pill.NA { background: #e2e8f0; color: #475569; }
+    .hmb-controls { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 12px; }
+    select {
+      padding: 6px 10px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      font-size: 0.83rem;
+      background: #fff;
+    }
+    .sticky-col { position: sticky; left: 0; background: #fff; z-index: 1; border-right: 1px solid var(--border); }
+    th.sticky-col { background: #f1f5f9; z-index: 2; }
+    .hidden { display: none !important; }
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15,23,42,0.55);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 100;
+      padding: 16px;
+    }
+    .modal {
+      background: #fff;
+      border-radius: 12px;
+      max-width: 560px;
+      width: 100%;
+      padding: 20px 22px;
+      box-shadow: 0 20px 40px rgba(15,23,42,0.25);
+    }
+    .modal h3 { margin: 0 0 8px; color: var(--navy); }
+    .modal ul { background: #f8fafc; border: 1px solid var(--border); border-radius: 8px; padding: 10px 14px 10px 28px; font-size: 0.84rem; }
+    .modal-actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 16px; }
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #0f172a;
+      color: #fff;
+      padding: 10px 16px;
+      border-radius: 8px;
+      font-size: 0.85rem;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+      z-index: 200;
+    }
+    footer {
+      text-align: center;
+      font-size: 0.78rem;
+      color: var(--muted);
+      margin-top: 24px;
+    }
+    code { background: #f1f5f9; padding: 1px 5px; border-radius: 4px; font-size: 0.82em; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <div>
+        <h1>HYSYS Simulation H&amp;MB Research Desk</h1>
+        <p>Universal Aspen HYSYS Streams Report Parser, EPC 2-Phase (V/L) H&amp;MB Generator &amp; Design Criteria Auditor</p>
+      </div>
+      <div class="badges">
+        <span class="badge green">Zero API Key &middot; 100% Client-Side</span>
+        <span class="badge">Dynamic ^#(\d{3})-(.+)$ Screening</span>
+        <span class="badge">Reference Profile: MEA_CO2_Capture</span>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="toolbar">
+      <div class="btn-group">
+        <button id="btnSample" class="primary">&#129514; Load Reference Sample (Base + Alt)</button>
+        <button id="btnConnectDir">&#128193; Connect Local Workspace Folder</button>
+        <span id="folderStatus" class="folder-status">Storage: Browser Download Fallback</span>
+      </div>
+      <div class="btn-group">
+        <button id="btnSave" class="success" disabled>&#128190; Save Deliverables (Confirm First)</button>
+        <button id="btnCopyGemini" class="dark" disabled>&#128203; Copy Summary for Gemini Diagnosis</button>
+      </div>
+    </div>
+
+    <div class="drop-grid">
+      <div id="dropBase" class="dropzone">
+        <h3>1. Base Case HYSYS Streams Report (.csv)</h3>
+        <p>Drag &amp; drop CSV here or click to select</p>
+        <div id="baseMeta" class="pin-tag">Waiting for Base Case CSV...</div>
+        <input id="inputBase" type="file" accept=".csv,text/csv" class="hidden" />
+      </div>
+      <div id="dropAlt" class="dropzone">
+        <h3>2. Alternative Case HYSYS Streams Report (.csv)</h3>
+        <p>Optional: Drop Alt Case CSV to compare deltas &amp; audit criteria</p>
+        <div id="altMeta" class="pin-tag">Optional &mdash; Load Base first or both together</div>
+        <input id="inputAlt" type="file" accept=".csv,text/csv" class="hidden" />
+      </div>
+    </div>
+
+    <div id="statusBanner" class="alert-banner">
+      <strong>Ready:</strong> Click <strong>Load Reference Sample (Base + Alt)</strong> for instant MEA CO2 Capture demo, or drag &amp; drop any Aspen HYSYS Streams Report CSV above.
+    </div>
+
+    <div id="workspaceContent" class="hidden">
+      <div class="tabs">
+        <button class="tab-btn active" data-tab="tabAudit">Audit &amp; KPI Comparison</button>
+        <button class="tab-btn" data-tab="tabHmb">EPC 2-Phase (V/L) H&amp;MB Table</button>
+        <button class="tab-btn" data-tab="tabScreening">Dynamic Stream Screening Log</button>
+      </div>
+
+      <section id="tabAudit">
+        <div id="kpiCards" class="kpi-grid"></div>
+        <div class="card">
+          <h2>1. Key Process KPIs &amp; Auxiliary Equipment Duties</h2>
+          <div class="table-wrap"><table id="tblKpi"></table></div>
+        </div>
+        <div class="card">
+          <h2>2. Design Criteria (DC-01&ndash;DC-05) &amp; Process Integrity (CHK-01&ndash;CHK-06) Audit</h2>
+          <div class="table-wrap"><table id="tblAudit"></table></div>
+        </div>
+      </section>
+
+      <section id="tabHmb" class="hidden">
+        <div class="card">
+          <h2>EPC-Standard 2-Phase (Vapor / Liquid) H&amp;MB Deliverable</h2>
+          <div class="hmb-controls">
+            <label>Case:
+              <select id="selHmbCase">
+                <option value="base">Base Case</option>
+                <option value="alt">Alt Case</option>
+              </select>
+            </label>
+            <label>Section:
+              <select id="selHmbSection">
+                <option value="ALL">All Sections</option>
+                <option value="UNIT OPERATIONS">Unit Operations</option>
+                <option value="CONDITIONS">Conditions (8)</option>
+                <option value="PROPERTIES">Properties (13)</option>
+                <option value="COMPOSITION">Composition (Overall 10-digit)</option>
+                <option value="ACID GAS PERFORMANCE">Acid Gas Performance</option>
+              </select>
+            </label>
+            <label>Phase:
+              <select id="selHmbPhase">
+                <option value="ALL">All Phases (Overall / Vapor / Liquid)</option>
+                <option value="Overall">Overall Only</option>
+                <option value="Vapor">Vapor Only</option>
+                <option value="Liquid">Liquid Only</option>
+              </select>
+            </label>
+          </div>
+          <div class="table-wrap" style="max-height: 560px;"><table id="tblHmb"></table></div>
+        </div>
+      </section>
+
+      <section id="tabScreening" class="hidden">
+        <div class="card">
+          <h2>Dynamic Stream Screening Audit (<code>^#(\d{3})-(.+)$</code>)</h2>
+          <p style="font-size:0.84rem;color:var(--muted);margin-top:0;">
+            Streams are discovered dynamically from <code>Material Stream: &lt;Name&gt;, Fluid Package:</code> blocks at runtime with zero hardcoded stream lists. Both <code>Aqueous Phase</code> and <code>Liquid Phase</code> map into the single EPC <code>Liquid</code> phase.
+          </p>
+          <div class="table-wrap"><table id="tblScreen"></table></div>
+        </div>
+      </section>
+    </div>
+
+    <footer>
+      HYSYS Simulation H&amp;MB Research Desk &middot; Zero-API-Key Client-Side Dashboard &middot;
+      <a href="https://github.com/mkhwang87/hysys-hmb-research-desk" target="_blank" rel="noopener">GitHub Repository</a>
+    </footer>
+  </main>
+
+  <div id="confirmModal" class="modal-backdrop hidden">
+    <div class="modal">
+      <h3>&#9888;&#65039; Confirm-Before-Act: Save Deliverables</h3>
+      <p id="modalDesc" style="font-size:0.86rem;color:var(--muted);margin:0 0 10px;"></p>
+      <ul id="modalFileList"></ul>
+      <div class="modal-actions">
+        <button id="btnCancelSave">Cancel</button>
+        <button id="btnConfirmSave" class="success">Confirm &amp; Write Files</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+
+  <script>
+    const STREAM_HEADER_RE = /^Material Stream:\s*([^,]+),\s*Fluid Package:(.*)$/;
+    const NUMBERED_STREAM_RE = /^#(\d{3})-(.+)$/;
+
+    const EPC_CONDITIONS = [
+      ["Vapour / Phase Fraction", "Vapour / Phase Fraction", "mol frac"],
+      ["Temperature: (C)", "Temperature", "C"],
+      ["Pressure: (kPa)", "Pressure", "kPa"],
+      ["Molar Flow (kgmole/h)", "Molar Flow", "kgmole/h"],
+      ["Mass Flow (kg/h)", "Mass Flow", "kg/h"],
+      ["Std Ideal Liq Vol Flow (m3/h)", "Std Ideal Liq Vol Flow", "m3/h"],
+      ["Molar Enthalpy (kJ/kgmole)", "Molar Enthalpy", "kJ/kgmole"],
+      ["Heat Flow (kJ/h)", "Heat Flow", "kJ/h"],
+    ];
+
+    const EPC_PROPERTIES = [
+      ["Molecular Weight", "Molecular Weight", "kg/kgmole"],
+      ["Mass Density (kg/m3)", "Mass Density", "kg/m3"],
+      ["Act. Volume Flow (m3/h)", "Act. Volume Flow", "m3/h"],
+      ["Mass Enthalpy (kJ/kg)", "Mass Enthalpy", "kJ/kg"],
+      ["Mass Heat Capacity (kJ/kg-C)", "Mass Heat Capacity", "kJ/kg-C"],
+      ["CO2 Loading", "CO2 Loading", "mol/mol"],
+      ["Phase Fraction [Act. Vol. Basis]", "Phase Fraction [Act. Vol. Basis]", "vol frac"],
+      ["Std. Gas Flow (STD_m3/h)", "Std. Gas Flow", "STD_m3/h"],
+      ["Z Factor", "Z Factor", "-"],
+      ["Cp/Cv", "Cp/Cv", "-"],
+      ["Surface Tension (dyne/cm)", "Surface Tension", "dyne/cm"],
+      ["Thermal Conductivity (W/m-K)", "Thermal Conductivity", "W/m-K"],
+      ["Viscosity (cP)", "Viscosity", "cP"],
+    ];
+
+    const ACID_GAS_KEYS = [
+      ["Amine Strength (wt %)", "wt%"],
+      ["CO2 Loading", "mol/mol"],
+      ["CO2 Composition (Mole %)", "mol%"],
+    ];
+
+    // Mirrors project/equipment_design_limits.csv (profile: MEA_CO2_Capture)
+    const DESIGN_RULES = [
+      { rule_id: "DC-01", category: "Design Criteria", criterion_name: "MEA Thermal Degradation Limit", target_streams: "#008-Hot Lean Solvent", parameter: "Temperature", operator: "<=", limit: 120.0, unit: "C", severity: "CRITICAL" },
+      { rule_id: "DC-02", category: "Design Criteria", criterion_name: "LP Steam Utility Pinch", target_streams: "#008-Hot Lean Solvent", parameter: "Temperature", operator: "<=", limit: 125.0, unit: "C", severity: "CRITICAL" },
+      { rule_id: "DC-03", category: "Design Criteria", criterion_name: "Cooling Water Utility Pinch", target_streams: "#007-CO2 Product;#015-Wash Water AbsIn;#002-Lean Solvent", parameter: "Temperature", operator: ">=", limit: 37.0, unit: "C", severity: "CRITICAL" },
+      { rule_id: "DC-04", category: "Design Criteria", criterion_name: "Stripper System Design Pressure", target_streams: "#005-Rich Solvent Pump Out;#006-Rich Solvent Stripin;#007-CO2 Product;#008-Hot Lean Solvent;#009-Warm Lean Solvent;#010-MEA Makeup;#011-Water Makeup;#012-Solvent Purge;#013-Lean Solvent Mixed;#014-Lean Solvent Pumped", parameter: "Pressure", operator: "<=", limit: 200.0, unit: "kPa", severity: "CRITICAL" },
+      { rule_id: "DC-05", category: "Design Criteria", criterion_name: "Clean Gas Atmospheric MEA Slip", target_streams: "#003-Clean Gas", parameter: "MEA_Slip", operator: "<=", limit: 3.0, unit: "ppmv", severity: "WARNING" },
+      { rule_id: "CHK-01", category: "Process Integrity", criterion_name: "Battery Limit Mass Balance Error", target_streams: "#001+#010+#011 vs #003+#007+#012", parameter: "Mass_Balance_Error", operator: "<=", limit: 0.5, unit: "%", severity: "CRITICAL" },
+      { rule_id: "CHK-02", category: "Process Integrity", criterion_name: "CO2 Product Dry Purity", target_streams: "#007-CO2 Product", parameter: "CO2_Dry_Mole_Pct", operator: ">=", limit: 98.0, unit: "mol%", severity: "WARNING" },
+      { rule_id: "CHK-03", category: "Process Integrity", criterion_name: "Lean/Rich Exchanger E-100 Min Approach", target_streams: "#008-#006;#009-#005", parameter: "Delta_T_Min", operator: ">=", limit: 10.0, unit: "C", severity: "WARNING" },
+      { rule_id: "CHK-04", category: "Process Integrity", criterion_name: "Lean Solvent Amine Concentration", target_streams: "#002-Lean Solvent", parameter: "Amine_Strength", operator: "<=", limit: 32.0, unit: "wt%", severity: "WARNING" },
+      { rule_id: "CHK-05", category: "Process Integrity", criterion_name: "Pump Suction Cavitation Margin", target_streams: "#004-Rich Solvent Abs Out;#013-Lean Solvent Mixed", parameter: "Molar_Vapour_Fraction", operator: "<=", limit: 0.001, unit: "mol_frac", severity: "WARNING" },
+      { rule_id: "CHK-06", category: "Process Integrity", criterion_name: "Stripper Feed Early Flashing", target_streams: "#006-Rich Solvent Stripin", parameter: "Molar_Vapour_Fraction", operator: "<=", limit: 0.05, unit: "mol_frac", severity: "WARNING" },
+    ];
+
+    const state = {
+      baseRaw: null, baseParsed: null, baseAudit: null,
+      altRaw: null, altParsed: null, altAudit: null,
+      dirHandle: null,
+    };
+
+    function parseCsvLine(line) {
+      const out = [];
+      let cur = "", inQ = false;
+      for (let i = 0; i < line.length; i++) {
+        const ch = line[i];
+        if (inQ) {
+          if (ch === '"' && line[i + 1] === '"') { cur += '"'; i++; }
+          else if (ch === '"') { inQ = false; }
+          else { cur += ch; }
+        } else {
+          if (ch === '"') { inQ = true; }
+          else if (ch === ",") { out.push(cur); cur = ""; }
+          else { cur += ch; }
+        }
+      }
+      out.push(cur);
+      return out;
+    }
+
+    function toFloat(v) {
+      if (v === undefined || v === null) return null;
+      const s = String(v).trim();
+      if (!s) return null;
+      const n = Number(s);
+      return Number.isFinite(n) ? n : null;
+    }
+
+    function parseHysysCsv(rawText, filename) {
+      const cleaned = rawText.replace(/^\uFEFF/, "");
+      const lines = cleaned.split(/\r?\n/);
+      const blocks = [];
+      let curName = null, curFp = "", curLines = [];
+
+      for (const line of lines) {
+        const m = line.match(STREAM_HEADER_RE);
+        if (m) {
+          if (curName !== null) blocks.push({ name: curName, fp: curFp, lines: curLines });
+          curName = m[1].trim();
+          curFp = m[2].trim();
+          curLines = [line];
+        } else if (curName !== null) {
+          curLines.push(line);
+        }
+      }
+      if (curName !== null) blocks.push({ name: curName, fp: curFp, lines: curLines });
+
+      const streams = {};
+      const allComponents = [];
+      const sections = new Set([
+        "CONDITIONS", "PROPERTIES", "COMPOSITION", "K VALUE", "FUGACITY",
+        "Streams Acid Gas Performance", "UNIT OPERATIONS", "UTILITIES", "PROCESS UTILITY"
+      ]);
+
+      for (const blk of blocks) {
+        const sdata = {
+          name: blk.name, fluid_package: blk.fp, conditions: {}, properties: {},
+          composition: {}, acid_gas: {}, unit_ops: { feed_to: "", product_from: "", logical: "" },
+          raw_liquid_phase_label: null
+        };
+        let section = null, phaseMap = {}, inOverallComp = false, compHdr = false;
+
+        for (let i = 1; i < blk.lines.length; i++) {
+          const row = parseCsvLine(blk.lines[i]);
+          if (!row.length || row.every(c => c.trim() === "")) continue;
+          const c0 = row[0].trim();
+
+          if (sections.has(c0)) {
+            section = c0; phaseMap = {}; inOverallComp = false; compHdr = false;
+            continue;
+          }
+
+          if (section === "CONDITIONS" || section === "PROPERTIES") {
+            if (c0 === "" && row.slice(1).some(c => c.trim() === "Overall")) {
+              phaseMap = {};
+              row.forEach((col, idx) => {
+                const cl = col.trim();
+                if (cl === "Overall") phaseMap[idx] = "Overall";
+                else if (cl === "Vapour Phase" || cl === "Vapor Phase") phaseMap[idx] = "Vapor";
+                else if (cl === "Aqueous Phase" || cl === "Liquid Phase") {
+                  phaseMap[idx] = "Liquid";
+                  if (!sdata.raw_liquid_phase_label) sdata.raw_liquid_phase_label = cl;
+                }
+              });
+              continue;
+            }
+            if (Object.keys(phaseMap).length > 0 && c0) {
+              const entry = { Overall: null, Vapor: null, Liquid: null };
+              for (const [idxStr, pname] of Object.entries(phaseMap)) {
+                const v = toFloat(row[Number(idxStr)]);
+                if (v !== null) entry[pname] = v;
+              }
+              (section === "CONDITIONS" ? sdata.conditions : sdata.properties)[c0] = entry;
+            }
+          } else if (section === "COMPOSITION") {
+            if (c0.startsWith("Overall Phase")) { inOverallComp = true; compHdr = false; }
+            else if (["Vapour Phase", "Vapor Phase", "Aqueous Phase", "Liquid Phase", "Heavy Liquid"].includes(c0)) { inOverallComp = false; }
+            else if (inOverallComp) {
+              if (c0 === "COMPONENTS") { compHdr = true; }
+              else if (compHdr && c0 && row.length >= 5) {
+                sdata.composition[c0] = {
+                  molar_flow: toFloat(row[1]), mole_frac: toFloat(row[2]),
+                  mass_flow: toFloat(row[3]), mass_frac: toFloat(row[4]),
+                };
+                if (c0 !== "Total" && !allComponents.includes(c0)) allComponents.push(c0);
+              }
+            }
+          } else if (section === "Streams Acid Gas Performance") {
+            for (const cell of row) {
+              const m = cell.trim().match(/^(.+?)\s+([-+]?\d+(?:\.\d+)?(?:[eE][-+]?\d+)?)$/);
+              if (m) sdata.acid_gas[m[1].trim()] = Number(m[2]);
+            }
+          } else if (section === "UNIT OPERATIONS" && c0 !== "FEED TO") {
+            sdata.unit_ops.feed_to = (row[0] || "").trim();
+            sdata.unit_ops.product_from = (row[1] || "").trim();
+            sdata.unit_ops.logical = (row[2] || "").trim();
+          }
+        }
+        streams[blk.name] = sdata;
+      }
+
+      const allNames = Object.keys(streams);
+      const screened = allNames
+        .filter(n => NUMBERED_STREAM_RE.test(n))
+        .sort((a, b) => parseInt(a.match(NUMBERED_STREAM_RE)[1], 10) - parseInt(b.match(NUMBERED_STREAM_RE)[1], 10));
+      const excluded = allNames.filter(n => !NUMBERED_STREAM_RE.test(n));
+
+      return {
+        source_file: filename,
+        total_streams: allNames.length,
+        screened_names: screened,
+        excluded_names: excluded,
+        components: allComponents,
+        streams
+      };
+    }
+
+    function findStream(streams, token) {
+      const tok = token.trim();
+      if (streams[tok]) return tok;
+      return Object.keys(streams).find(n => n.startsWith(tok)) || null;
+    }
+
+    function cmpOp(v, op, lim) {
+      if (op === "<=") return v <= lim + 1e-12;
+      if (op === ">=") return v >= lim - 1e-12;
+      if (op === "<") return v < lim;
+      if (op === ">") return v > lim;
+      return false;
+    }
+
+    function computeKpis(parsed) {
+      const s = parsed.streams, k = {};
+      const inK = ["#001-Flue Gas", "#010-MEA Makeup", "#011-Water Makeup"];
+      const outK = ["#003-Clean Gas", "#007-CO2 Product", "#012-Solvent Purge"];
+      if ([...inK, ...outK].every(x => s[x] && s[x].composition.Total)) {
+        const mIn = inK.reduce((a, x) => a + s[x].composition.Total.mass_flow, 0);
+        const mOut = outK.reduce((a, x) => a + s[x].composition.Total.mass_flow, 0);
+        k.mass_balance = { in_kgh: mIn, out_kgh: mOut, error_pct: mIn ? Math.abs(mIn - mOut) / mIn * 100 : 0 };
+      }
+      if (s["#001-Flue Gas"] && s["#003-Clean Gas"]) {
+        const cIn = s["#001-Flue Gas"].composition.CO2?.mass_flow;
+        const cOut = s["#003-Clean Gas"].composition.CO2?.mass_flow;
+        if (cIn && cOut !== null && cOut !== undefined) k.co2_capture_rate_pct = (1 - cOut / cIn) * 100;
+      }
+      if (s["#007-CO2 Product"]) {
+        const c7 = s["#007-CO2 Product"].composition;
+        const co2m = c7.CO2?.molar_flow, h2om = c7.H2O?.molar_flow || 0, totm = c7.Total?.molar_flow;
+        if (co2m !== null && totm) {
+          k.co2_purity_wet_mol_pct = co2m / totm * 100;
+          if (totm - h2om > 0) k.co2_purity_dry_mol_pct = co2m / (totm - h2om) * 100;
+        }
+      }
+      if (s["#003-Clean Gas"]) {
+        const c3 = s["#003-Clean Gas"].composition;
+        const meaM = c3.MEAmine?.molar_flow, totM = c3.Total?.molar_flow;
+        if (meaM !== null && totM) {
+          k.mea_slip_ppmv = (meaM / totM) * 1e6;
+          k.mea_slip_kgh = c3.MEAmine?.mass_flow;
+        }
+      }
+      if (s["#015-Wash Water AbsIn"]?.composition.Total) {
+        k.wash_water_kgh = s["#015-Wash Water AbsIn"].composition.Total.mass_flow;
+      }
+      if (s["Boilup @COL2"] && s["Bottom1 @COL2"] && s["To Reboiler @COL2"]) {
+        const hb = s["Boilup @COL2"].conditions["Heat Flow (kJ/h)"]?.Overall;
+        const hbot = s["Bottom1 @COL2"].conditions["Heat Flow (kJ/h)"]?.Overall;
+        const hin = s["To Reboiler @COL2"].conditions["Heat Flow (kJ/h)"]?.Overall;
+        if (hb !== null && hbot !== null && hin !== null) k.reboiler_duty_mw = (hb + hbot - hin) / 3.6e6;
+      }
+      if (s["#014-Lean Solvent Pumped"] && s["To RCY"]) {
+        const h14 = s["#014-Lean Solvent Pumped"].conditions["Heat Flow (kJ/h)"]?.Overall;
+        const hrcy = s["To RCY"].conditions["Heat Flow (kJ/h)"]?.Overall;
+        if (h14 !== null && hrcy !== null) k.lean_cooler_duty_mw = (h14 - hrcy) / 3.6e6;
+      }
+      if (s["#008-Hot Lean Solvent"] && s["#009-Warm Lean Solvent"] && s["#005-Rich Solvent Pump Out"] && s["#006-Rich Solvent Stripin"]) {
+        k.e100_duty_mw = (s["#008-Hot Lean Solvent"].conditions["Heat Flow (kJ/h)"].Overall - s["#009-Warm Lean Solvent"].conditions["Heat Flow (kJ/h)"].Overall) / 3.6e6;
+        k.e100_dt_hot_c = s["#008-Hot Lean Solvent"].conditions["Temperature: (C)"].Overall - s["#006-Rich Solvent Stripin"].conditions["Temperature: (C)"].Overall;
+        k.e100_dt_cold_c = s["#009-Warm Lean Solvent"].conditions["Temperature: (C)"].Overall - s["#005-Rich Solvent Pump Out"].conditions["Temperature: (C)"].Overall;
+        k.e100_dt_min_c = Math.min(k.e100_dt_hot_c, k.e100_dt_cold_c);
+      }
+      if (s["#004-Rich Solvent Abs Out"]) {
+        const av = s["#004-Rich Solvent Abs Out"].properties["Phase Fraction [Act. Vol. Basis]"]?.Overall;
+        if (av !== null && av !== undefined) k.pump_004_act_vol_gas_pct = av * 100;
+      }
+      return k;
+    }
+
+    function auditCase(parsed) {
+      const s = parsed.streams, kpis = computeKpis(parsed), findings = [];
+      for (const r of DESIGN_RULES) {
+        const meas = [];
+        let note = "";
+        if (["Temperature", "Pressure", "Molar_Vapour_Fraction", "Amine_Strength"].includes(r.parameter)) {
+          for (const tok of r.target_streams.split(";")) {
+            const sn = findStream(s, tok);
+            if (!sn) continue;
+            let v = null;
+            if (r.parameter === "Temperature") v = s[sn].conditions["Temperature: (C)"]?.Overall;
+            else if (r.parameter === "Pressure") v = s[sn].conditions["Pressure: (kPa)"]?.Overall;
+            else if (r.parameter === "Molar_Vapour_Fraction") {
+              v = s[sn].conditions["Vapour / Phase Fraction"]?.Overall;
+              if (sn === "#004-Rich Solvent Abs Out" && kpis.pump_004_act_vol_gas_pct !== undefined) {
+                note = `#004 trace dissolved gas Act. Vol = ${kpis.pump_004_act_vol_gas_pct.toFixed(2)}% (informational)`;
+              }
+            } else v = s[sn].acid_gas["Amine Strength (wt %)"];
+            if (v !== null && v !== undefined) meas.push([sn, v]);
+          }
+        } else if (r.parameter === "MEA_Slip" && kpis.mea_slip_ppmv !== undefined) {
+          meas.push(["#003-Clean Gas", kpis.mea_slip_ppmv]);
+          note = `${(kpis.mea_slip_kgh || 0).toFixed(2)} kg/h`;
+        } else if (r.parameter === "Mass_Balance_Error" && kpis.mass_balance) {
+          meas.push(["Plant Battery Limit", kpis.mass_balance.error_pct]);
+          note = `In ${kpis.mass_balance.in_kgh.toLocaleString(undefined,{maximumFractionDigits:2})} vs Out ${kpis.mass_balance.out_kgh.toLocaleString(undefined,{maximumFractionDigits:2})} kg/h`;
+        } else if (r.parameter === "CO2_Dry_Mole_Pct" && kpis.co2_purity_dry_mol_pct !== undefined) {
+          meas.push(["#007-CO2 Product", kpis.co2_purity_dry_mol_pct]);
+          note = `Wet ${(kpis.co2_purity_wet_mol_pct || 0).toFixed(2)} mol%`;
+        } else if (r.parameter === "Delta_T_Min" && kpis.e100_dt_min_c !== undefined) {
+          meas.push(["Hot(#008-#006)", kpis.e100_dt_hot_c], ["Cold(#009-#005)", kpis.e100_dt_cold_c]);
+        }
+
+        if (!meas.length) {
+          findings.push({ ...r, status: "N/A", limitStr: `${r.operator} ${r.limit} ${r.unit}`, measured: "Target stream(s) absent", note });
+          continue;
+        }
+        const viol = meas.filter(([, v]) => !cmpOp(v, r.operator, r.limit));
+        const passed = viol.length === 0;
+        let mstr = "";
+        if (meas.length === 1) {
+          const v0 = meas[0][1];
+          mstr = r.parameter === "Mass_Balance_Error" ? `${v0.toFixed(7)} %`
+               : r.parameter === "Molar_Vapour_Fraction" ? v0.toFixed(4)
+               : `${v0.toFixed(2)} ${r.unit}`;
+        } else if (r.parameter === "Pressure") {
+          const vals = meas.map(x => x[1]);
+          mstr = `${Math.min(...vals).toFixed(1)} - ${Math.max(...vals).toFixed(1)} ${r.unit}`;
+        } else if (r.parameter === "Delta_T_Min") {
+          mstr = meas.map(([sn, v]) => `${sn}: ${v.toFixed(2)} ${r.unit}`).join("; ");
+        } else if (r.parameter === "Molar_Vapour_Fraction") {
+          mstr = meas.map(([sn, v]) => `${sn.split("-")[0]}: ${v.toFixed(4)}`).join("; ");
+        } else {
+          mstr = meas.map(([sn, v]) => `${sn.split("-")[0]}: ${v.toFixed(2)} ${r.unit}`).join("; ");
+        }
+
+        if (r.rule_id === "DC-01" && !passed) note = `Exceeds limit by +${(meas[0][1] - r.limit).toFixed(1)} C`;
+        else if (r.rule_id === "DC-02") note = `LP Steam dT = ${(135.0 - meas[0][1]).toFixed(1)} C (min 10.0 C)`;
+        else if (r.rule_id === "DC-03") note = `Min CW dT = ${(Math.min(...meas.map(x => x[1])) - 32.0).toFixed(2)} C (min 5.0 C)`;
+        else if (r.rule_id === "DC-04" && !passed) note = `${viol.length}/${meas.length} streams exceed ${r.limit.toFixed(1)} ${r.unit} MAWP`;
+
+        findings.push({
+          ...r, status: passed ? "PASS" : r.severity,
+          limitStr: `${r.operator} ${r.limit} ${r.unit}`, measured: mstr, note
+        });
+      }
+
+      const dcV = findings.filter(f => f.category === "Design Criteria" && f.status !== "PASS" && f.status !== "N/A").length;
+      const critV = findings.filter(f => f.status === "CRITICAL").length;
+      const warnV = findings.filter(f => f.status === "WARNING").length;
+      return {
+        source_file: parsed.source_file, total_streams: parsed.total_streams,
+        screened_count: parsed.screened_names.length, excluded_count: parsed.excluded_names.length,
+        components: parsed.components, kpis, findings,
+        design_criteria_violations: dcV, critical_count: critV, warning_count: warnV
+      };
+    }
+
+    function fmtNum(v, sig = 6) {
+      if (v === null || v === undefined) return "";
+      if (v === 0) return "0";
+      return Number(v.toPrecision(sig)).toString();
+    }
+
+    function buildHmbRows(parsed) {
+      const sc = parsed.screened_names, st = parsed.streams, rows = [];
+      rows.push(["UNIT OPERATIONS", "Feed To", "-", "-", ...sc.map(s => st[s].unit_ops.feed_to)]);
+      rows.push(["UNIT OPERATIONS", "Product From", "-", "-", ...sc.map(s => st[s].unit_ops.product_from)]);
+      rows.push(["UNIT OPERATIONS", "Raw Liquid Header", "Liquid", "-", ...sc.map(s => st[s].raw_liquid_phase_label || "")]);
+      for (const [sec, specs, bucket] of [["CONDITIONS", EPC_CONDITIONS, "conditions"], ["PROPERTIES", EPC_PROPERTIES, "properties"]]) {
+        for (const [rk, lbl, u] of specs) {
+          for (const ph of ["Overall", "Vapor", "Liquid"]) {
+            rows.push([sec, lbl, ph, u, ...sc.map(s => fmtNum(st[s][bucket][rk]?.[ph], 6))]);
+          }
+        }
+      }
+      for (const [fk, fl, u] of [["molar_flow", "Molar Flow", "kgmole/h"], ["mole_frac", "Mole Fraction", "mol frac"], ["mass_flow", "Mass Flow", "kg/h"], ["mass_frac", "Mass Fraction", "mass frac"]]) {
+        for (const comp of [...parsed.components, "Total"]) {
+          rows.push([`COMPOSITION (${fl})`, comp, "Overall", u, ...sc.map(s => fmtNum(st[s].composition[comp]?.[fk], 10))]);
+        }
+      }
+      if (sc.some(s => Object.keys(st[s].acid_gas).length > 0)) {
+        for (const [k, u] of ACID_GAS_KEYS) {
+          rows.push(["ACID GAS PERFORMANCE", k, "Overall", u, ...sc.map(s => fmtNum(st[s].acid_gas[k], 6))]);
+        }
+      }
+      return { header: ["Section", "Parameter", "Phase", "Unit", ...sc], rows };
+    }
+
+    function csvEscape(v) {
+      const s = String(v ?? "");
+      return /[",\n\r]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
+    }
+
+    function buildHmbCsvString(parsed) {
+      const { header, rows } = buildHmbRows(parsed);
+      return [header, ...rows].map(r => r.map(csvEscape).join(",")).join("\n") + "\n";
+    }
+
+    function buildMarkdownAudit(baseA, altA) {
+      const lines = [
+        "# Primary H&MB Case Audit Report (Zero-API-Key Web Dashboard)", "",
+        `- **Base Case**: \`${baseA.source_file}\` (${baseA.screened_count} screened / ${baseA.total_streams} total streams)`,
+      ];
+      if (altA) lines.push(`- **Alt Case**: \`${altA.source_file}\` (${altA.screened_count} screened / ${altA.total_streams} total streams)`);
+      lines.push(`- **Dynamically Discovered Components**: \`${baseA.components.join(", ")}\``);
+      lines.push(`- **Base Design Criteria Violations**: **${baseA.design_criteria_violations}**`);
+      if (altA) lines.push(`- **Alt Design Criteria Violations**: **${altA.design_criteria_violations}** (${altA.critical_count} CRITICAL, ${altA.warning_count} WARNING)`);
+      lines.push("", "## 1. Key Process KPIs & Auxiliary Heat Duties");
+
+      const kpiDefs = getKpiRows(baseA, altA);
+      if (altA) {
+        lines.push("| Metric | Unit | Base Case | Alt Case | Delta (Alt - Base) |", "| :--- | :---: | :---: | :---: | :---: |");
+        for (const r of kpiDefs) lines.push(`| ${r.label} | ${r.unit} | ${r.b} | ${r.a} | ${r.d} |`);
+      } else {
+        lines.push("| Metric | Unit | Base Case |", "| :--- | :---: | :---: |");
+        for (const r of kpiDefs) lines.push(`| ${r.label} | ${r.unit} | ${r.b} |`);
+      }
+
+      lines.push("", "## 2. Design Criteria & Process Integrity Audit");
+      if (altA) {
+        lines.push("| Rule ID | Criterion | Limit | Base Case | Alt Case | Alt Status | Note |", "| :---: | :--- | :---: | :--- | :--- | :---: | :--- |");
+        baseA.findings.forEach((bf, i) => {
+          const af = altA.findings[i];
+          const note = (bf.rule_id === "CHK-05" && bf.note && af.note) ? `Base: ${bf.note}; Alt: ${af.note}` : (af.note || bf.note);
+          lines.push(`| \`${bf.rule_id}\` | ${bf.criterion_name} | \`${bf.limitStr}\` | ${bf.measured} (${bf.status}) | ${af.measured} | **${af.status}** | ${note} |`);
+        });
+      } else {
+        lines.push("| Rule ID | Criterion | Limit | Measured | Status | Note |", "| :---: | :--- | :---: | :--- | :---: | :--- |");
+        for (const bf of baseA.findings) {
+          lines.push(`| \`${bf.rule_id}\` | ${bf.criterion_name} | \`${bf.limitStr}\` | ${bf.measured} | **${bf.status}** | ${bf.note} |`);
+        }
+      }
+      return lines.join("\n") + "\n";
+    }
+
+    function getKpiRows(baseA, altA) {
+      const bk = baseA.kpis, ak = altA ? altA.kpis : {};
+      const specs = [
+        ["Battery Limit Mass Balance Error", "%", bk.mass_balance?.error_pct, ak.mass_balance?.error_pct, 7, false],
+        ["CO2 Capture Efficiency", "%", bk.co2_capture_rate_pct, ak.co2_capture_rate_pct, 2, false],
+        ["CO2 Product Purity (Wet)", "mol%", bk.co2_purity_wet_mol_pct, ak.co2_purity_wet_mol_pct, 2, false],
+        ["CO2 Product Purity (Dry)", "mol%", bk.co2_purity_dry_mol_pct, ak.co2_purity_dry_mol_pct, 2, false],
+        ["Wash Water Circulation (#015)", "kg/h", bk.wash_water_kgh, ak.wash_water_kgh, 0, true],
+        ["Stripper Reboiler Duty (QR)", "MW", bk.reboiler_duty_mw, ak.reboiler_duty_mw, 1, true],
+        ["Lean Solvent Cooler Duty (Q-cooler)", "MW", bk.lean_cooler_duty_mw, ak.lean_cooler_duty_mw, 1, true],
+        ["Lean/Rich Exchanger Duty (E-100)", "MW", bk.e100_duty_mw, ak.e100_duty_mw, 1, true],
+        ["Clean Gas MEA Slip (#003)", "ppmv", bk.mea_slip_ppmv, ak.mea_slip_ppmv, 2, true],
+        ["Clean Gas MEA Loss (#003)", "kg/h", bk.mea_slip_kgh, ak.mea_slip_kgh, 2, true],
+      ];
+      return specs.map(([label, unit, bv, av, dec, pct]) => {
+        const fmt = v => v === undefined || v === null ? "N/A" : (dec === 0 ? Math.round(v).toLocaleString() : v.toFixed(dec));
+        let d = "N/A";
+        if (altA && bv !== undefined && av !== undefined) {
+          const diff = av - bv;
+          const sign = diff >= 0 ? "+" : "";
+          const baseD = dec === 0 ? `${sign}${Math.round(diff).toLocaleString()}` : `${sign}${diff.toFixed(dec)}`;
+          d = (pct && bv !== 0) ? `${baseD} (${sign}${(diff / bv * 100).toFixed(1)}%)` : baseD;
+        }
+        return { label, unit, b: fmt(bv), a: fmt(av), d };
+      });
+    }
+
+    function showToast(msg) {
+      const el = document.getElementById("toast");
+      el.textContent = msg;
+      el.classList.remove("hidden");
+      clearTimeout(el._t);
+      el._t = setTimeout(() => el.classList.add("hidden"), 3200);
+    }
+
+    function renderAll() {
+      const bA = state.baseAudit, aA = state.altAudit;
+      if (!bA) return;
+
+      document.getElementById("workspaceContent").classList.remove("hidden");
+      document.getElementById("btnSave").disabled = false;
+      document.getElementById("btnCopyGemini").disabled = false;
+
+      // Update dropzone badges
+      const dropBase = document.getElementById("dropBase");
+      dropBase.classList.add("loaded");
+      document.getElementById("baseMeta").innerHTML = `&#128204; Pinned Base: ${bA.source_file} (${bA.screened_count}/${bA.total_streams} streams, ${bA.design_criteria_violations} violations)`;
+
+      const dropAlt = document.getElementById("dropAlt");
+      if (aA) {
+        dropAlt.classList.add("loaded");
+        dropAlt.classList.toggle("alt-viol", aA.design_criteria_violations > 0);
+        document.getElementById("altMeta").textContent = `Loaded Alt: ${aA.source_file} (${aA.screened_count}/${aA.total_streams} streams, ${aA.design_criteria_violations} violations)`;
+      }
+
+      // Status banner
+      const banner = document.getElementById("statusBanner");
+      banner.className = "alert-banner";
+      if (aA && aA.design_criteria_violations > 0) {
+        banner.classList.add("crit");
+        banner.innerHTML = `<strong>&#9888;&#65039; AUDIT VERDICT &mdash; ALT CASE REJECTED (${aA.design_criteria_violations} Design Criteria Violations: ${aA.critical_count} CRITICAL, ${aA.warning_count} WARNING):</strong> Apparent steam savings (QR ${bA.kpis.reboiler_duty_mw?.toFixed(1)} &rarr; ${aA.kpis.reboiler_duty_mw?.toFixed(1)} MW) mask fatal MAWP, MEA thermal degradation, LP Steam/CW pinch, and MEA slip failures. Click <strong>Copy Summary for Gemini Diagnosis</strong> for deep root-cause redesign.`;
+      } else if (bA.design_criteria_violations === 0) {
+        banner.classList.add("pass");
+        banner.innerHTML = `<strong>&#9989; ALL DESIGN CRITERIA PASSED (0 Violations):</strong> ${bA.screened_count} numbered process streams dynamically screened from ${bA.total_streams} raw HYSYS blocks.`;
+      } else {
+        banner.classList.add("crit");
+        banner.innerHTML = `<strong>&#9888;&#65039; ${bA.design_criteria_violations} Design Criteria Violation(s) Detected</strong> in ${bA.source_file}.`;
+      }
+
+      // KPI highlight cards
+      const activeA = aA || bA;
+      const cards = [
+        ["Screened Streams", `${activeA.screened_count} / ${activeA.total_streams}`, "Dynamic ^#(\\d{3})-(.+)$"],
+        ["Design Violations", `${activeA.design_criteria_violations}`, aA ? `Base: ${bA.design_criteria_violations} | Alt: ${aA.design_criteria_violations}` : "DC-01 through DC-05"],
+        ["CO2 Capture Rate", `${(activeA.kpis.co2_capture_rate_pct ?? 0).toFixed(2)}%`, aA ? `Base: ${(bA.kpis.co2_capture_rate_pct ?? 0).toFixed(2)}%` : "10-digit COMPOSITION"],
+        ["Reboiler Duty (QR)", `${(activeA.kpis.reboiler_duty_mw ?? 0).toFixed(1)} MW`, aA ? `Base: ${(bA.kpis.reboiler_duty_mw ?? 0).toFixed(1)} MW` : "From @COL2 heat flows"],
+        ["Lean Cooler Duty", `${(activeA.kpis.lean_cooler_duty_mw ?? 0).toFixed(1)} MW`, aA ? `Base: ${(bA.kpis.lean_cooler_duty_mw ?? 0).toFixed(1)} MW` : "#014 -> To RCY"],
+        ["Clean Gas MEA Slip", `${(activeA.kpis.mea_slip_ppmv ?? 0).toFixed(2)} ppmv`, aA ? `Base: ${(bA.kpis.mea_slip_ppmv ?? 0).toFixed(2)} ppmv (Limit <= 3.0)` : "Limit <= 3.0 ppmv"],
+      ];
+      document.getElementById("kpiCards").innerHTML = cards.map(([l, v, s]) =>
+        `<div class="kpi-box"><div class="label">${l}</div><div class="val">${v}</div><div class="sub">${s}</div></div>`
+      ).join("");
+
+      // KPI table
+      const kpiRows = getKpiRows(bA, aA);
+      document.getElementById("tblKpi").innerHTML = aA
+        ? `<thead><tr><th>Metric</th><th>Unit</th><th>Base Case</th><th>Alt Case</th><th>Delta (Alt - Base)</th></tr></thead><tbody>` +
+          kpiRows.map(r => `<tr><td><strong>${r.label}</strong></td><td>${r.unit}</td><td>${r.b}</td><td>${r.a}</td><td>${r.d}</td></tr>`).join("") + `</tbody>`
+        : `<thead><tr><th>Metric</th><th>Unit</th><th>Base Case</th></tr></thead><tbody>` +
+          kpiRows.map(r => `<tr><td><strong>${r.label}</strong></td><td>${r.unit}</td><td>${r.b}</td></tr>`).join("") + `</tbody>`;
+
+      // Audit table
+      document.getElementById("tblAudit").innerHTML = aA
+        ? `<thead><tr><th>Rule ID</th><th>Criterion</th><th>Limit</th><th>Base Case</th><th>Alt Case</th><th>Alt Status</th><th>Engineering Note</th></tr></thead><tbody>` +
+          bA.findings.map((bf, i) => {
+            const af = aA.findings[i];
+            const note = (bf.rule_id === "CHK-05" && bf.note && af.note) ? `Base: ${bf.note}; Alt: ${af.note}` : (af.note || bf.note);
+            const cls = af.status === "N/A" ? "NA" : af.status;
+            return `<tr><td><code>${bf.rule_id}</code></td><td><strong>${bf.criterion_name}</strong></td><td><code>${bf.limitStr}</code></td><td>${bf.measured} <span class="pill ${bf.status === "N/A" ? "NA" : bf.status}">${bf.status}</span></td><td>${af.measured}</td><td><span class="pill ${cls}">${af.status}</span></td><td>${note}</td></tr>`;
+          }).join("") + `</tbody>`
+        : `<thead><tr><th>Rule ID</th><th>Criterion</th><th>Limit</th><th>Measured</th><th>Status</th><th>Engineering Note</th></tr></thead><tbody>` +
+          bA.findings.map(bf => `<tr><td><code>${bf.rule_id}</code></td><td><strong>${bf.criterion_name}</strong></td><td><code>${bf.limitStr}</code></td><td>${bf.measured}</td><td><span class="pill ${bf.status === "N/A" ? "NA" : bf.status}">${bf.status}</span></td><td>${bf.note}</td></tr>`).join("") + `</tbody>`;
+
+      // Update HMB case selector availability
+      const selCase = document.getElementById("selHmbCase");
+      selCase.options[1].disabled = !state.altParsed;
+      if (!state.altParsed) selCase.value = "base";
+
+      renderHmbTable();
+      renderScreeningTable();
+    }
+
+    function renderHmbTable() {
+      const mode = document.getElementById("selHmbCase").value;
+      const parsed = (mode === "alt" && state.altParsed) ? state.altParsed : state.baseParsed;
+      if (!parsed) return;
+      const secFilter = document.getElementById("selHmbSection").value;
+      const phFilter = document.getElementById("selHmbPhase").value;
+      const { header, rows } = buildHmbRows(parsed);
+      const filtered = rows.filter(r => {
+        const secOk = secFilter === "ALL" || r[0].startsWith(secFilter);
+        const phOk = phFilter === "ALL" || r[2] === phFilter || r[2] === "-";
+        return secOk && phOk;
+      });
+      const thead = `<thead><tr>${header.map((h, i) => `<th class="${i === 1 ? "sticky-col" : ""}">${h}</th>`).join("")}</tr></thead>`;
+      const tbody = `<tbody>${filtered.map(r => `<tr>${r.map((c, i) => `<td class="${i === 1 ? "sticky-col" : ""}">${c}</td>`).join("")}</tr>`).join("")}</tbody>`;
+      document.getElementById("tblHmb").innerHTML = thead + tbody;
+    }
+
+    function renderScreeningTable() {
+      const parsed = state.baseParsed;
+      if (!parsed) return;
+      const rows = [
+        ...parsed.screened_names.map(n => {
+          const st = parsed.streams[n];
+          const liq = st.raw_liquid_phase_label || "Vapor only";
+          return `<tr><td><span class="pill PASS">SCREENED</span></td><td><strong>${n}</strong></td><td>${liq} &rarr; ${st.raw_liquid_phase_label ? "Liquid" : "-"}</td><td>${st.unit_ops.product_from}</td><td>${st.unit_ops.feed_to}</td></tr>`;
+        }),
+        ...parsed.excluded_names.map(n => {
+          const reason = n.includes("@") ? "Sub-flowsheet internal (@COL)" : "Unnumbered dummy / recycle tear";
+          return `<tr><td><span class="pill NA">EXCLUDED</span></td><td>${n}</td><td>${reason}</td><td>${parsed.streams[n].unit_ops.product_from}</td><td>${parsed.streams[n].unit_ops.feed_to}</td></tr>`;
+        }),
+      ];
+      document.getElementById("tblScreen").innerHTML =
+        `<thead><tr><th>Status</th><th>Stream Name</th><th>Phase Mapping / Screening Basis</th><th>Product From</th><th>Feed To</th></tr></thead><tbody>${rows.join("")}</tbody>`;
+    }
+
+    function handleCsvText(slot, text, filename) {
+      const parsed = parseHysysCsv(text, filename);
+      if (parsed.total_streams === 0) {
+        showToast("Error: No 'Material Stream: ..., Fluid Package:' blocks found in CSV.");
+        return;
+      }
+      const audit = auditCase(parsed);
+      if (slot === "base") {
+        state.baseRaw = { text, filename }; state.baseParsed = parsed; state.baseAudit = audit;
+      } else {
+        state.altRaw = { text, filename }; state.altParsed = parsed; state.altAudit = audit;
+      }
+      renderAll();
+      showToast(`Parsed ${filename} (${parsed.screened_names.length} screened / ${parsed.total_streams} total streams)`);
+    }
+
+    function wireDropzone(zoneId, inputId, slot) {
+      const zone = document.getElementById(zoneId);
+      const input = document.getElementById(inputId);
+      zone.addEventListener("click", () => input.click());
+      zone.addEventListener("dragover", e => { e.preventDefault(); zone.classList.add("dragover"); });
+      zone.addEventListener("dragleave", () => zone.classList.remove("dragover"));
+      zone.addEventListener("drop", e => {
+        e.preventDefault(); zone.classList.remove("dragover");
+        const f = e.dataTransfer.files[0];
+        if (f) f.text().then(t => handleCsvText(slot, t, f.name));
+      });
+      input.addEventListener("change", e => {
+        const f = e.target.files[0];
+        if (f) f.text().then(t => handleCsvText(slot, t, f.name));
+      });
+    }
+
+    wireDropzone("dropBase", "inputBase", "base");
+    wireDropzone("dropAlt", "inputAlt", "alt");
+
+    // Tabs
+    document.querySelectorAll(".tab-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        ["tabAudit", "tabHmb", "tabScreening"].forEach(id => {
+          document.getElementById(id).classList.toggle("hidden", id !== btn.dataset.tab);
+        });
+      });
+    });
+
+    ["selHmbCase", "selHmbSection", "selHmbPhase"].forEach(id => {
+      document.getElementById(id).addEventListener("change", renderHmbTable);
+    });
+
+    // Sample loader
+    document.getElementById("btnSample").addEventListener("click", async () => {
+      const basePath = encodeURI("./sample_data/CO2 capture from natural gas power plant using MEA_v15_Base Case Streams Report.csv");
+      const altPath = encodeURI("./sample_data/CO2 capture from natural gas power plant using MEA_v15_Alt Case Streams Report.csv");
+      try {
+        const [r1, r2] = await Promise.all([fetch(basePath), fetch(altPath)]);
+        if (!r1.ok || !r2.ok) throw new Error("Sample CSV HTTP fetch failed");
+        const [t1, t2] = await Promise.all([r1.text(), r2.text()]);
+        handleCsvText("base", t1, "CO2 capture from natural gas power plant using MEA_v15_Base Case Streams Report.csv");
+        handleCsvText("alt", t2, "CO2 capture from natural gas power plant using MEA_v15_Alt Case Streams Report.csv");
+      } catch (err) {
+        const banner = document.getElementById("statusBanner");
+        banner.className = "alert-banner";
+        banner.innerHTML = `<strong>Local File Mode Notice:</strong> Browsers block auto-fetching local files over <code>file://</code>. Please drag &amp; drop the 2 CSVs from <code>sample_data/</code> into the boxes above, or open via GitHub Pages / <code>python -m http.server 8000</code>.`;
+      }
+    });
+
+    // Local Folder Connect (File System Access API)
+    document.getElementById("btnConnectDir").addEventListener("click", async () => {
+      if (typeof window.showDirectoryPicker !== "function") {
+        showToast("File System Access API requires Chrome/Edge. Browser Download Fallback remains active.");
+        return;
+      }
+      try {
+        state.dirHandle = await window.showDirectoryPicker({ mode: "readwrite" });
+        document.getElementById("folderStatus").innerHTML = `<strong>Connected Folder:</strong> <code>${state.dirHandle.name}/</code> (01_Raw_CSV, 02_HMB_Tables, 03_Audit_Reports)`;
+        showToast(`Connected workspace folder: ${state.dirHandle.name}`);
+      } catch (e) {
+        if (e.name !== "AbortError") showToast("Folder connection cancelled or denied.");
+      }
+    });
+
+    // Confirm-Before-Act Modal
+    document.getElementById("btnSave").addEventListener("click", () => {
+      const files = [];
+      if (state.dirHandle) {
+        if (state.baseRaw) files.push(`01_Raw_CSV/${state.baseRaw.filename}`);
+        if (state.altRaw) files.push(`01_Raw_CSV/${state.altRaw.filename}`);
+        files.push("02_HMB_Tables/HMB_Base_Case.csv");
+        if (state.altParsed) files.push("02_HMB_Tables/HMB_Alt_Case.csv");
+        files.push("03_Audit_Reports/Primary_HMB_Audit_Report.md");
+        document.getElementById("modalDesc").innerHTML = `Confirm writing the following files into local workspace folder <strong><code>${state.dirHandle.name}/</code></strong> (subfolders will be created automatically):`;
+      } else {
+        files.push("HMB_Base_Case.csv");
+        if (state.altParsed) files.push("HMB_Alt_Case.csv");
+        files.push("Primary_HMB_Audit_Report.md");
+        document.getElementById("modalDesc").textContent = "No local workspace folder connected. Confirm downloading these deliverables via Browser Download Fallback:";
+      }
+      document.getElementById("modalFileList").innerHTML = files.map(f => `<li><code>${f}</code></li>`).join("");
+      document.getElementById("confirmModal").classList.remove("hidden");
+    });
+
+    document.getElementById("btnCancelSave").addEventListener("click", () => {
+      document.getElementById("confirmModal").classList.add("hidden");
+    });
+
+    async function writeToSubdir(rootHandle, subName, fileName, content) {
+      const sub = await rootHandle.getDirectoryHandle(subName, { create: true });
+      const fh = await sub.getFileHandle(fileName, { create: true });
+      const w = await fh.createWritable();
+      await w.write(content);
+      await w.close();
+    }
+
+    function downloadBlob(fileName, content, mime = "text/plain;charset=utf-8") {
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(new Blob([content], { type: mime }));
+      a.download = fileName;
+      a.click();
+      setTimeout(() => URL.revokeObjectURL(a.href), 1500);
+    }
+
+    document.getElementById("btnConfirmSave").addEventListener("click", async () => {
+      document.getElementById("confirmModal").classList.add("hidden");
+      const hmbBase = buildHmbCsvString(state.baseParsed);
+      const hmbAlt = state.altParsed ? buildHmbCsvString(state.altParsed) : null;
+      const mdReport = buildMarkdownAudit(state.baseAudit, state.altAudit);
+
+      if (state.dirHandle) {
+        try {
+          if (state.baseRaw) await writeToSubdir(state.dirHandle, "01_Raw_CSV", state.baseRaw.filename, state.baseRaw.text);
+          if (state.altRaw) await writeToSubdir(state.dirHandle, "01_Raw_CSV", state.altRaw.filename, state.altRaw.text);
+          await writeToSubdir(state.dirHandle, "02_HMB_Tables", "HMB_Base_Case.csv", hmbBase);
+          if (hmbAlt) await writeToSubdir(state.dirHandle, "02_HMB_Tables", "HMB_Alt_Case.csv", hmbAlt);
+          await writeToSubdir(state.dirHandle, "03_Audit_Reports", "Primary_HMB_Audit_Report.md", mdReport);
+          showToast(`Saved all deliverables to ${state.dirHandle.name}/ (01_Raw_CSV, 02_HMB_Tables, 03_Audit_Reports)`);
+        } catch (err) {
+          showToast("Write error: " + err.message);
+        }
+      } else {
+        downloadBlob("HMB_Base_Case.csv", hmbBase, "text/csv;charset=utf-8");
+        if (hmbAlt) downloadBlob("HMB_Alt_Case.csv", hmbAlt, "text/csv;charset=utf-8");
+        downloadBlob("Primary_HMB_Audit_Report.md", mdReport, "text/markdown;charset=utf-8");
+        showToast("Downloaded H&MB CSV(s) and Primary Audit Report.");
+      }
+    });
+
+    // Copy summary for Gemini Deep Diagnosis
+    document.getElementById("btnCopyGemini").addEventListener("click", async () => {
+      const md = buildMarkdownAudit(state.baseAudit, state.altAudit);
+      const prompt = [
+        "@hmb-case-auditor",
+        "Please perform a deep chemical engineering root-cause diagnosis and propose an optimal Stripper/Condenser/Wash-Water redesign operating window based on this verified deterministic H&MB audit summary.",
+        "Use `reference/hmb_report_template.md`, cite exact rule IDs, and pause for Confirm-before-Act before saving any final deliverable.",
+        "",
+        md
+      ].join("\n");
+      try {
+        await navigator.clipboard.writeText(prompt);
+        showToast("Copied deterministic audit summary! Paste directly into Gemini (@hmb-case-auditor).");
+      } catch {
+        const ta = document.createElement("textarea");
+        ta.value = prompt; document.body.appendChild(ta); ta.select();
+        document.execCommand("copy"); document.body.removeChild(ta);
+        showToast("Copied audit summary to clipboard!");
+      }
+    });
+  </script>
+</body>
+</html>
