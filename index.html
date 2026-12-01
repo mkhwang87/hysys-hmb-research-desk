@@ -199,8 +199,14 @@
       font-size: 0.83rem;
       background: #fff;
     }
-    .sticky-col { position: sticky; left: 0; background: #fff; z-index: 1; border-right: 1px solid var(--border); }
-    th.sticky-col { background: #f1f5f9; z-index: 2; }
+    .sticky-col { position: sticky; left: 0; background: #fff; z-index: 1; border-right: 1px solid var(--border); min-width: 195px; }
+    th.sticky-col { background: #f1f5f9; z-index: 3; }
+    .sticky-unit { position: sticky; left: 195px; background: #fff; z-index: 1; border-right: 2px solid var(--border); min-width: 92px; color: var(--muted); font-size: 0.78rem; }
+    th.sticky-unit { background: #f1f5f9; z-index: 3; }
+    tr.sec-row td { background: #e2e8f0; color: var(--navy); font-weight: 700; text-transform: none; letter-spacing: 0.01em; border-top: 2px solid #94a3b8; }
+    tr.sec-row td.sticky-col, tr.sec-row td.sticky-unit { background: #e2e8f0; }
+    tr.desc-row th { background: #f8fafc; font-weight: 600; color: #334155; font-size: 0.78rem; top: 33px; }
+    .wrap-col { white-space: normal !important; min-width: 190px; max-width: 320px; }
     .hidden { display: none !important; }
     .modal-backdrop {
       position: fixed;
@@ -264,7 +270,7 @@
       <div class="btn-group">
         <button id="btnSample" class="primary">&#129514; Load Reference Sample (Base + Alt)</button>
         <button id="btnConnectDir">&#128193; Connect Local Workspace Folder</button>
-        <span id="folderStatus" class="folder-status">Storage: Browser Download Fallback</span>
+        <span id="folderStatus" class="folder-status">Storage: Browser Download Fallback (Tip: pick a dedicated subfolder, not OS root Downloads/Desktop)</span>
       </div>
       <div class="btn-group">
         <button id="btnSave" class="success" disabled>&#128190; Save Deliverables (Confirm First)</button>
@@ -322,20 +328,20 @@
             </label>
             <label>Section:
               <select id="selHmbSection">
-                <option value="ALL">All Sections</option>
-                <option value="UNIT OPERATIONS">Unit Operations</option>
-                <option value="CONDITIONS">Conditions (8)</option>
-                <option value="PROPERTIES">Properties (13)</option>
-                <option value="COMPOSITION">Composition (Overall 10-digit)</option>
-                <option value="ACID GAS PERFORMANCE">Acid Gas Performance</option>
+                <option value="ALL">All Sections (Full EPC H&amp;MB)</option>
+                <option value="TOTAL">Total Properties</option>
+                <option value="VAPOR">Vapor Properties</option>
+                <option value="LIQUID">Liquid Properties</option>
+                <option value="COMP">Compositions</option>
+                <option value="ACID">Acid Gas Performance</option>
               </select>
             </label>
-            <label>Phase:
+            <label>Compositions Basis:
               <select id="selHmbPhase">
-                <option value="ALL">All Phases (Overall / Vapor / Liquid)</option>
-                <option value="Overall">Overall Only</option>
-                <option value="Vapor">Vapor Only</option>
-                <option value="Liquid">Liquid Only</option>
+                <option value="mole_frac">Mole Frac. (EPC Default)</option>
+                <option value="mass_frac">Mass Frac.</option>
+                <option value="molar_flow">Molar Flow (kgmole/h)</option>
+                <option value="mass_flow">Mass Flow (kg/h)</option>
               </select>
             </label>
           </div>
@@ -723,29 +729,66 @@
       return Number(v.toPrecision(sig)).toString();
     }
 
-    function buildHmbRows(parsed) {
-      const sc = parsed.screened_names, st = parsed.streams, rows = [];
-      rows.push(["UNIT OPERATIONS", "Feed To", "-", "-", ...sc.map(s => st[s].unit_ops.feed_to)]);
-      rows.push(["UNIT OPERATIONS", "Product From", "-", "-", ...sc.map(s => st[s].unit_ops.product_from)]);
-      rows.push(["UNIT OPERATIONS", "Raw Liquid Header", "Liquid", "-", ...sc.map(s => st[s].raw_liquid_phase_label || "")]);
-      for (const [sec, specs, bucket] of [["CONDITIONS", EPC_CONDITIONS, "conditions"], ["PROPERTIES", EPC_PROPERTIES, "properties"]]) {
-        for (const [rk, lbl, u] of specs) {
-          for (const ph of ["Overall", "Vapor", "Liquid"]) {
-            rows.push([sec, lbl, ph, u, ...sc.map(s => fmtNum(st[s][bucket][rk]?.[ph], 6))]);
-          }
-        }
+    function buildHmbRows(parsed, compBasis = "mole_frac") {
+      const sc = parsed.screened_names, st = parsed.streams;
+      const streamNums = sc.map(s => { const m = s.match(NUMBERED_STREAM_RE); return m ? `#${m[1]}` : s; });
+      const streamDescs = sc.map(s => { const m = s.match(NUMBERED_STREAM_RE); return m ? m[2].trim() : s; });
+      const getC = (s, k, ph) => fmtNum(st[s].conditions[k]?.[ph], 6);
+      const getP = (s, k, ph) => fmtNum(st[s].properties[k]?.[ph], 6);
+      const compMeta = {
+        mole_frac: ["Mole Frac.", "mol frac"],
+        mass_frac: ["Mass Frac.", "mass frac"],
+        molar_flow: ["Molar Flow", "kgmole/h"],
+        mass_flow: ["Mass Flow", "kg/h"],
+      }[compBasis] || ["Mole Frac.", "mol frac"];
+
+      const rows = [
+        { sec: "TOTAL", isHeader: true, cells: ["Total Properties", "", ...sc.map(() => "")] },
+        { sec: "TOTAL", cells: ["Mole Fraction Vapor", "mol frac", ...sc.map(s => getC(s, "Vapour / Phase Fraction", "Overall"))] },
+        { sec: "TOTAL", cells: ["Temperature", "C", ...sc.map(s => getC(s, "Temperature: (C)", "Overall"))] },
+        { sec: "TOTAL", cells: ["Pressure", "kPa", ...sc.map(s => getC(s, "Pressure: (kPa)", "Overall"))] },
+        { sec: "TOTAL", cells: ["Molar Flow", "kgmole/h", ...sc.map(s => getC(s, "Molar Flow (kgmole/h)", "Overall"))] },
+        { sec: "TOTAL", cells: ["Actual Volumetric Flow", "m3/h", ...sc.map(s => getP(s, "Act. Volume Flow (m3/h)", "Overall"))] },
+        { sec: "TOTAL", cells: ["Mass Flow", "kg/h", ...sc.map(s => getC(s, "Mass Flow (kg/h)", "Overall"))] },
+        { sec: "TOTAL", cells: ["Mass Density", "kg/m3", ...sc.map(s => getP(s, "Mass Density (kg/m3)", "Overall"))] },
+        { sec: "TOTAL", cells: ["Mass Enthalpy", "kJ/kg", ...sc.map(s => getP(s, "Mass Enthalpy (kJ/kg)", "Overall"))] },
+
+        { sec: "VAPOR", isHeader: true, cells: ["Vapor Properties", "", ...sc.map(() => "")] },
+        { sec: "VAPOR", cells: ["Actual Volumetric Flow", "m3/h", ...sc.map(s => getP(s, "Act. Volume Flow (m3/h)", "Vapor"))] },
+        { sec: "VAPOR", cells: ["Mass Flow", "kg/h", ...sc.map(s => getC(s, "Mass Flow (kg/h)", "Vapor"))] },
+        { sec: "VAPOR", cells: ["Mass Density", "kg/m3", ...sc.map(s => getP(s, "Mass Density (kg/m3)", "Vapor"))] },
+        { sec: "VAPOR", cells: ["Mass Heat Capacity", "kJ/kg-C", ...sc.map(s => getP(s, "Mass Heat Capacity (kJ/kg-C)", "Vapor"))] },
+        { sec: "VAPOR", cells: ["Thermal Conductivity", "W/m-K", ...sc.map(s => getP(s, "Thermal Conductivity (W/m-K)", "Vapor"))] },
+        { sec: "VAPOR", cells: ["Dynamic Viscosity", "cP", ...sc.map(s => getP(s, "Viscosity (cP)", "Vapor"))] },
+        { sec: "VAPOR", cells: ["Molecular Weight", "kg/kgmole", ...sc.map(s => getP(s, "Molecular Weight", "Vapor"))] },
+        { sec: "VAPOR", cells: ["Compressibility", "-", ...sc.map(s => getP(s, "Z Factor", "Vapor"))] },
+
+        { sec: "LIQUID", isHeader: true, cells: ["Liquid Properties", "", ...sc.map(() => "")] },
+        { sec: "LIQUID", cells: ["Actual Volumetric Flow", "m3/h", ...sc.map(s => getP(s, "Act. Volume Flow (m3/h)", "Liquid"))] },
+        { sec: "LIQUID", cells: ["Mass Flow", "kg/h", ...sc.map(s => getC(s, "Mass Flow (kg/h)", "Liquid"))] },
+        { sec: "LIQUID", cells: ["Mass Density", "kg/m3", ...sc.map(s => getP(s, "Mass Density (kg/m3)", "Liquid"))] },
+        { sec: "LIQUID", cells: ["Mass Heat Capacity", "kJ/kg-C", ...sc.map(s => getP(s, "Mass Heat Capacity (kJ/kg-C)", "Liquid"))] },
+        { sec: "LIQUID", cells: ["Thermal Conductivity", "W/m-K", ...sc.map(s => getP(s, "Thermal Conductivity (W/m-K)", "Liquid"))] },
+        { sec: "LIQUID", cells: ["Dynamic Viscosity", "cP", ...sc.map(s => getP(s, "Viscosity (cP)", "Liquid"))] },
+        { sec: "LIQUID", cells: ["Surface Tension", "dyne/cm", ...sc.map(s => getP(s, "Surface Tension (dyne/cm)", "Liquid"))] },
+
+        { sec: "COMP", isHeader: true, cells: ["Compositions", compMeta[0], ...sc.map(() => "")] },
+      ];
+
+      for (const comp of [...parsed.components, "Total"]) {
+        rows.push({
+          sec: "COMP",
+          cells: [comp, compMeta[1], ...sc.map(s => fmtNum(st[s].composition[comp]?.[compBasis], 10))]
+        });
       }
-      for (const [fk, fl, u] of [["molar_flow", "Molar Flow", "kgmole/h"], ["mole_frac", "Mole Fraction", "mol frac"], ["mass_flow", "Mass Flow", "kg/h"], ["mass_frac", "Mass Fraction", "mass frac"]]) {
-        for (const comp of [...parsed.components, "Total"]) {
-          rows.push([`COMPOSITION (${fl})`, comp, "Overall", u, ...sc.map(s => fmtNum(st[s].composition[comp]?.[fk], 10))]);
-        }
-      }
+
       if (sc.some(s => Object.keys(st[s].acid_gas).length > 0)) {
-        for (const [k, u] of ACID_GAS_KEYS) {
-          rows.push(["ACID GAS PERFORMANCE", k, "Overall", u, ...sc.map(s => fmtNum(st[s].acid_gas[k], 6))]);
+        rows.push({ sec: "ACID", isHeader: true, cells: ["Acid Gas Performance", "", ...sc.map(() => "")] });
+        for (const [k, u] of [["Amine Strength (wt %)", "wt%"], ["CO2 Loading", "mol/mol"]]) {
+          rows.push({ sec: "ACID", cells: [k, u, ...sc.map(s => fmtNum(st[s].acid_gas[k], 6))] });
         }
       }
-      return { header: ["Section", "Parameter", "Phase", "Unit", ...sc], rows };
+      return { streamNums, streamDescs, rows };
     }
 
     function csvEscape(v) {
@@ -754,8 +797,13 @@
     }
 
     function buildHmbCsvString(parsed) {
-      const { header, rows } = buildHmbRows(parsed);
-      return [header, ...rows].map(r => r.map(csvEscape).join(",")).join("\n") + "\n";
+      const { streamNums, streamDescs, rows } = buildHmbRows(parsed, "mole_frac");
+      const all = [
+        ["Stream Number", "", ...streamNums],
+        ["Stream Description", "", ...streamDescs],
+        ...rows.map(r => r.cells)
+      ];
+      return all.map(r => r.map(csvEscape).join(",")).join("\n") + "\n";
     }
 
     function buildMarkdownAudit(baseA, altA) {
@@ -893,10 +941,10 @@
             const af = aA.findings[i];
             const note = (bf.rule_id === "CHK-05" && bf.note && af.note) ? `Base: ${bf.note}; Alt: ${af.note}` : (af.note || bf.note);
             const cls = af.status === "N/A" ? "NA" : af.status;
-            return `<tr><td><code>${bf.rule_id}</code></td><td><strong>${bf.criterion_name}</strong></td><td><code>${bf.limitStr}</code></td><td>${bf.measured} <span class="pill ${bf.status === "N/A" ? "NA" : bf.status}">${bf.status}</span></td><td>${af.measured}</td><td><span class="pill ${cls}">${af.status}</span></td><td>${note}</td></tr>`;
+            return `<tr><td><code>${bf.rule_id}</code></td><td><strong>${bf.criterion_name}</strong></td><td><code>${bf.limitStr}</code></td><td>${bf.measured} <span class="pill ${bf.status === "N/A" ? "NA" : bf.status}">${bf.status}</span></td><td>${af.measured}</td><td><span class="pill ${cls}">${af.status}</span></td><td class="wrap-col">${note}</td></tr>`;
           }).join("") + `</tbody>`
         : `<thead><tr><th>Rule ID</th><th>Criterion</th><th>Limit</th><th>Measured</th><th>Status</th><th>Engineering Note</th></tr></thead><tbody>` +
-          bA.findings.map(bf => `<tr><td><code>${bf.rule_id}</code></td><td><strong>${bf.criterion_name}</strong></td><td><code>${bf.limitStr}</code></td><td>${bf.measured}</td><td><span class="pill ${bf.status === "N/A" ? "NA" : bf.status}">${bf.status}</span></td><td>${bf.note}</td></tr>`).join("") + `</tbody>`;
+          bA.findings.map(bf => `<tr><td><code>${bf.rule_id}</code></td><td><strong>${bf.criterion_name}</strong></td><td><code>${bf.limitStr}</code></td><td>${bf.measured}</td><td><span class="pill ${bf.status === "N/A" ? "NA" : bf.status}">${bf.status}</span></td><td class="wrap-col">${bf.note}</td></tr>`).join("") + `</tbody>`;
 
       // Update HMB case selector availability
       const selCase = document.getElementById("selHmbCase");
@@ -912,16 +960,20 @@
       const parsed = (mode === "alt" && state.altParsed) ? state.altParsed : state.baseParsed;
       if (!parsed) return;
       const secFilter = document.getElementById("selHmbSection").value;
-      const phFilter = document.getElementById("selHmbPhase").value;
-      const { header, rows } = buildHmbRows(parsed);
-      const filtered = rows.filter(r => {
-        const secOk = secFilter === "ALL" || r[0].startsWith(secFilter);
-        const phOk = phFilter === "ALL" || r[2] === phFilter || r[2] === "-";
-        return secOk && phOk;
-      });
-      const thead = `<thead><tr>${header.map((h, i) => `<th class="${i === 1 ? "sticky-col" : ""}">${h}</th>`).join("")}</tr></thead>`;
-      const tbody = `<tbody>${filtered.map(r => `<tr>${r.map((c, i) => `<td class="${i === 1 ? "sticky-col" : ""}">${c}</td>`).join("")}</tr>`).join("")}</tbody>`;
-      document.getElementById("tblHmb").innerHTML = thead + tbody;
+      const compBasis = document.getElementById("selHmbPhase").value;
+      const { streamNums, streamDescs, rows } = buildHmbRows(parsed, compBasis);
+      const filtered = rows.filter(r => secFilter === "ALL" || r.sec === secFilter);
+
+      const hRow1 = `<tr><th class="sticky-col">Stream Number</th><th class="sticky-unit">Unit</th>${streamNums.map(n => `<th>${n}</th>`).join("")}</tr>`;
+      const hRow2 = `<tr class="desc-row"><th class="sticky-col">Stream Description</th><th class="sticky-unit"></th>${streamDescs.map(d => `<th>${d}</th>`).join("")}</tr>`;
+      const tbody = filtered.map(r => {
+        const trCls = r.isHeader ? ' class="sec-row"' : "";
+        return `<tr${trCls}>${r.cells.map((c, i) => {
+          const tdCls = i === 0 ? ' class="sticky-col"' : (i === 1 ? ' class="sticky-unit"' : "");
+          return `<td${tdCls}>${c}</td>`;
+        }).join("")}</tr>`;
+      }).join("");
+      document.getElementById("tblHmb").innerHTML = `<thead>${hRow1}${hRow2}</thead><tbody>${tbody}</tbody>`;
     }
 
     function renderScreeningTable() {

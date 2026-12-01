@@ -167,28 +167,65 @@ def _fmt(val: Optional[float], digits: int = 6) -> str:
 
 
 def export_hmb_csv(parsed: Dict[str, Any], out_path: Path) -> Path:
-    """Export dynamically screened streams into an EPC-standard 2-phase (V/L) H&MB CSV."""
+    """Export dynamically screened streams in EPC-standard Total / Vapor / Liquid / Compositions H&MB layout."""
     screened, streams, comps = parsed["screened_names"], parsed["streams"], parsed["components"]
     out_path = Path(out_path)
     out_path.parent.mkdir(parents=True, exist_ok=True)
+
+    stream_nums, stream_descs = [], []
+    for s in screened:
+        m = NUMBERED_STREAM_RE.match(s)
+        stream_nums.append(f"#{m.group(1)}" if m else s)
+        stream_descs.append(m.group(2).strip() if m else s)
+
+    def get_c(s: str, key: str, phase: str) -> str:
+        return _fmt(streams[s]["conditions"].get(key, {}).get(phase))
+
+    def get_p(s: str, key: str, phase: str) -> str:
+        return _fmt(streams[s]["properties"].get(key, {}).get(phase))
+
     with out_path.open("w", encoding="utf-8", newline="") as f:
         w = csv.writer(f)
-        w.writerow(["Section", "Parameter", "Phase", "Unit"] + screened)
-        w.writerow(["UNIT OPERATIONS", "Feed To", "-", "-"] + [streams[s]["unit_ops"]["feed_to"] for s in screened])
-        w.writerow(["UNIT OPERATIONS", "Product From", "-", "-"] + [streams[s]["unit_ops"]["product_from"] for s in screened])
-        w.writerow(["UNIT OPERATIONS", "Raw Liquid Header", "Liquid", "-"] + [streams[s]["raw_liquid_phase_label"] or "" for s in screened])
-        for sec, specs, bucket in [("CONDITIONS", EPC_CONDITIONS, "conditions"), ("PROPERTIES", EPC_PROPERTIES, "properties")]:
-            for raw_k, label, unit in specs:
-                for phase in ("Overall", "Vapor", "Liquid"):
-                    w.writerow([sec, label, phase, unit] + [_fmt(streams[s][bucket].get(raw_k, {}).get(phase)) for s in screened])
-        for fk, flabel, unit in [("molar_flow", "Molar Flow", "kgmole/h"), ("mole_frac", "Mole Fraction", "mol frac"),
-                                 ("mass_flow", "Mass Flow", "kg/h"), ("mass_frac", "Mass Fraction", "mass frac")]:
-            for comp in comps + ["Total"]:
-                w.writerow([f"COMPOSITION ({flabel})", comp, "Overall", unit] +
-                           [_fmt(streams[s]["composition"].get(comp, {}).get(fk), 10) for s in screened])
+        w.writerow(["Stream Number", ""] + stream_nums)
+        w.writerow(["Stream Description", ""] + stream_descs)
+
+        w.writerow(["Total Properties", ""] + [""] * len(screened))
+        w.writerow(["Mole Fraction Vapor", "mol frac"] + [get_c(s, "Vapour / Phase Fraction", "Overall") for s in screened])
+        w.writerow(["Temperature", "C"] + [get_c(s, "Temperature: (C)", "Overall") for s in screened])
+        w.writerow(["Pressure", "kPa"] + [get_c(s, "Pressure: (kPa)", "Overall") for s in screened])
+        w.writerow(["Molar Flow", "kgmole/h"] + [get_c(s, "Molar Flow (kgmole/h)", "Overall") for s in screened])
+        w.writerow(["Actual Volumetric Flow", "m3/h"] + [get_p(s, "Act. Volume Flow (m3/h)", "Overall") for s in screened])
+        w.writerow(["Mass Flow", "kg/h"] + [get_c(s, "Mass Flow (kg/h)", "Overall") for s in screened])
+        w.writerow(["Mass Density", "kg/m3"] + [get_p(s, "Mass Density (kg/m3)", "Overall") for s in screened])
+        w.writerow(["Mass Enthalpy", "kJ/kg"] + [get_p(s, "Mass Enthalpy (kJ/kg)", "Overall") for s in screened])
+
+        w.writerow(["Vapor Properties", ""] + [""] * len(screened))
+        w.writerow(["Actual Volumetric Flow", "m3/h"] + [get_p(s, "Act. Volume Flow (m3/h)", "Vapor") for s in screened])
+        w.writerow(["Mass Flow", "kg/h"] + [get_c(s, "Mass Flow (kg/h)", "Vapor") for s in screened])
+        w.writerow(["Mass Density", "kg/m3"] + [get_p(s, "Mass Density (kg/m3)", "Vapor") for s in screened])
+        w.writerow(["Mass Heat Capacity", "kJ/kg-C"] + [get_p(s, "Mass Heat Capacity (kJ/kg-C)", "Vapor") for s in screened])
+        w.writerow(["Thermal Conductivity", "W/m-K"] + [get_p(s, "Thermal Conductivity (W/m-K)", "Vapor") for s in screened])
+        w.writerow(["Dynamic Viscosity", "cP"] + [get_p(s, "Viscosity (cP)", "Vapor") for s in screened])
+        w.writerow(["Molecular Weight", "kg/kgmole"] + [get_p(s, "Molecular Weight", "Vapor") for s in screened])
+        w.writerow(["Compressibility", "-"] + [get_p(s, "Z Factor", "Vapor") for s in screened])
+
+        w.writerow(["Liquid Properties", ""] + [""] * len(screened))
+        w.writerow(["Actual Volumetric Flow", "m3/h"] + [get_p(s, "Act. Volume Flow (m3/h)", "Liquid") for s in screened])
+        w.writerow(["Mass Flow", "kg/h"] + [get_c(s, "Mass Flow (kg/h)", "Liquid") for s in screened])
+        w.writerow(["Mass Density", "kg/m3"] + [get_p(s, "Mass Density (kg/m3)", "Liquid") for s in screened])
+        w.writerow(["Mass Heat Capacity", "kJ/kg-C"] + [get_p(s, "Mass Heat Capacity (kJ/kg-C)", "Liquid") for s in screened])
+        w.writerow(["Thermal Conductivity", "W/m-K"] + [get_p(s, "Thermal Conductivity (W/m-K)", "Liquid") for s in screened])
+        w.writerow(["Dynamic Viscosity", "cP"] + [get_p(s, "Viscosity (cP)", "Liquid") for s in screened])
+        w.writerow(["Surface Tension", "dyne/cm"] + [get_p(s, "Surface Tension (dyne/cm)", "Liquid") for s in screened])
+
+        w.writerow(["Compositions", "Mole Frac."] + [""] * len(screened))
+        for comp in comps + ["Total"]:
+            w.writerow([comp, "mol frac"] + [_fmt(streams[s]["composition"].get(comp, {}).get("mole_frac"), 10) for s in screened])
+
         if any(streams[s]["acid_gas"] for s in screened):
-            for key, unit in ACID_GAS_KEYS:
-                w.writerow(["ACID GAS PERFORMANCE", key, "Overall", unit] + [_fmt(streams[s]["acid_gas"].get(key)) for s in screened])
+            w.writerow(["Acid Gas Performance", ""] + [""] * len(screened))
+            for key, unit in [("Amine Strength (wt %)", "wt%"), ("CO2 Loading", "mol/mol")]:
+                w.writerow([key, unit] + [_fmt(streams[s]["acid_gas"].get(key)) for s in screened])
     return out_path
 
 
