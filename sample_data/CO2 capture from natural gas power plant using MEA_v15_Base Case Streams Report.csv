@@ -1,0 +1,4269 @@
+
+
+################################################################################
+
+				STREAMS REPORT
+
+################################################################################
+
+
+Material Stream: #002-Lean Solvent,Fluid Package: Basis-1
+,
+,Property Package: Acid Gas - Chemical Solvents
+CONDITIONS 
+,Overall,Aqueous Phase,,,
+Vapour / Phase Fraction ,0.0000,1.0000,,,
+Temperature: (C),37.00,37.00,,,
+Pressure: (kPa),108.0,108.0,,,
+Molar Flow (kgmole/h),8.163e+004,8.163e+004,,,
+Mass Flow (kg/h),1.903e+006,1.903e+006,,,
+Std Ideal Liq Vol Flow (m3/h),1907,1907,,,
+Molar Enthalpy (kJ/kgmole),-2.867e+005,-2.867e+005,,,
+Molar Entropy (kJ/kgmole-C),-197.2,-197.2,,,
+Heat Flow (kJ/h),-2.341e+010,-2.341e+010,,,
+Liq Vol Flow @Std Cond (m3/h),1829,1829,,,
+PROPERTIES 
+,Overall,Aqueous Phase,,,
+Molecular Weight ,23.32,23.32,,,
+Molar Density (kgmole/m3),44.26,44.26,,,
+Mass Density (kg/m3),1032,1032,,,
+Act. Volume Flow (m3/h),1844,1844,,,
+Mass Enthalpy (kJ/kg),-1.230e+004,-1.230e+004,,,
+Mass Entropy (kJ/kg-C),-8.457,-8.457,,,
+Heat Capacity (kJ/kgmole-C),85.54,85.54,,,
+Mass Heat Capacity (kJ/kg-C),3.669,3.669,,,
+LHV Molar Basis (Std) (kJ/kgmole),1.561e+005,1.561e+005,,,
+HHV Molar Basis (Std) (kJ/kgmole),2.082e+005,2.082e+005,,,
+HHV Mass Basis (Std) (kJ/kg),8932,8932,,,
+CO2 Loading ,0.1238,0.1238,,,
+CO2 Apparent Mole Conc. (kgmole/m3),0.6276,0.6276,,,
+CO2 Apparent Wt. Conc. (kgmol/kg),6.082e-004,6.082e-004,,,
+LHV Mass Basis (Std) (kJ/kg),6694,6694,,,
+Phase Fraction [Vol. Basis] ,0.0000,1.000,,,
+Phase Fraction [Mass Basis] ,0.0000,1.000,,,
+Phase Fraction [Act. Vol. Basis] ,0.0000,1.000,,,
+Mass Exergy (kJ/kg),1.257,,,,
+Partial Pressure of CO2 (kPa),0.0000,,,,
+Cost Based on Flow (Cost/s),0.0000,0.0000,,,
+Act. Gas Flow (ACT_m3/h),,,,,
+Avg. Liq. Density (kgmole/m3),42.81,42.81,,,
+Specific Heat (kJ/kgmole-C),85.54,85.54,,,
+Std. Gas Flow (STD_m3/h),1.930e+006,1.930e+006,,,
+Std. Ideal Liq. Mass Density (kg/m3),998.1,998.1,,,
+Act. Liq. Flow (m3/s),0.5123,0.5123,,,
+Z Factor ,9.463e-004,9.463e-004,,,
+Watson K ,9.063,9.063,,,
+User Property ,,,,,
+Partial Pressure of H2S (kPa),0.0000,,,,
+Cp/(Cp - R) ,1.108,1.108,,,
+Cp/Cv ,1.062,1.062,,,
+Ideal Gas Cp/Cv ,1.263,1.263,,,
+Ideal Gas Cp (kJ/kgmole-C),39.88,39.88,,,
+Mass Ideal Gas Cp (kJ/kg-C),1.710,1.710,,,
+Heat of Vap. (kJ/kgmole),,,,,
+Kinematic Viscosity (cSt),1.753,1.753,,,
+Liq. Mass Density (Std. Cond) (kg/m3),1041,1041,,,
+Liq. Vol. Flow (Std. Cond) (m3/h),1829,1829,,,
+Liquid Fraction ,1.000,1.000,,,
+Molar Volume (m3/kgmole),2.259e-002,2.259e-002,,,
+Mass Heat of Vap. (kJ/kg),,,,,
+Phase Fraction [Molar Basis] ,0.0000,1.0000,,,
+Surface Tension (dyne/cm),60.96,60.96,,,
+Thermal Conductivity (W/m-K),0.5050,0.5050,,,
+Bubble Point Pressure (kPa),,,,,
+Viscosity (cP),1.809,1.809,,,
+Cv (Semi-Ideal) (kJ/kgmole-C),77.23,77.23,,,
+Mass Cv (Semi-Ideal) (kJ/kg-C),3.312,3.312,,,
+Cv (kJ/kgmole-C),80.58,80.58,,,
+Mass Cv (kJ/kg-C),3.456,3.456,,,
+Cv (Ent. Method) (kJ/kgmole-C),,,,,
+Mass Cv (Ent. Method) (kJ/kg-C),,,,,
+Cp/Cv (Ent. Method) ,,,,,
+Liq. Vol. Flow - Sum(Std. Cond) (m3/h),1829,1829,,,
+Viscosity Index ,10.03,,,,
+COMPOSITION 
+Overall Phase ,Vapour Fraction 0.0000
+,
+COMPONENTS,MOLAR FLOW,MOLE FRACTION,MASS FLOW,MASS FRACTION,LIQUID VOLUME,LIQUID VOLUME
+, (kgmole/h), , (kg/h), ,FLOW   (m3/h),FRACTION 
+CO2,1157.5587,0.0142,50943.9266,0.0268,61.9963,0.0325
+H2O,71127.0911,0.8713,1.281374462e+06,0.6732,1283.8440,0.6733
+Oxygen,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Nitrogen,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+MEAmine,9347.7214,0.1145,570993.5949,0.3000,561.0138,0.2942
+H2S,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Total ,81632.3712,1.0000 ,1.903311983e+06,1.0000 ,1906.8541,1.0000 
+Aqueous Phase,Phase Fraction 1.000
+,
+COMPONENTS,MOLAR FLOW,MOLE FRACTION,MASS FLOW,MASS FRACTION,LIQUID VOLUME,LIQUID VOLUME
+, (kgmole/h), , (kg/h), ,FLOW   (m3/h),FRACTION 
+CO2,1157.5587,0.0142,50943.9266,0.0268,61.9963,0.0325
+H2O,71127.0911,0.8713,1.281374462e+06,0.6732,1283.8440,0.6733
+Oxygen,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Nitrogen,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+MEAmine,9347.7214,0.1145,570993.5949,0.3000,561.0138,0.2942
+H2S,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Total ,81632.3712,1.0000 ,1.903311983e+06,1.0000 ,1906.8541,1.0000 
+K VALUE 
+COMPONENTS,MIXED,LIGHT,HEAVY
+CO2,,,
+H2O,,,
+Oxygen,,,
+Nitrogen,,,
+MEAmine,,,
+H2S,,,
+FUGACITY 
+COMPONENTS,VAPOUR (kPa),LIGTH-LIQ (kPa),HEAVY-LIQ (kPa)
+CO2,,,1.808e-003
+H2O,,,5.505
+Oxygen,,,0.0000
+Nitrogen,,,0.0000
+MEAmine,,,4.027e-003
+H2S,,,0.0000
+Streams Acid Gas Performance 
+H2S Loading  0.0000,Amine Strength (wt %) 30.00
+H2S [Grains/US Gal]  0.0000,Recirculation Rate (m3/h) 1907
+H2S Composition [ppm]  0.0000,Temperature (C) 37.00
+H2S Composition [Grains/100 SCF]  0.0000,Pressure (kPa) 108.0
+CO2 Loading  0.1238,Molar Flow Rate [MMSCFD]  1639
+CO2 Composition (Mole %)  1.418,Sulfur Content (Wt %)  0.0000
+Acid Gas Loading  0.1238,
+UNIT OPERATIONS 
+FEED TO ,PRODUCT FROM ,LOGICAL CONNECTION 
+Absorber: Absorber,Recycle: RCY-1,
+UTILITIES 
+( No utilities reference this stream ) 
+PROCESS UTILITY 
+
+
+Material Stream: #003-Clean Gas,Fluid Package: Basis-1
+,
+,Property Package: Acid Gas - Chemical Solvents
+CONDITIONS 
+,Overall,Vapour Phase,,,
+Vapour / Phase Fraction ,1.0000,1.0000,,,
+Temperature: (C),52.07,52.07,,,
+Pressure: (kPa),100.0,100.0,,,
+Molar Flow (kgmole/h),1.113e+005,1.113e+005,,,
+Mass Flow (kg/h),3.038e+006,3.038e+006,,,
+Std Ideal Liq Vol Flow (m3/h),5419,5419,,,
+Molar Enthalpy (kJ/kgmole),-3.249e+004,-3.249e+004,,,
+Molar Entropy (kJ/kgmole-C),3.394,3.394,,,
+Heat Flow (kJ/h),-3.616e+009,-3.616e+009,,,
+Liq Vol Flow @Std Cond (m3/h),8553,8553,,,
+PROPERTIES 
+,Overall,Vapour Phase,,,
+Molecular Weight ,27.29,27.29,,,
+Molar Density (kgmole/m3),3.703e-002,3.703e-002,,,
+Mass Density (kg/m3),1.011,1.011,,,
+Act. Volume Flow (m3/h),3.006e+006,3.006e+006,,,
+Mass Enthalpy (kJ/kg),-1190,-1190,,,
+Mass Entropy (kJ/kg-C),0.1243,0.1243,,,
+Heat Capacity (kJ/kgmole-C),29.91,29.91,,,
+Mass Heat Capacity (kJ/kg-C),1.096,1.096,,,
+LHV Molar Basis (Std) (kJ/kgmole),2.081,2.081,,,
+HHV Molar Basis (Std) (kJ/kgmole),5627,5627,,,
+HHV Mass Basis (Std) (kJ/kg),206.1,206.1,,,
+CO2 Loading ,,,,,
+CO2 Apparent Mole Conc. (kgmole/m3),,,,,
+CO2 Apparent Wt. Conc. (kgmol/kg),,,,,
+LHV Mass Basis (Std) (kJ/kg),7.624e-002,7.624e-002,,,
+Phase Fraction [Vol. Basis] ,1.000,1.000,,,
+Phase Fraction [Mass Basis] ,1.000,1.000,,,
+Phase Fraction [Act. Vol. Basis] ,1.000,1.000,,,
+Mass Exergy (kJ/kg),9.326,,,,
+Partial Pressure of CO2 (kPa),3.082e-002,,,,
+Cost Based on Flow (Cost/s),0.0000,0.0000,,,
+Act. Gas Flow (ACT_m3/h),3.006e+006,3.006e+006,,,
+Avg. Liq. Density (kgmole/m3),20.54,20.54,,,
+Specific Heat (kJ/kgmole-C),29.91,29.91,,,
+Std. Gas Flow (STD_m3/h),2.632e+006,2.632e+006,,,
+Std. Ideal Liq. Mass Density (kg/m3),560.6,560.6,,,
+Act. Liq. Flow (m3/s),,,,,
+Z Factor ,0.9988,0.9988,,,
+Watson K ,9.728,9.728,,,
+User Property ,,,,,
+Partial Pressure of H2S (kPa),0.0000,,,,
+Cp/(Cp - R) ,1.385,1.385,,,
+Cp/Cv ,1.389,1.389,,,
+Ideal Gas Cp/Cv ,1.386,1.386,,,
+Ideal Gas Cp (kJ/kgmole-C),29.84,29.84,,,
+Mass Ideal Gas Cp (kJ/kg-C),1.093,1.093,,,
+Heat of Vap. (kJ/kgmole),,,,,
+Kinematic Viscosity (cSt),18.93,18.93,,,
+Liq. Mass Density (Std. Cond) (kg/m3),355.2,355.2,,,
+Liq. Vol. Flow (Std. Cond) (m3/h),8553,8553,,,
+Liquid Fraction ,0.0000,0.0000,,,
+Molar Volume (m3/kgmole),27.01,27.01,,,
+Mass Heat of Vap. (kJ/kg),,,,,
+Phase Fraction [Molar Basis] ,1.0000,1.0000,,,
+Surface Tension (dyne/cm),,,,,
+Thermal Conductivity (W/m-K),2.656e-002,2.656e-002,,,
+Bubble Point Pressure (kPa),,,,,
+Viscosity (cP),1.913e-002,1.913e-002,,,
+Cv (Semi-Ideal) (kJ/kgmole-C),21.60,21.60,,,
+Mass Cv (Semi-Ideal) (kJ/kg-C),0.7914,0.7914,,,
+Cv (kJ/kgmole-C),21.54,21.54,,,
+Mass Cv (kJ/kg-C),0.7892,0.7892,,,
+Cv (Ent. Method) (kJ/kgmole-C),,,,,
+Mass Cv (Ent. Method) (kJ/kg-C),,,,,
+Cp/Cv (Ent. Method) ,,,,,
+Liq. Vol. Flow - Sum(Std. Cond) (m3/h),8553,8553,,,
+Viscosity Index ,,,,,
+COMPOSITION 
+Overall Phase ,Vapour Fraction 1.0000
+,
+COMPONENTS,MOLAR FLOW,MOLE FRACTION,MASS FLOW,MASS FRACTION,LIQUID VOLUME,LIQUID VOLUME
+, (kgmole/h), , (kg/h), ,FLOW   (m3/h),FRACTION 
+CO2,34.3046,0.0003,1509.7407,0.0005,1.8373,0.0003
+H2O,15264.6984,0.1371,274997.8159,0.0905,275.5278,0.0508
+Oxygen,18076.8972,0.1624,578439.0185,0.1904,968.1588,0.1787
+Nitrogen,77925.2673,0.7001,2.182957917e+06,0.7186,4173.5059,0.7702
+MEAmine,0.1699,0.0000,10.3802,0.0000,0.0102,0.0000
+H2S,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Total ,111301.3375,1.0000 ,3.037914873e+06,1.0000 ,5419.0400,1.0000 
+Vapour Phase,Phase Fraction 1.000
+,
+COMPONENTS,MOLAR FLOW,MOLE FRACTION,MASS FLOW,MASS FRACTION,LIQUID VOLUME,LIQUID VOLUME
+, (kgmole/h), , (kg/h), ,FLOW   (m3/h),FRACTION 
+CO2,34.3046,0.0003,1509.7407,0.0005,1.8373,0.0003
+H2O,15264.6984,0.1371,274997.8159,0.0905,275.5278,0.0508
+Oxygen,18076.8972,0.1624,578439.0185,0.1904,968.1588,0.1787
+Nitrogen,77925.2673,0.7001,2.182957917e+06,0.7186,4173.5059,0.7702
+MEAmine,0.1699,0.0000,10.3802,0.0000,0.0102,0.0000
+H2S,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Total ,111301.3375,1.0000 ,3.037914873e+06,1.0000 ,5419.0400,1.0000 
+K VALUE 
+COMPONENTS,MIXED,LIGHT,HEAVY
+CO2,,,
+H2O,,,
+Oxygen,,,
+Nitrogen,,,
+MEAmine,,,
+H2S,,,
+FUGACITY 
+COMPONENTS,VAPOUR (kPa),LIGTH-LIQ (kPa),HEAVY-LIQ (kPa)
+CO2,3.072e-002,,
+H2O,13.61,,
+Oxygen,16.23,,
+Nitrogen,70.01,,
+MEAmine,1.504e-004,,
+H2S,0.0000,,
+Streams Acid Gas Performance 
+H2S Loading  0.0000,Amine Strength (wt %) 3.417e-004
+H2S [Grains/US Gal]  0.0000,Recirculation Rate (m3/h) 5419
+H2S Composition [ppm]  0.0000,Temperature (C) 52.07
+H2S Composition [Grains/100 SCF]  0.0000,Pressure (kPa) 100.0
+CO2 Loading  201.9,Molar Flow Rate [MMSCFD]  2235
+CO2 Composition (Mole %)  3.082e-002,Sulfur Content (Wt %)  0.0000
+Acid Gas Loading  201.9,
+UNIT OPERATIONS 
+FEED TO ,PRODUCT FROM ,LOGICAL CONNECTION 
+,Absorber: Absorber,
+UTILITIES 
+( No utilities reference this stream ) 
+PROCESS UTILITY 
+
+
+Material Stream: #004-Rich Solvent Abs Out,Fluid Package: Basis-1
+,
+,Property Package: Acid Gas - Chemical Solvents
+CONDITIONS 
+,Overall,Vapour Phase,Aqueous Phase,,
+Vapour / Phase Fraction ,0.0000,0.0000,1.0000,,
+Temperature: (C),52.47,52.47,52.47,,
+Pressure: (kPa),105.0,105.0,105.0,,
+Molar Flow (kgmole/h),9.378e+004,2.652,9.378e+004,,
+Mass Flow (kg/h),2.190e+006,73.73,2.190e+006,,
+Std Ideal Liq Vol Flow (m3/h),2219,0.1305,2218,,
+Molar Enthalpy (kJ/kgmole),-2.906e+005,-3.134e+004,-2.906e+005,,
+Molar Entropy (kJ/kgmole-C),-189.7,4.445,-189.7,,
+Heat Flow (kJ/h),-2.725e+010,-8.312e+004,-2.725e+010,,
+Liq Vol Flow @Std Cond (m3/h),2012,0.2032,2012,,
+PROPERTIES 
+,Overall,Vapour Phase,Aqueous Phase,,
+Molecular Weight ,23.35,27.80,23.35,,
+Molar Density (kgmole/m3),44.47,3.883e-002,45.95,,
+Mass Density (kg/m3),1038,1.080,1073,,
+Act. Volume Flow (m3/h),2109,68.30,2041,,
+Mass Enthalpy (kJ/kg),-1.244e+004,-1127,-1.245e+004,,
+Mass Entropy (kJ/kg-C),-8.122,0.1599,-8.123,,
+Heat Capacity (kJ/kgmole-C),80.12,29.93,80.12,,
+Mass Heat Capacity (kJ/kg-C),3.431,1.076,3.431,,
+LHV Molar Basis (Std) (kJ/kgmole),1.361e+005,45.27,1.361e+005,,
+HHV Molar Basis (Std) (kJ/kgmole),1.857e+005,5076,1.857e+005,,
+HHV Mass Basis (Std) (kJ/kg),7952,182.6,7952,,
+CO2 Loading ,0.3992,,0.3992,,
+CO2 Apparent Mole Conc. (kgmole/m3),1.772,,1.832,,
+CO2 Apparent Wt. Conc. (kgmol/kg),1.707e-003,,1.707e-003,,
+LHV Mass Basis (Std) (kJ/kg),5828,1.628,5828,,
+Phase Fraction [Vol. Basis] ,5.882e-005,5.882e-005,0.9999,,
+Phase Fraction [Mass Basis] ,3.367e-005,3.367e-005,1.000,,
+Phase Fraction [Act. Vol. Basis] ,3.238e-002,3.238e-002,0.9676,,
+Mass Exergy (kJ/kg),4.777,,,,
+Partial Pressure of CO2 (kPa),0.6696,,,,
+Cost Based on Flow (Cost/s),0.0000,0.0000,0.0000,,
+Act. Gas Flow (ACT_m3/h),68.30,68.30,,,
+Avg. Liq. Density (kgmole/m3),42.27,20.32,42.27,,
+Specific Heat (kJ/kgmole-C),80.12,29.93,80.12,,
+Std. Gas Flow (STD_m3/h),2.217e+006,62.70,2.217e+006,,
+Std. Ideal Liq. Mass Density (kg/m3),987.1,565.0,987.1,,
+Act. Liq. Flow (m3/s),0.5669,,0.5669,,
+Z Factor ,,0.9988,8.440e-004,,
+Watson K ,9.007,9.659,9.007,,
+User Property ,,,,,
+Partial Pressure of H2S (kPa),0.0000,,,,
+Cp/(Cp - R) ,1.116,1.385,1.116,,
+Cp/Cv ,1.078,1.388,1.078,,
+Ideal Gas Cp/Cv ,1.266,1.386,1.266,,
+Ideal Gas Cp (kJ/kgmole-C),39.60,29.86,39.60,,
+Mass Ideal Gas Cp (kJ/kg-C),1.696,1.074,1.696,,
+Heat of Vap. (kJ/kgmole),,,,,
+Kinematic Viscosity (cSt),1.118,17.96,1.118,,
+Liq. Mass Density (Std. Cond) (kg/m3),1088,362.8,1089,,
+Liq. Vol. Flow (Std. Cond) (m3/h),2012,0.2032,2012,,
+Liquid Fraction ,1.000,0.0000,1.000,,
+Molar Volume (m3/kgmole),2.249e-002,25.75,2.176e-002,,
+Mass Heat of Vap. (kJ/kg),,,,,
+Phase Fraction [Molar Basis] ,0.0000,0.0000,1.0000,,
+Surface Tension (dyne/cm),66.20,,66.20,,
+Thermal Conductivity (W/m-K),0.5963,2.671e-002,0.5963,,
+Bubble Point Pressure (kPa),,,,,
+Viscosity (cP),1.199,1.939e-002,1.199,,
+Cv (Semi-Ideal) (kJ/kgmole-C),71.81,21.62,71.81,,
+Mass Cv (Semi-Ideal) (kJ/kg-C),3.075,0.7774,3.075,,
+Cv (kJ/kgmole-C),74.29,21.56,74.29,,
+Mass Cv (kJ/kg-C),3.181,0.7753,3.182,,
+Cv (Ent. Method) (kJ/kgmole-C),,,,,
+Mass Cv (Ent. Method) (kJ/kg-C),,,,,
+Cp/Cv (Ent. Method) ,,,,,
+Liq. Vol. Flow - Sum(Std. Cond) (m3/h),2012,0.2032,2012,,
+Viscosity Index ,4.737,,,,
+COMPOSITION 
+Overall Phase ,Vapour Fraction 0.0000
+,
+COMPONENTS,MOLAR FLOW,MOLE FRACTION,MASS FLOW,MASS FRACTION,LIQUID VOLUME,LIQUID VOLUME
+, (kgmole/h), , (kg/h), ,FLOW   (m3/h),FRACTION 
+CO2,3738.2019,0.0399,164517.5168,0.0751,200.2099,0.0902
+H2O,80677.7032,0.8603,1.453431413e+06,0.6637,1456.2325,0.6564
+Oxygen,0.9467,0.0000,30.2937,0.0000,0.0507,0.0000
+Nitrogen,2.2231,0.0000,62.2763,0.0000,0.1191,0.0001
+MEAmine,9363.2762,0.0998,571943.7416,0.2612,561.9473,0.2533
+H2S,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Total ,93782.3511,1.0000 ,2.189985241e+06,1.0000 ,2218.5595,1.0000 
+Vapour Phase,Phase Fraction 2.828e-005
+,
+COMPONENTS,MOLAR FLOW,MOLE FRACTION,MASS FLOW,MASS FRACTION,LIQUID VOLUME,LIQUID VOLUME
+, (kgmole/h), , (kg/h), ,FLOW   (m3/h),FRACTION 
+CO2,0.0169,0.0064,0.7442,0.0101,0.0009,0.0069
+H2O,0.3250,0.1225,5.8545,0.0794,0.0059,0.0450
+Oxygen,0.6067,0.2288,19.4147,0.2633,0.0325,0.2490
+Nitrogen,1.7031,0.6422,47.7096,0.6471,0.0912,0.6990
+MEAmine,0.0001,0.0000,0.0054,0.0001,0.0000,0.0000
+H2S,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Total ,2.6518,1.0000 ,73.7284,1.0000 ,0.1305,1.0000 
+Aqueous Phase,Phase Fraction 1.000
+,
+COMPONENTS,MOLAR FLOW,MOLE FRACTION,MASS FLOW,MASS FRACTION,LIQUID VOLUME,LIQUID VOLUME
+, (kgmole/h), , (kg/h), ,FLOW   (m3/h),FRACTION 
+CO2,3738.1850,0.0399,164516.7726,0.0751,200.2090,0.0902
+H2O,80677.3782,0.8603,1.453425558e+06,0.6637,1456.2267,0.6564
+Oxygen,0.3400,0.0000,10.8789,0.0000,0.0182,0.0000
+Nitrogen,0.5200,0.0000,14.5667,0.0000,0.0278,0.0000
+MEAmine,9363.2761,0.0998,571943.7362,0.2612,561.9473,0.2533
+H2S,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Total ,93779.6993,1.0000 ,2.189911513e+06,1.0000 ,2218.4290,1.0000 
+K VALUE 
+COMPONENTS,MIXED,LIGHT,HEAVY
+CO2,0.1600,,0.1600
+H2O,0.1425,,0.1425
+Oxygen,6.311e+004,,6.311e+004
+Nitrogen,1.158e+005,,1.158e+005
+MEAmine,3.327e-004,,3.327e-004
+H2S,0.0000,,0.0000
+FUGACITY 
+COMPONENTS,VAPOUR (kPa),LIGTH-LIQ (kPa),HEAVY-LIQ (kPa)
+CO2,0.6673,,0.6673
+H2O,12.77,,12.77
+Oxygen,24.01,,24.01
+Nitrogen,67.43,,67.43
+MEAmine,3.433e-003,,3.433e-003
+H2S,0.0000,,0.0000
+Streams Acid Gas Performance 
+H2S Loading  0.0000,Amine Strength (wt %) 26.12
+H2S [Grains/US Gal]  0.0000,Recirculation Rate (m3/h) 2219
+H2S Composition [ppm]  0.0000,Temperature (C) 52.47
+H2S Composition [Grains/100 SCF]  0.0000,Pressure (kPa) 105.0
+CO2 Loading  0.3992,Molar Flow Rate [MMSCFD]  1883
+CO2 Composition (Mole %)  3.986,Sulfur Content (Wt %)  0.0000
+Acid Gas Loading  0.3992,
+UNIT OPERATIONS 
+FEED TO ,PRODUCT FROM ,LOGICAL CONNECTION 
+Pump: Pump,Absorber: Absorber,
+UTILITIES 
+( No utilities reference this stream ) 
+PROCESS UTILITY 
+
+
+Material Stream: #005-Rich Solvent Pump Out,Fluid Package: Basis-1
+,
+,Property Package: Acid Gas - Chemical Solvents
+CONDITIONS 
+,Overall,Vapour Phase,Aqueous Phase,,
+Vapour / Phase Fraction ,0.0000,0.0000,1.0000,,
+Temperature: (C),52.48,52.48,52.48,,
+Pressure: (kPa),110.0,110.0,110.0,,
+Molar Flow (kgmole/h),9.378e+004,2.582,9.378e+004,,
+Mass Flow (kg/h),2.190e+006,71.92,2.190e+006,,
+Std Ideal Liq Vol Flow (m3/h),2219,0.1276,2218,,
+Molar Enthalpy (kJ/kgmole),-2.906e+005,-2.990e+004,-2.906e+005,,
+Molar Entropy (kJ/kgmole-C),-189.7,4.211,-189.7,,
+Heat Flow (kJ/h),-2.725e+010,-7.719e+004,-2.725e+010,,
+Liq Vol Flow @Std Cond (m3/h),2012,0.1989,2012,,
+PROPERTIES 
+,Overall,Vapour Phase,Aqueous Phase,,
+Molecular Weight ,23.35,27.85,23.35,,
+Molar Density (kgmole/m3),44.57,4.068e-002,45.95,,
+Mass Density (kg/m3),1041,1.133,1073,,
+Act. Volume Flow (m3/h),2104,63.48,2041,,
+Mass Enthalpy (kJ/kg),-1.244e+004,-1073,-1.244e+004,,
+Mass Entropy (kJ/kg-C),-8.124,0.1512,-8.124,,
+Heat Capacity (kJ/kgmole-C),80.12,29.90,80.12,,
+Mass Heat Capacity (kJ/kg-C),3.431,1.074,3.431,,
+LHV Molar Basis (Std) (kJ/kgmole),1.361e+005,43.25,1.361e+005,,
+HHV Molar Basis (Std) (kJ/kgmole),1.857e+005,4847,1.857e+005,,
+HHV Mass Basis (Std) (kJ/kg),7952,174.0,7952,,
+CO2 Loading ,0.3992,,0.3992,,
+CO2 Apparent Mole Conc. (kgmole/m3),1.776,,1.832,,
+CO2 Apparent Wt. Conc. (kgmol/kg),1.707e-003,,1.707e-003,,
+LHV Mass Basis (Std) (kJ/kg),5828,1.553,5828,,
+Phase Fraction [Vol. Basis] ,5.750e-005,5.750e-005,0.9999,,
+Phase Fraction [Mass Basis] ,3.284e-005,3.284e-005,1.000,,
+Phase Fraction [Act. Vol. Basis] ,3.016e-002,3.016e-002,0.9698,,
+Mass Exergy (kJ/kg),5.179,,,,
+Partial Pressure of CO2 (kPa),0.6698,,,,
+Cost Based on Flow (Cost/s),0.0000,0.0000,0.0000,,
+Act. Gas Flow (ACT_m3/h),63.48,63.48,,,
+Avg. Liq. Density (kgmole/m3),42.27,20.24,42.27,,
+Specific Heat (kJ/kgmole-C),80.12,29.90,80.12,,
+Std. Gas Flow (STD_m3/h),2.217e+006,61.05,2.217e+006,,
+Std. Ideal Liq. Mass Density (kg/m3),987.1,563.8,987.1,,
+Act. Liq. Flow (m3/s),0.5669,,0.5669,,
+Z Factor ,,0.9988,8.842e-004,,
+Watson K ,9.007,9.661,9.007,,
+User Property ,,,,,
+Partial Pressure of H2S (kPa),0.0000,,,,
+Cp/(Cp - R) ,1.116,1.385,1.116,,
+Cp/Cv ,1.078,1.389,1.078,,
+Ideal Gas Cp/Cv ,1.266,1.386,1.266,,
+Ideal Gas Cp (kJ/kgmole-C),39.60,29.83,39.60,,
+Mass Ideal Gas Cp (kJ/kg-C),1.696,1.071,1.696,,
+Heat of Vap. (kJ/kgmole),,,,,
+Kinematic Viscosity (cSt),1.118,17.13,1.118,,
+Liq. Mass Density (Std. Cond) (kg/m3),1088,361.6,1089,,
+Liq. Vol. Flow (Std. Cond) (m3/h),2012,0.1989,2012,,
+Liquid Fraction ,1.000,0.0000,1.000,,
+Molar Volume (m3/kgmole),2.244e-002,24.58,2.176e-002,,
+Mass Heat of Vap. (kJ/kg),,,,,
+Phase Fraction [Molar Basis] ,0.0000,0.0000,1.0000,,
+Surface Tension (dyne/cm),66.20,,66.20,,
+Thermal Conductivity (W/m-K),0.5963,2.676e-002,0.5963,,
+Bubble Point Pressure (kPa),,,,,
+Viscosity (cP),1.199,1.940e-002,1.199,,
+Cv (Semi-Ideal) (kJ/kgmole-C),71.81,21.59,71.81,,
+Mass Cv (Semi-Ideal) (kJ/kg-C),3.075,0.7751,3.075,,
+Cv (kJ/kgmole-C),74.29,21.53,74.29,,
+Mass Cv (kJ/kg-C),3.181,0.7729,3.181,,
+Cv (Ent. Method) (kJ/kgmole-C),,,,,
+Mass Cv (Ent. Method) (kJ/kg-C),,,,,
+Cp/Cv (Ent. Method) ,,,,,
+Liq. Vol. Flow - Sum(Std. Cond) (m3/h),2012,0.1989,2012,,
+Viscosity Index ,4.736,,,,
+COMPOSITION 
+Overall Phase ,Vapour Fraction 0.0000
+,
+COMPONENTS,MOLAR FLOW,MOLE FRACTION,MASS FLOW,MASS FRACTION,LIQUID VOLUME,LIQUID VOLUME
+, (kgmole/h), , (kg/h), ,FLOW   (m3/h),FRACTION 
+CO2,3738.2019,0.0399,164517.5168,0.0751,200.2099,0.0902
+H2O,80677.7032,0.8603,1.453431413e+06,0.6637,1456.2325,0.6564
+Oxygen,0.9467,0.0000,30.2937,0.0000,0.0507,0.0000
+Nitrogen,2.2231,0.0000,62.2763,0.0000,0.1191,0.0001
+MEAmine,9363.2762,0.0998,571943.7416,0.2612,561.9473,0.2533
+H2S,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Total ,93782.3511,1.0000 ,2.189985241e+06,1.0000 ,2218.5595,1.0000 
+Vapour Phase,Phase Fraction 2.753e-005
+,
+COMPONENTS,MOLAR FLOW,MOLE FRACTION,MASS FLOW,MASS FRACTION,LIQUID VOLUME,LIQUID VOLUME
+, (kgmole/h), , (kg/h), ,FLOW   (m3/h),FRACTION 
+CO2,0.0157,0.0061,0.6919,0.0096,0.0008,0.0066
+H2O,0.3022,0.1170,5.4434,0.0757,0.0055,0.0428
+Oxygen,0.5907,0.2288,18.9001,0.2628,0.0316,0.2480
+Nitrogen,1.6734,0.6481,46.8780,0.6518,0.0896,0.7026
+MEAmine,0.0001,0.0000,0.0050,0.0001,0.0000,0.0000
+H2S,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Total ,2.5820,1.0000 ,71.9185,1.0000 ,0.1276,1.0000 
+Aqueous Phase,Phase Fraction 1.000
+,
+COMPONENTS,MOLAR FLOW,MOLE FRACTION,MASS FLOW,MASS FRACTION,LIQUID VOLUME,LIQUID VOLUME
+, (kgmole/h), , (kg/h), ,FLOW   (m3/h),FRACTION 
+CO2,3738.1862,0.0399,164516.8249,0.0751,200.2090,0.0902
+H2O,80677.4010,0.8603,1.453425970e+06,0.6637,1456.2271,0.6564
+Oxygen,0.3561,0.0000,11.3935,0.0000,0.0191,0.0000
+Nitrogen,0.5497,0.0000,15.3983,0.0000,0.0294,0.0000
+MEAmine,9363.2761,0.0998,571943.7366,0.2612,561.9473,0.2533
+H2S,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Total ,93779.7690,1.0000 ,2.189913323e+06,1.0000 ,2218.4319,1.0000 
+K VALUE 
+COMPONENTS,MIXED,LIGHT,HEAVY
+CO2,0.1528,,0.1528
+H2O,0.1360,,0.1360
+Oxygen,6.025e+004,,6.025e+004
+Nitrogen,1.106e+005,,1.106e+005
+MEAmine,3.178e-004,,3.178e-004
+H2S,0.0000,,0.0000
+FUGACITY 
+COMPONENTS,VAPOUR (kPa),LIGTH-LIQ (kPa),HEAVY-LIQ (kPa)
+CO2,0.6674,,0.6674
+H2O,12.77,,12.77
+Oxygen,25.15,,25.15
+Nitrogen,71.28,,71.28
+MEAmine,3.434e-003,,3.434e-003
+H2S,0.0000,,0.0000
+Streams Acid Gas Performance 
+H2S Loading  0.0000,Amine Strength (wt %) 26.12
+H2S [Grains/US Gal]  0.0000,Recirculation Rate (m3/h) 2219
+H2S Composition [ppm]  0.0000,Temperature (C) 52.48
+H2S Composition [Grains/100 SCF]  0.0000,Pressure (kPa) 110.0
+CO2 Loading  0.3992,Molar Flow Rate [MMSCFD]  1883
+CO2 Composition (Mole %)  3.986,Sulfur Content (Wt %)  0.0000
+Acid Gas Loading  0.3992,
+UNIT OPERATIONS 
+FEED TO ,PRODUCT FROM ,LOGICAL CONNECTION 
+Heat Exchanger: E-100,Pump: Pump,
+UTILITIES 
+( No utilities reference this stream ) 
+PROCESS UTILITY 
+
+
+Material Stream: #006-Rich Solvent Stripin,Fluid Package: Basis-1
+,
+,Property Package: Acid Gas - Chemical Solvents
+CONDITIONS 
+,Overall,Vapour Phase,Aqueous Phase,,
+Vapour / Phase Fraction ,0.0000,0.0000,1.0000,,
+Temperature: (C),70.00,70.00,70.00,,
+Pressure: (kPa),105.0,105.0,105.0,,
+Molar Flow (kgmole/h),9.378e+004,3.612,9.378e+004,,
+Mass Flow (kg/h),2.190e+006,95.86,2.190e+006,,
+Std Ideal Liq Vol Flow (m3/h),2219,0.1584,2218,,
+Molar Enthalpy (kJ/kgmole),-2.892e+005,-7.714e+004,-2.892e+005,,
+Molar Entropy (kJ/kgmole-C),-185.5,1.231,-185.5,,
+Heat Flow (kJ/h),-2.712e+010,-2.786e+005,-2.712e+010,,
+Liq Vol Flow @Std Cond (m3/h),2012,0.2370,2012,,
+PROPERTIES 
+,Overall,Vapour Phase,Aqueous Phase,,
+Molecular Weight ,23.35,26.54,23.35,,
+Molar Density (kgmole/m3),43.44,3.688e-002,45.50,,
+Mass Density (kg/m3),1014,0.9788,1063,,
+Act. Volume Flow (m3/h),2159,97.93,2061,,
+Mass Enthalpy (kJ/kg),-1.238e+004,-2906,-1.238e+004,,
+Mass Entropy (kJ/kg-C),-7.942,4.638e-002,-7.942,,
+Heat Capacity (kJ/kgmole-C),81.30,30.97,81.30,,
+Mass Heat Capacity (kJ/kg-C),3.482,1.167,3.482,,
+LHV Molar Basis (Std) (kJ/kgmole),1.361e+005,174.0,1.361e+005,,
+HHV Molar Basis (Std) (kJ/kgmole),1.857e+005,1.141e+004,1.857e+005,,
+HHV Mass Basis (Std) (kJ/kg),7952,429.9,7952,,
+CO2 Loading ,0.3992,,0.3992,,
+CO2 Apparent Mole Conc. (kgmole/m3),1.732,,1.814,,
+CO2 Apparent Wt. Conc. (kgmol/kg),1.707e-003,,1.707e-003,,
+LHV Mass Basis (Std) (kJ/kg),5828,6.555,5828,,
+Phase Fraction [Vol. Basis] ,7.138e-005,7.138e-005,0.9999,,
+Phase Fraction [Mass Basis] ,4.377e-005,4.377e-005,1.000,,
+Phase Fraction [Act. Vol. Basis] ,4.536e-002,4.536e-002,0.9546,,
+Mass Exergy (kJ/kg),11.57,,,,
+Partial Pressure of CO2 (kPa),3.292,,,,
+Cost Based on Flow (Cost/s),0.0000,0.0000,0.0000,,
+Act. Gas Flow (ACT_m3/h),97.93,97.93,,,
+Avg. Liq. Density (kgmole/m3),42.27,22.81,42.27,,
+Specific Heat (kJ/kgmole-C),81.30,30.97,81.30,,
+Std. Gas Flow (STD_m3/h),2.217e+006,85.40,2.217e+006,,
+Std. Ideal Liq. Mass Density (kg/m3),987.1,605.3,987.1,,
+Act. Liq. Flow (m3/s),0.5725,,0.5725,,
+Z Factor ,,0.9979,8.088e-004,,
+Watson K ,9.007,9.613,9.007,,
+User Property ,,,,,
+Partial Pressure of H2S (kPa),0.0000,,,,
+Cp/(Cp - R) ,1.114,1.367,1.114,,
+Cp/Cv ,1.114,1.372,1.114,,
+Ideal Gas Cp/Cv ,1.262,1.369,1.262,,
+Ideal Gas Cp (kJ/kgmole-C),40.06,30.87,40.06,,
+Mass Ideal Gas Cp (kJ/kg-C),1.716,1.163,1.716,,
+Heat of Vap. (kJ/kgmole),,,,,
+Kinematic Viscosity (cSt),0.8462,19.77,0.8462,,
+Liq. Mass Density (Std. Cond) (kg/m3),1088,404.5,1089,,
+Liq. Vol. Flow (Std. Cond) (m3/h),2012,0.2370,2012,,
+Liquid Fraction ,1.000,0.0000,1.000,,
+Molar Volume (m3/kgmole),2.302e-002,27.11,2.198e-002,,
+Mass Heat of Vap. (kJ/kg),,,,,
+Phase Fraction [Molar Basis] ,0.0000,0.0000,1.0000,,
+Surface Tension (dyne/cm),63.28,,63.28,,
+Thermal Conductivity (W/m-K),0.6080,2.665e-002,0.6080,,
+Bubble Point Pressure (kPa),,,,,
+Viscosity (cP),0.8992,1.935e-002,0.8992,,
+Cv (Semi-Ideal) (kJ/kgmole-C),72.99,22.65,72.99,,
+Mass Cv (Semi-Ideal) (kJ/kg-C),3.126,0.8536,3.126,,
+Cv (kJ/kgmole-C),72.97,22.57,72.97,,
+Mass Cv (kJ/kg-C),3.125,0.8504,3.125,,
+Cv (Ent. Method) (kJ/kgmole-C),,,,,
+Mass Cv (Ent. Method) (kJ/kg-C),,,,,
+Cp/Cv (Ent. Method) ,,,,,
+Liq. Vol. Flow - Sum(Std. Cond) (m3/h),2012,0.2370,2012,,
+Viscosity Index ,0.8526,,,,
+COMPOSITION 
+Overall Phase ,Vapour Fraction 0.0000
+,
+COMPONENTS,MOLAR FLOW,MOLE FRACTION,MASS FLOW,MASS FRACTION,LIQUID VOLUME,LIQUID VOLUME
+, (kgmole/h), , (kg/h), ,FLOW   (m3/h),FRACTION 
+CO2,3738.2019,0.0399,164517.5168,0.0751,200.2099,0.0902
+H2O,80677.7032,0.8603,1.453431413e+06,0.6637,1456.2325,0.6564
+Oxygen,0.9467,0.0000,30.2937,0.0000,0.0507,0.0000
+Nitrogen,2.2231,0.0000,62.2763,0.0000,0.1191,0.0001
+MEAmine,9363.2762,0.0998,571943.7416,0.2612,561.9473,0.2533
+H2S,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Total ,93782.3511,1.0000 ,2.189985241e+06,1.0000 ,2218.5595,1.0000 
+Vapour Phase,Phase Fraction 3.851e-005
+,
+COMPONENTS,MOLAR FLOW,MOLE FRACTION,MASS FLOW,MASS FRACTION,LIQUID VOLUME,LIQUID VOLUME
+, (kgmole/h), , (kg/h), ,FLOW   (m3/h),FRACTION 
+CO2,0.1132,0.0314,4.9836,0.0520,0.0061,0.0383
+H2O,0.9878,0.2735,17.7954,0.1856,0.0178,0.1126
+Oxygen,0.6849,0.1896,21.9149,0.2286,0.0367,0.2316
+Nitrogen,1.8253,0.5054,51.1342,0.5334,0.0978,0.6173
+MEAmine,0.0005,0.0001,0.0282,0.0003,0.0000,0.0002
+H2S,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Total ,3.6117,1.0000 ,95.8563,1.0000 ,0.1584,1.0000 
+Aqueous Phase,Phase Fraction 1.000
+,
+COMPONENTS,MOLAR FLOW,MOLE FRACTION,MASS FLOW,MASS FRACTION,LIQUID VOLUME,LIQUID VOLUME
+, (kgmole/h), , (kg/h), ,FLOW   (m3/h),FRACTION 
+CO2,3738.0886,0.0399,164512.5332,0.0751,200.2038,0.0902
+H2O,80676.7154,0.8603,1.453413618e+06,0.6637,1456.2147,0.6564
+Oxygen,0.2618,0.0000,8.3788,0.0000,0.0140,0.0000
+Nitrogen,0.3977,0.0000,11.1421,0.0000,0.0213,0.0000
+MEAmine,9363.2757,0.0998,571943.7135,0.2612,561.9473,0.2533
+H2S,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Total ,93778.7394,1.0000 ,2.189889385e+06,1.0000 ,2218.4011,1.0000 
+K VALUE 
+COMPONENTS,MIXED,LIGHT,HEAVY
+CO2,0.7866,,0.7866
+H2O,0.3179,,0.3179
+Oxygen,6.791e+004,,6.791e+004
+Nitrogen,1.192e+005,,1.192e+005
+MEAmine,1.278e-003,,1.278e-003
+H2S,0.0000,,0.0000
+FUGACITY 
+COMPONENTS,VAPOUR (kPa),LIGTH-LIQ (kPa),HEAVY-LIQ (kPa)
+CO2,3.282,,3.282
+H2O,28.48,,28.48
+Oxygen,19.91,,19.91
+Nitrogen,53.09,,53.09
+MEAmine,1.317e-002,,1.317e-002
+H2S,0.0000,,0.0000
+Streams Acid Gas Performance 
+H2S Loading  0.0000,Amine Strength (wt %) 26.12
+H2S [Grains/US Gal]  0.0000,Recirculation Rate (m3/h) 2219
+H2S Composition [ppm]  0.0000,Temperature (C) 70.00
+H2S Composition [Grains/100 SCF]  0.0000,Pressure (kPa) 105.0
+CO2 Loading  0.3992,Molar Flow Rate [MMSCFD]  1883
+CO2 Composition (Mole %)  3.986,Sulfur Content (Wt %)  0.0000
+Acid Gas Loading  0.3992,
+UNIT OPERATIONS 
+FEED TO ,PRODUCT FROM ,LOGICAL CONNECTION 
+Distillation: Stripper,Heat Exchanger: E-100,
+UTILITIES 
+( No utilities reference this stream ) 
+PROCESS UTILITY 
+
+
+Material Stream: #008-Hot Lean Solvent,Fluid Package: Basis-1
+,
+,Property Package: Acid Gas - Chemical Solvents
+CONDITIONS 
+,Overall,Vapour Phase,Aqueous Phase,,
+Vapour / Phase Fraction ,0.0000,0.0000,1.0000,,
+Temperature: (C),104.3,104.3,104.3,,
+Pressure: (kPa),105.0,105.0,105.0,,
+Molar Flow (kgmole/h),7.902e+004,1.347e-002,7.902e+004,,
+Mass Flow (kg/h),1.856e+006,0.2480,1.856e+006,,
+Std Ideal Liq Vol Flow (m3/h),1860,2.495e-004,1860,,
+Molar Enthalpy (kJ/kgmole),-2.809e+005,-2.403e+005,-2.809e+005,,
+Molar Entropy (kJ/kgmole-C),-181.4,-37.02,-181.4,,
+Heat Flow (kJ/h),-2.220e+010,-3236,-2.220e+010,,
+Liq Vol Flow @Std Cond (m3/h),1782,2.458e-004,1782,,
+PROPERTIES 
+,Overall,Vapour Phase,Aqueous Phase,,
+Molecular Weight ,23.49,18.42,23.49,,
+Molar Density (kgmole/m3),42.09,3.376e-002,42.09,,
+Mass Density (kg/m3),988.6,0.6218,988.8,,
+Act. Volume Flow (m3/h),1878,0.3989,1877,,
+Mass Enthalpy (kJ/kg),-1.196e+004,-1.305e+004,-1.196e+004,,
+Mass Entropy (kJ/kg-C),-7.724,-2.010,-7.724,,
+Heat Capacity (kJ/kgmole-C),88.46,34.78,88.46,,
+Mass Heat Capacity (kJ/kg-C),3.766,1.888,3.766,,
+LHV Molar Basis (Std) (kJ/kgmole),1.612e+005,5745,1.612e+005,,
+HHV Molar Basis (Std) (kJ/kgmole),2.138e+005,4.684e+004,2.138e+005,,
+HHV Mass Basis (Std) (kJ/kg),9101,2543,9101,,
+CO2 Loading ,0.1238,,0.1238,,
+CO2 Apparent Mole Conc. (kgmole/m3),0.6163,,0.6164,,
+CO2 Apparent Wt. Conc. (kgmol/kg),6.234e-004,,6.234e-004,,
+LHV Mass Basis (Std) (kJ/kg),6864,311.9,6864,,
+Phase Fraction [Vol. Basis] ,1.342e-007,1.342e-007,1.000,,
+Phase Fraction [Mass Basis] ,1.336e-007,1.336e-007,1.000,,
+Phase Fraction [Act. Vol. Basis] ,2.125e-004,2.125e-004,0.9998,,
+Mass Exergy (kJ/kg),34.47,,,,
+Partial Pressure of CO2 (kPa),0.0000,,,,
+Cost Based on Flow (Cost/s),0.0000,0.0000,0.0000,,
+Act. Gas Flow (ACT_m3/h),,,,,
+Avg. Liq. Density (kgmole/m3),42.49,53.96,42.49,,
+Specific Heat (kJ/kgmole-C),88.46,34.78,88.46,,
+Std. Gas Flow (STD_m3/h),1.868e+006,0.3184,1.868e+006,,
+Std. Ideal Liq. Mass Density (kg/m3),998.1,994.0,998.1,,
+Act. Liq. Flow (m3/s),0.5214,,0.5214,,
+Z Factor ,,0.9913,7.949e-004,,
+Watson K ,9.063,8.826,9.063,,
+User Property ,,,,,
+Partial Pressure of H2S (kPa),0.0000,,,,
+Cp/(Cp - R) ,1.104,1.314,1.104,,
+Cp/Cv ,0.2846,1.327,0.2846,,
+Ideal Gas Cp/Cv ,1.247,1.318,1.247,,
+Ideal Gas Cp (kJ/kgmole-C),42.00,34.50,42.00,,
+Mass Ideal Gas Cp (kJ/kg-C),1.788,1.873,1.788,,
+Heat of Vap. (kJ/kgmole),,,,,
+Kinematic Viscosity (cSt),0.5660,20.66,0.5660,,
+Liq. Mass Density (Std. Cond) (kg/m3),1042,1009,1042,,
+Liq. Vol. Flow (Std. Cond) (m3/h),1782,2.458e-004,1782,,
+Liquid Fraction ,1.000,0.0000,1.000,,
+Molar Volume (m3/kgmole),2.376e-002,29.62,2.376e-002,,
+Mass Heat of Vap. (kJ/kg),,,,,
+Phase Fraction [Molar Basis] ,0.0000,0.0000,1.0000,,
+Surface Tension (dyne/cm),51.21,,51.21,,
+Thermal Conductivity (W/m-K),0.5375,2.470e-002,0.5375,,
+Bubble Point Pressure (kPa),,,,,
+Viscosity (cP),0.5597,1.284e-002,0.5597,,
+Cv (Semi-Ideal) (kJ/kgmole-C),80.14,26.46,80.14,,
+Mass Cv (Semi-Ideal) (kJ/kg-C),3.412,1.437,3.412,,
+Cv (kJ/kgmole-C),310.8,26.22,310.8,,
+Mass Cv (kJ/kg-C),13.23,1.423,13.23,,
+Cv (Ent. Method) (kJ/kgmole-C),,,,,
+Mass Cv (Ent. Method) (kJ/kg-C),,,,,
+Cp/Cv (Ent. Method) ,,,,,
+Liq. Vol. Flow - Sum(Std. Cond) (m3/h),1782,0.0000,1782,,
+Viscosity Index ,-5.961,,,,
+COMPOSITION 
+Overall Phase ,Vapour Fraction 0.0000
+,
+COMPONENTS,MOLAR FLOW,MOLE FRACTION,MASS FLOW,MASS FRACTION,LIQUID VOLUME,LIQUID VOLUME
+, (kgmole/h), , (kg/h), ,FLOW   (m3/h),FRACTION 
+CO2,1157.0597,0.0146,50921.9640,0.0274,61.9696,0.0333
+H2O,68512.1463,0.8671,1.234265500e+06,0.6650,1236.6442,0.6650
+Oxygen,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Nitrogen,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+MEAmine,9347.5513,0.1183,570983.2086,0.3076,561.0036,0.3017
+H2S,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Total ,79016.7573,1.0000 ,1.856170672e+06,1.0000 ,1859.6174,1.0000 
+Vapour Phase,Phase Fraction 1.704e-007
+,
+COMPONENTS,MOLAR FLOW,MOLE FRACTION,MASS FLOW,MASS FRACTION,LIQUID VOLUME,LIQUID VOLUME
+, (kgmole/h), , (kg/h), ,FLOW   (m3/h),FRACTION 
+CO2,0.0001,0.0086,0.0051,0.0205,0.0000,0.0248
+H2O,0.0133,0.9872,0.2395,0.9655,0.0002,0.9616
+Oxygen,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Nitrogen,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+MEAmine,0.0001,0.0042,0.0035,0.0140,0.0000,0.0137
+H2S,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Total ,0.0135,1.0000 ,0.2480,1.0000 ,0.0002,1.0000 
+Aqueous Phase,Phase Fraction 1.000
+,
+COMPONENTS,MOLAR FLOW,MOLE FRACTION,MASS FLOW,MASS FRACTION,LIQUID VOLUME,LIQUID VOLUME
+, (kgmole/h), , (kg/h), ,FLOW   (m3/h),FRACTION 
+CO2,1157.0595,0.0146,50921.9589,0.0274,61.9696,0.0333
+H2O,68512.1330,0.8671,1.234265260e+06,0.6650,1236.6440,0.6650
+Oxygen,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Nitrogen,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+MEAmine,9347.5513,0.1183,570983.2051,0.3076,561.0036,0.3017
+H2S,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Total ,79016.7439,1.0000 ,1.856170424e+06,1.0000 ,1859.6171,1.0000 
+K VALUE 
+COMPONENTS,MIXED,LIGHT,HEAVY
+CO2,0.5859,,0.5859
+H2O,1.139,,1.139
+Oxygen,0.0000,,0.0000
+Nitrogen,0.0000,,0.0000
+MEAmine,3.563e-002,,3.563e-002
+H2S,0.0000,,0.0000
+FUGACITY 
+COMPONENTS,VAPOUR (kPa),LIGTH-LIQ (kPa),HEAVY-LIQ (kPa)
+CO2,0.9010,,0.9010
+H2O,102.8,,102.8
+Oxygen,0.0000,,0.0000
+Nitrogen,0.0000,,0.0000
+MEAmine,0.4318,,0.4318
+H2S,0.0000,,0.0000
+Streams Acid Gas Performance 
+H2S Loading  0.0000,Amine Strength (wt %) 30.76
+H2S [Grains/US Gal]  0.0000,Recirculation Rate (m3/h) 1860
+H2S Composition [ppm]  0.0000,Temperature (C) 104.3
+H2S Composition [Grains/100 SCF]  0.0000,Pressure (kPa) 105.0
+CO2 Loading  0.1238,Molar Flow Rate [MMSCFD]  1586
+CO2 Composition (Mole %)  1.464,Sulfur Content (Wt %)  0.0000
+Acid Gas Loading  0.1238,
+UNIT OPERATIONS 
+FEED TO ,PRODUCT FROM ,LOGICAL CONNECTION 
+Heat Exchanger: E-100,Distillation: Stripper,
+UTILITIES 
+( No utilities reference this stream ) 
+PROCESS UTILITY 
+
+
+Material Stream: #007-CO2 Product,Fluid Package: Basis-1
+,
+,Property Package: Acid Gas - Chemical Solvents
+CONDITIONS 
+,Overall,Vapour Phase,,,
+Vapour / Phase Fraction ,1.0000,1.0000,,,
+Temperature: (C),38.22,38.22,,,
+Pressure: (kPa),100.0,100.0,,,
+Molar Flow (kgmole/h),2750,2750,,,
+Mass Flow (kg/h),1.161e+005,1.161e+005,,,
+Std Ideal Liq Vol Flow (m3/h),140.7,140.7,,,
+Molar Enthalpy (kJ/kgmole),-3.823e+005,-3.823e+005,,,
+Molar Entropy (kJ/kgmole-C),3.455,3.455,,,
+Heat Flow (kJ/h),-1.051e+009,-1.051e+009,,,
+Liq Vol Flow @Std Cond (m3/h),140.9,140.9,,,
+PROPERTIES 
+,Overall,Vapour Phase,,,
+Molecular Weight ,42.23,42.23,,,
+Molar Density (kgmole/m3),3.883e-002,3.883e-002,,,
+Mass Density (kg/m3),1.640,1.640,,,
+Act. Volume Flow (m3/h),7.083e+004,7.083e+004,,,
+Mass Enthalpy (kJ/kg),-9053,-9053,,,
+Mass Entropy (kJ/kg-C),8.180e-002,8.180e-002,,,
+Heat Capacity (kJ/kgmole-C),37.67,37.67,,,
+Mass Heat Capacity (kJ/kg-C),0.8920,0.8920,,,
+LHV Molar Basis (Std) (kJ/kgmole),2.654e-003,2.654e-003,,,
+HHV Molar Basis (Std) (kJ/kgmole),2773,2773,,,
+HHV Mass Basis (Std) (kJ/kg),65.66,65.66,,,
+CO2 Loading ,,,,,
+CO2 Apparent Mole Conc. (kgmole/m3),,,,,
+CO2 Apparent Wt. Conc. (kgmol/kg),,,,,
+LHV Mass Basis (Std) (kJ/kg),6.283e-005,6.283e-005,,,
+Phase Fraction [Vol. Basis] ,1.000,1.000,,,
+Phase Fraction [Mass Basis] ,1.000,1.000,,,
+Phase Fraction [Act. Vol. Basis] ,1.000,1.000,,,
+Mass Exergy (kJ/kg),0.4277,,,,
+Partial Pressure of CO2 (kPa),93.12,,,,
+Cost Based on Flow (Cost/s),0.0000,0.0000,,,
+Act. Gas Flow (ACT_m3/h),7.083e+004,7.083e+004,,,
+Avg. Liq. Density (kgmole/m3),19.55,19.55,,,
+Specific Heat (kJ/kgmole-C),37.67,37.67,,,
+Std. Gas Flow (STD_m3/h),6.502e+004,6.502e+004,,,
+Std. Ideal Liq. Mass Density (kg/m3),825.6,825.6,,,
+Act. Liq. Flow (m3/s),,,,,
+Z Factor ,0.9949,0.9949,,,
+Watson K ,8.564,8.564,,,
+User Property ,,,,,
+Partial Pressure of H2S (kPa),0.0000,,,,
+Cp/(Cp - R) ,1.283,1.283,,,
+Cp/Cv ,1.291,1.291,,,
+Ideal Gas Cp/Cv ,1.285,1.285,,,
+Ideal Gas Cp (kJ/kgmole-C),37.47,37.47,,,
+Mass Ideal Gas Cp (kJ/kg-C),0.8871,0.8871,,,
+Heat of Vap. (kJ/kgmole),,,,,
+Kinematic Viscosity (cSt),9.481,9.481,,,
+Liq. Mass Density (Std. Cond) (kg/m3),824.5,824.5,,,
+Liq. Vol. Flow (Std. Cond) (m3/h),140.9,140.9,,,
+Liquid Fraction ,0.0000,0.0000,,,
+Molar Volume (m3/kgmole),25.76,25.76,,,
+Mass Heat of Vap. (kJ/kg),,,,,
+Phase Fraction [Molar Basis] ,1.0000,1.0000,,,
+Surface Tension (dyne/cm),,,,,
+Thermal Conductivity (W/m-K),1.768e-002,1.768e-002,,,
+Bubble Point Pressure (kPa),,,,,
+Viscosity (cP),1.555e-002,1.555e-002,,,
+Cv (Semi-Ideal) (kJ/kgmole-C),29.36,29.36,,,
+Mass Cv (Semi-Ideal) (kJ/kg-C),0.6952,0.6952,,,
+Cv (kJ/kgmole-C),29.18,29.18,,,
+Mass Cv (kJ/kg-C),0.6910,0.6910,,,
+Cv (Ent. Method) (kJ/kgmole-C),,,,,
+Mass Cv (Ent. Method) (kJ/kg-C),,,,,
+Cp/Cv (Ent. Method) ,,,,,
+Liq. Vol. Flow - Sum(Std. Cond) (m3/h),140.9,140.9,,,
+Viscosity Index ,,,,,
+COMPOSITION 
+Overall Phase ,Vapour Fraction 1.0000
+,
+COMPONENTS,MOLAR FLOW,MOLE FRACTION,MASS FLOW,MASS FRACTION,LIQUID VOLUME,LIQUID VOLUME
+, (kgmole/h), , (kg/h), ,FLOW   (m3/h),FRACTION 
+CO2,2560.8601,0.9312,112702.9400,0.9704,137.1540,0.9749
+H2O,185.9703,0.0676,3350.3075,0.0288,3.3568,0.0239
+Oxygen,0.9466,0.0003,30.2909,0.0003,0.0507,0.0004
+Nitrogen,2.2230,0.0008,62.2733,0.0005,0.1191,0.0008
+MEAmine,0.0000,0.0000,0.0003,0.0000,0.0000,0.0000
+H2S,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Total ,2750.0000,1.0000 ,116145.8121,1.0000 ,140.6806,1.0000 
+Vapour Phase,Phase Fraction 1.000
+,
+COMPONENTS,MOLAR FLOW,MOLE FRACTION,MASS FLOW,MASS FRACTION,LIQUID VOLUME,LIQUID VOLUME
+, (kgmole/h), , (kg/h), ,FLOW   (m3/h),FRACTION 
+CO2,2560.8601,0.9312,112702.9400,0.9704,137.1540,0.9749
+H2O,185.9703,0.0676,3350.3075,0.0288,3.3568,0.0239
+Oxygen,0.9466,0.0003,30.2909,0.0003,0.0507,0.0004
+Nitrogen,2.2230,0.0008,62.2733,0.0005,0.1191,0.0008
+MEAmine,0.0000,0.0000,0.0003,0.0000,0.0000,0.0000
+H2S,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Total ,2750.0000,1.0000 ,116145.8121,1.0000 ,140.6806,1.0000 
+K VALUE 
+COMPONENTS,MIXED,LIGHT,HEAVY
+CO2,,,
+H2O,,,
+Oxygen,,,
+Nitrogen,,,
+MEAmine,,,
+H2S,,,
+FUGACITY 
+COMPONENTS,VAPOUR (kPa),LIGTH-LIQ (kPa),HEAVY-LIQ (kPa)
+CO2,92.68,,
+H2O,6.694,,
+Oxygen,3.445e-002,,
+Nitrogen,8.095e-002,,
+MEAmine,1.893e-007,,
+H2S,0.0000,,
+Streams Acid Gas Performance 
+H2S Loading  0.0000,Amine Strength (wt %) 2.816e-007
+H2S [Grains/US Gal]  0.0000,Recirculation Rate (m3/h) 140.7
+H2S Composition [ppm]  0.0000,Temperature (C) 38.22
+H2S Composition [Grains/100 SCF]  0.0000,Pressure (kPa) 100.0
+CO2 Loading  4.783e+008,Molar Flow Rate [MMSCFD]  55.21
+CO2 Composition (Mole %)  93.12,Sulfur Content (Wt %)  0.0000
+Acid Gas Loading  4.783e+008,
+UNIT OPERATIONS 
+FEED TO ,PRODUCT FROM ,LOGICAL CONNECTION 
+,Distillation: Stripper,
+UTILITIES 
+( No utilities reference this stream ) 
+PROCESS UTILITY 
+
+
+Material Stream: #012-Solvent Purge,Fluid Package: Basis-1
+,
+,Property Package: Acid Gas - Chemical Solvents
+CONDITIONS 
+,Overall,Aqueous Phase,,,
+Vapour / Phase Fraction ,0.0000,1.0000,,,
+Temperature: (C),85.23,85.23,,,
+Pressure: (kPa),105.0,105.0,,,
+Molar Flow (kgmole/h),0.0000,0.0000,,,
+Mass Flow (kg/h),0.0000,0.0000,,,
+Std Ideal Liq Vol Flow (m3/h),0.0000,0.0000,,,
+Molar Enthalpy (kJ/kgmole),-2.812e+005,-2.812e+005,,,
+Molar Entropy (kJ/kgmole-C),-149.1,-149.1,,,
+Heat Flow (kJ/h),0.0000,0.0000,,,
+Liq Vol Flow @Std Cond (m3/h),0.0000,0.0000,,,
+PROPERTIES 
+,Overall,Aqueous Phase,,,
+Molecular Weight ,18.02,18.02,,,
+Molar Density (kgmole/m3),53.74,53.74,,,
+Mass Density (kg/m3),968.3,968.3,,,
+Act. Volume Flow (m3/h),0.0000,0.0000,,,
+Mass Enthalpy (kJ/kg),-1.561e+004,-1.561e+004,,,
+Mass Entropy (kJ/kg-C),-8.277,-8.277,,,
+Heat Capacity (kJ/kgmole-C),75.75,75.75,,,
+Mass Heat Capacity (kJ/kg-C),4.204,4.204,,,
+LHV Molar Basis (Std) (kJ/kgmole),88.58,88.58,,,
+HHV Molar Basis (Std) (kJ/kgmole),4.111e+004,4.111e+004,,,
+HHV Mass Basis (Std) (kJ/kg),2281,2281,,,
+CO2 Loading ,,,,,
+CO2 Apparent Mole Conc. (kgmole/m3),,,,,
+CO2 Apparent Wt. Conc. (kgmol/kg),,,,,
+LHV Mass Basis (Std) (kJ/kg),4.916,4.916,,,
+Phase Fraction [Vol. Basis] ,0.0000,1.000,,,
+Phase Fraction [Mass Basis] ,0.0000,1.000,,,
+Phase Fraction [Act. Vol. Basis] ,0.0000,,,,
+Mass Exergy (kJ/kg),23.75,,,,
+Partial Pressure of CO2 (kPa),0.0000,,,,
+Cost Based on Flow (Cost/s),0.0000,0.0000,,,
+Act. Gas Flow (ACT_m3/h),,,,,
+Avg. Liq. Density (kgmole/m3),,,,,
+Specific Heat (kJ/kgmole-C),75.75,75.75,,,
+Std. Gas Flow (STD_m3/h),0.0000,0.0000,,,
+Std. Ideal Liq. Mass Density (kg/m3),998.1,998.1,,,
+Act. Liq. Flow (m3/s),0.0000,0.0000,,,
+Z Factor ,6.557e-004,6.557e-004,,,
+Watson K ,9.094,9.094,,,
+User Property ,,,,,
+Partial Pressure of H2S (kPa),0.0000,,,,
+Cp/(Cp - R) ,1.123,1.123,,,
+Cp/Cv ,1.092,1.092,,,
+Ideal Gas Cp/Cv ,1.323,1.323,,,
+Ideal Gas Cp (kJ/kgmole-C),34.04,34.04,,,
+Mass Ideal Gas Cp (kJ/kg-C),1.889,1.889,,,
+Heat of Vap. (kJ/kgmole),,,,,
+Kinematic Viscosity (cSt),0.3434,0.3434,,,
+Liq. Mass Density (Std. Cond) (kg/m3),999.3,999.3,,,
+Liq. Vol. Flow (Std. Cond) (m3/h),0.0000,0.0000,,,
+Liquid Fraction ,1.000,1.000,,,
+Molar Volume (m3/kgmole),1.861e-002,1.861e-002,,,
+Mass Heat of Vap. (kJ/kg),,,,,
+Phase Fraction [Molar Basis] ,0.0000,1.0000,,,
+Surface Tension (dyne/cm),61.08,61.08,,,
+Thermal Conductivity (W/m-K),0.6679,0.6679,,,
+Bubble Point Pressure (kPa),,,,,
+Viscosity (cP),0.3325,0.3325,,,
+Cv (Semi-Ideal) (kJ/kgmole-C),67.44,67.44,,,
+Mass Cv (Semi-Ideal) (kJ/kg-C),3.743,3.743,,,
+Cv (kJ/kgmole-C),69.39,69.39,,,
+Mass Cv (kJ/kg-C),3.851,3.851,,,
+Cv (Ent. Method) (kJ/kgmole-C),,,,,
+Mass Cv (Ent. Method) (kJ/kg-C),,,,,
+Cp/Cv (Ent. Method) ,,,,,
+Liq. Vol. Flow - Sum(Std. Cond) (m3/h),0.0000,0.0000,,,
+Viscosity Index ,-18.24,,,,
+COMPOSITION 
+Overall Phase ,Vapour Fraction 0.0000
+,
+COMPONENTS,MOLAR FLOW,MOLE FRACTION,MASS FLOW,MASS FRACTION,LIQUID VOLUME,LIQUID VOLUME
+, (kgmole/h), , (kg/h), ,FLOW   (m3/h),FRACTION 
+CO2,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+H2O,0.0000,0.9999,0.0000,0.9998,0.0000,0.9998
+Oxygen,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Nitrogen,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+MEAmine,0.0000,0.0001,0.0000,0.0002,0.0000,0.0002
+H2S,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Total ,0.0000,1.0000 ,0.0000,1.0000 ,0.0000,1.0000 
+Aqueous Phase,Phase Fraction 1.000
+,
+COMPONENTS,MOLAR FLOW,MOLE FRACTION,MASS FLOW,MASS FRACTION,LIQUID VOLUME,LIQUID VOLUME
+, (kgmole/h), , (kg/h), ,FLOW   (m3/h),FRACTION 
+CO2,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+H2O,0.0000,0.9999,0.0000,0.9998,0.0000,0.9998
+Oxygen,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Nitrogen,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+MEAmine,0.0000,0.0001,0.0000,0.0002,0.0000,0.0002
+H2S,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Total ,0.0000,1.0000 ,0.0000,1.0000 ,0.0000,1.0000 
+K VALUE 
+COMPONENTS,MIXED,LIGHT,HEAVY
+CO2,,,
+H2O,,,
+Oxygen,,,
+Nitrogen,,,
+MEAmine,,,
+H2S,,,
+FUGACITY 
+COMPONENTS,VAPOUR (kPa),LIGTH-LIQ (kPa),HEAVY-LIQ (kPa)
+CO2,,,0.0000
+H2O,,,58.01
+Oxygen,,,0.0000
+Nitrogen,,,0.0000
+MEAmine,,,8.150e-005
+H2S,,,0.0000
+Streams Acid Gas Performance 
+H2S Loading  0.0000,Amine Strength (wt %) 2.203e-002
+H2S [Grains/US Gal]  ,Recirculation Rate (m3/h) 0.0000
+H2S Composition [ppm]  0.0000,Temperature (C) 85.23
+H2S Composition [Grains/100 SCF]  0.0000,Pressure (kPa) 105.0
+CO2 Loading  0.0000,Molar Flow Rate [MMSCFD]  0.0000
+CO2 Composition (Mole %)  0.0000,Sulfur Content (Wt %)  0.0000
+Acid Gas Loading  0.0000,
+UNIT OPERATIONS 
+FEED TO ,PRODUCT FROM ,LOGICAL CONNECTION 
+,Electrolyte Makeup: MAKEUP-100,
+UTILITIES 
+( No utilities reference this stream ) 
+PROCESS UTILITY 
+
+
+Material Stream: #011-Water Makeup,Fluid Package: Basis-1
+,
+,Property Package: Acid Gas - Chemical Solvents
+CONDITIONS 
+,Overall,Aqueous Phase,,,
+Vapour / Phase Fraction ,0.0000,1.0000,,,
+Temperature: (C),85.17,85.17,,,
+Pressure: (kPa),105.0,105.0,,,
+Molar Flow (kgmole/h),2616,2616,,,
+Mass Flow (kg/h),4.713e+004,4.713e+004,,,
+Std Ideal Liq Vol Flow (m3/h),47.22,47.22,,,
+Molar Enthalpy (kJ/kgmole),-2.812e+005,-2.812e+005,,,
+Molar Entropy (kJ/kgmole-C),-149.1,-149.1,,,
+Heat Flow (kJ/h),-7.357e+008,-7.357e+008,,,
+Liq Vol Flow @Std Cond (m3/h),47.17,47.17,,,
+PROPERTIES 
+,Overall,Aqueous Phase,,,
+Molecular Weight ,18.02,18.02,,,
+Molar Density (kgmole/m3),53.75,53.75,,,
+Mass Density (kg/m3),968.4,968.4,,,
+Act. Volume Flow (m3/h),48.67,48.67,,,
+Mass Enthalpy (kJ/kg),-1.561e+004,-1.561e+004,,,
+Mass Entropy (kJ/kg-C),-8.278,-8.278,,,
+Heat Capacity (kJ/kgmole-C),75.74,75.74,,,
+Mass Heat Capacity (kJ/kg-C),4.204,4.204,,,
+LHV Molar Basis (Std) (kJ/kgmole),0.0000,0.0000,,,
+HHV Molar Basis (Std) (kJ/kgmole),4.101e+004,4.101e+004,,,
+HHV Mass Basis (Std) (kJ/kg),2276,2276,,,
+CO2 Loading ,,,,,
+CO2 Apparent Mole Conc. (kgmole/m3),0.0000,0.0000,,,
+CO2 Apparent Wt. Conc. (kgmol/kg),0.0000,0.0000,,,
+LHV Mass Basis (Std) (kJ/kg),0.0000,0.0000,,,
+Phase Fraction [Vol. Basis] ,0.0000,1.000,,,
+Phase Fraction [Mass Basis] ,0.0000,1.000,,,
+Phase Fraction [Act. Vol. Basis] ,0.0000,1.000,,,
+Mass Exergy (kJ/kg),23.71,,,,
+Partial Pressure of CO2 (kPa),0.0000,,,,
+Cost Based on Flow (Cost/s),0.0000,0.0000,,,
+Act. Gas Flow (ACT_m3/h),,,,,
+Avg. Liq. Density (kgmole/m3),55.40,55.40,,,
+Specific Heat (kJ/kgmole-C),75.74,75.74,,,
+Std. Gas Flow (STD_m3/h),6.186e+004,6.186e+004,,,
+Std. Ideal Liq. Mass Density (kg/m3),998.1,998.1,,,
+Act. Liq. Flow (m3/s),1.352e-002,1.352e-002,,,
+Z Factor ,6.557e-004,6.557e-004,,,
+Watson K ,,,,,
+User Property ,,,,,
+Partial Pressure of H2S (kPa),0.0000,,,,
+Cp/(Cp - R) ,1.123,1.123,,,
+Cp/Cv ,1.092,1.092,,,
+Ideal Gas Cp/Cv ,1.323,1.323,,,
+Ideal Gas Cp (kJ/kgmole-C),34.03,34.03,,,
+Mass Ideal Gas Cp (kJ/kg-C),1.889,1.889,,,
+Heat of Vap. (kJ/kgmole),,,,,
+Kinematic Viscosity (cSt),0.3435,0.3435,,,
+Liq. Mass Density (Std. Cond) (kg/m3),999.2,999.2,,,
+Liq. Vol. Flow (Std. Cond) (m3/h),47.17,47.17,,,
+Liquid Fraction ,1.000,1.000,,,
+Molar Volume (m3/kgmole),1.860e-002,1.860e-002,,,
+Mass Heat of Vap. (kJ/kg),,,,,
+Phase Fraction [Molar Basis] ,0.0000,1.0000,,,
+Surface Tension (dyne/cm),61.10,61.10,,,
+Thermal Conductivity (W/m-K),0.6680,0.6680,,,
+Bubble Point Pressure (kPa),,,,,
+Viscosity (cP),0.3326,0.3326,,,
+Cv (Semi-Ideal) (kJ/kgmole-C),67.43,67.43,,,
+Mass Cv (Semi-Ideal) (kJ/kg-C),3.743,3.743,,,
+Cv (kJ/kgmole-C),69.39,69.39,,,
+Mass Cv (kJ/kg-C),3.852,3.852,,,
+Cv (Ent. Method) (kJ/kgmole-C),,,,,
+Mass Cv (Ent. Method) (kJ/kg-C),,,,,
+Cp/Cv (Ent. Method) ,,,,,
+Liq. Vol. Flow - Sum(Std. Cond) (m3/h),47.17,47.17,,,
+Viscosity Index ,-18.23,,,,
+COMPOSITION 
+Overall Phase ,Vapour Fraction 0.0000
+,
+COMPONENTS,MOLAR FLOW,MOLE FRACTION,MASS FLOW,MASS FRACTION,LIQUID VOLUME,LIQUID VOLUME
+, (kgmole/h), , (kg/h), ,FLOW   (m3/h),FRACTION 
+CO2,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+H2O,2616.1639,1.0000,47130.9244,1.0000,47.2218,1.0000
+Oxygen,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Nitrogen,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+MEAmine,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+H2S,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Total ,2616.1639,1.0000 ,47130.9244,1.0000 ,47.2218,1.0000 
+Aqueous Phase,Phase Fraction 1.000
+,
+COMPONENTS,MOLAR FLOW,MOLE FRACTION,MASS FLOW,MASS FRACTION,LIQUID VOLUME,LIQUID VOLUME
+, (kgmole/h), , (kg/h), ,FLOW   (m3/h),FRACTION 
+CO2,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+H2O,2616.1639,1.0000,47130.9244,1.0000,47.2218,1.0000
+Oxygen,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Nitrogen,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+MEAmine,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+H2S,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Total ,2616.1639,1.0000 ,47130.9244,1.0000 ,47.2218,1.0000 
+K VALUE 
+COMPONENTS,MIXED,LIGHT,HEAVY
+CO2,,,
+H2O,,,
+Oxygen,,,
+Nitrogen,,,
+MEAmine,,,
+H2S,,,
+FUGACITY 
+COMPONENTS,VAPOUR (kPa),LIGTH-LIQ (kPa),HEAVY-LIQ (kPa)
+CO2,,,0.0000
+H2O,,,57.88
+Oxygen,,,0.0000
+Nitrogen,,,0.0000
+MEAmine,,,0.0000
+H2S,,,0.0000
+Streams Acid Gas Performance 
+H2S Loading  ,Amine Strength (wt %) 0.0000
+H2S [Grains/US Gal]  0.0000,Recirculation Rate (m3/h) 
+H2S Composition [ppm]  0.0000,Temperature (C) 85.17
+H2S Composition [Grains/100 SCF]  0.0000,Pressure (kPa) 105.0
+CO2 Loading  ,Molar Flow Rate [MMSCFD]  52.53
+CO2 Composition (Mole %)  0.0000,Sulfur Content (Wt %)  0.0000
+Acid Gas Loading  ,
+UNIT OPERATIONS 
+FEED TO ,PRODUCT FROM ,LOGICAL CONNECTION 
+Electrolyte Makeup: MAKEUP-100,,
+UTILITIES 
+( No utilities reference this stream ) 
+PROCESS UTILITY 
+
+
+Material Stream: #010-MEA Makeup,Fluid Package: Basis-1
+,
+,Property Package: Acid Gas - Chemical Solvents
+CONDITIONS 
+,Overall,Liquid Phase,,,
+Vapour / Phase Fraction ,0.0000,1.0000,,,
+Temperature: (C),85.17,85.17,,,
+Pressure: (kPa),105.0,105.0,,,
+Molar Flow (kgmole/h),0.1700,0.1700,,,
+Mass Flow (kg/h),10.39,10.39,,,
+Std Ideal Liq Vol Flow (m3/h),1.020e-002,1.020e-002,,,
+Molar Enthalpy (kJ/kgmole),-2.593e+005,-2.593e+005,,,
+Molar Entropy (kJ/kgmole-C),-463.0,-463.0,,,
+Heat Flow (kJ/h),-4.409e+004,-4.409e+004,,,
+Liq Vol Flow @Std Cond (m3/h),1.018e-002,1.018e-002,,,
+PROPERTIES 
+,Overall,Liquid Phase,,,
+Molecular Weight ,61.08,61.08,,,
+Molar Density (kgmole/m3),15.80,15.80,,,
+Mass Density (kg/m3),964.9,964.9,,,
+Act. Volume Flow (m3/h),1.076e-002,1.076e-002,,,
+Mass Enthalpy (kJ/kg),-4245,-4245,,,
+Mass Entropy (kJ/kg-C),-7.579,-7.579,,,
+Heat Capacity (kJ/kgmole-C),177.9,177.9,,,
+Mass Heat Capacity (kJ/kg-C),2.912,2.912,,,
+LHV Molar Basis (Std) (kJ/kgmole),1.363e+006,1.363e+006,,,
+HHV Molar Basis (Std) (kJ/kgmole),1.507e+006,1.507e+006,,,
+HHV Mass Basis (Std) (kJ/kg),2.466e+004,2.466e+004,,,
+CO2 Loading ,0.0000,0.0000,,,
+CO2 Apparent Mole Conc. (kgmole/m3),0.0000,0.0000,,,
+CO2 Apparent Wt. Conc. (kgmol/kg),0.0000,0.0000,,,
+LHV Mass Basis (Std) (kJ/kg),2.231e+004,2.231e+004,,,
+Phase Fraction [Vol. Basis] ,0.0000,1.000,,,
+Phase Fraction [Mass Basis] ,0.0000,1.000,,,
+Phase Fraction [Act. Vol. Basis] ,0.0000,1.000,,,
+Mass Exergy (kJ/kg),14.83,,,,
+Partial Pressure of CO2 (kPa),0.0000,,,,
+Cost Based on Flow (Cost/s),0.0000,0.0000,,,
+Act. Gas Flow (ACT_m3/h),,,,,
+Avg. Liq. Density (kgmole/m3),16.66,16.66,,,
+Specific Heat (kJ/kgmole-C),177.9,177.9,,,
+Std. Gas Flow (STD_m3/h),4.020,4.020,,,
+Std. Ideal Liq. Mass Density (kg/m3),1018,1018,,,
+Act. Liq. Flow (m3/s),2.990e-006,2.990e-006,,,
+Z Factor ,2.231e-003,2.231e-003,,,
+Watson K ,9.094,9.094,,,
+User Property ,,,,,
+Partial Pressure of H2S (kPa),0.0000,,,,
+Cp/(Cp - R) ,1.049,1.049,,,
+Cp/Cv ,1.049,1.049,,,
+Ideal Gas Cp/Cv ,1.095,1.095,,,
+Ideal Gas Cp (kJ/kgmole-C),96.11,96.11,,,
+Mass Ideal Gas Cp (kJ/kg-C),1.573,1.573,,,
+Heat of Vap. (kJ/kgmole),,,,,
+Kinematic Viscosity (cSt),2.662,2.662,,,
+Liq. Mass Density (Std. Cond) (kg/m3),1020,1020,,,
+Liq. Vol. Flow (Std. Cond) (m3/h),1.018e-002,1.018e-002,,,
+Liquid Fraction ,1.000,1.000,,,
+Molar Volume (m3/kgmole),6.330e-002,6.330e-002,,,
+Mass Heat of Vap. (kJ/kg),,,,,
+Phase Fraction [Molar Basis] ,0.0000,1.0000,,,
+Surface Tension (dyne/cm),41.67,41.67,,,
+Thermal Conductivity (W/m-K),0.2412,0.2412,,,
+Bubble Point Pressure (kPa),,,,,
+Viscosity (cP),2.569,2.569,,,
+Cv (Semi-Ideal) (kJ/kgmole-C),169.6,169.6,,,
+Mass Cv (Semi-Ideal) (kJ/kg-C),2.776,2.776,,,
+Cv (kJ/kgmole-C),169.6,169.6,,,
+Mass Cv (kJ/kg-C),2.776,2.776,,,
+Cv (Ent. Method) (kJ/kgmole-C),,,,,
+Mass Cv (Ent. Method) (kJ/kg-C),,,,,
+Cp/Cv (Ent. Method) ,,,,,
+Liq. Vol. Flow - Sum(Std. Cond) (m3/h),1.018e-002,1.018e-002,,,
+Viscosity Index ,14.12,,,,
+COMPOSITION 
+Overall Phase ,Vapour Fraction 0.0000
+,
+COMPONENTS,MOLAR FLOW,MOLE FRACTION,MASS FLOW,MASS FRACTION,LIQUID VOLUME,LIQUID VOLUME
+, (kgmole/h), , (kg/h), ,FLOW   (m3/h),FRACTION 
+CO2,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+H2O,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Oxygen,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Nitrogen,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+MEAmine,0.1700,1.0000,10.3863,1.0000,0.0102,1.0000
+H2S,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Total ,0.1700,1.0000 ,10.3863,1.0000 ,0.0102,1.0000 
+Liquid Phase,Phase Fraction 1.000
+,
+COMPONENTS,MOLAR FLOW,MOLE FRACTION,MASS FLOW,MASS FRACTION,LIQUID VOLUME,LIQUID VOLUME
+, (kgmole/h), , (kg/h), ,FLOW   (m3/h),FRACTION 
+CO2,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+H2O,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Oxygen,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Nitrogen,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+MEAmine,0.1700,1.0000,10.3863,1.0000,0.0102,1.0000
+H2S,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Total ,0.1700,1.0000 ,10.3863,1.0000 ,0.0102,1.0000 
+K VALUE 
+COMPONENTS,MIXED,LIGHT,HEAVY
+CO2,,,
+H2O,,,
+Oxygen,,,
+Nitrogen,,,
+MEAmine,,,
+H2S,,,
+FUGACITY 
+COMPONENTS,VAPOUR (kPa),LIGTH-LIQ (kPa),HEAVY-LIQ (kPa)
+CO2,,0.0000,
+H2O,,0.0000,
+Oxygen,,0.0000,
+Nitrogen,,0.0000,
+MEAmine,,2.982,
+H2S,,0.0000,
+Streams Acid Gas Performance 
+H2S Loading  0.0000,Amine Strength (wt %) 100.0
+H2S [Grains/US Gal]  0.0000,Recirculation Rate (m3/h) 1.020e-002
+H2S Composition [ppm]  0.0000,Temperature (C) 85.17
+H2S Composition [Grains/100 SCF]  0.0000,Pressure (kPa) 105.0
+CO2 Loading  0.0000,Molar Flow Rate [MMSCFD]  3.414e-003
+CO2 Composition (Mole %)  0.0000,Sulfur Content (Wt %)  0.0000
+Acid Gas Loading  0.0000,
+UNIT OPERATIONS 
+FEED TO ,PRODUCT FROM ,LOGICAL CONNECTION 
+Electrolyte Makeup: MAKEUP-100,,
+UTILITIES 
+( No utilities reference this stream ) 
+PROCESS UTILITY 
+
+
+Material Stream: #009-Warm Lean Solvent,Fluid Package: Basis-1
+,
+,Property Package: Acid Gas - Chemical Solvents
+CONDITIONS 
+,Overall,Aqueous Phase,,,
+Vapour / Phase Fraction ,0.0000,1.0000,,,
+Temperature: (C),85.17,85.17,,,
+Pressure: (kPa),105.0,105.0,,,
+Molar Flow (kgmole/h),7.902e+004,7.902e+004,,,
+Mass Flow (kg/h),1.856e+006,1.856e+006,,,
+Std Ideal Liq Vol Flow (m3/h),1860,1860,,,
+Molar Enthalpy (kJ/kgmole),-2.826e+005,-2.826e+005,,,
+Molar Entropy (kJ/kgmole-C),-186.0,-186.0,,,
+Heat Flow (kJ/h),-2.233e+010,-2.233e+010,,,
+Liq Vol Flow @Std Cond (m3/h),1782,1782,,,
+PROPERTIES 
+,Overall,Aqueous Phase,,,
+Molecular Weight ,23.49,23.49,,,
+Molar Density (kgmole/m3),42.71,42.71,,,
+Mass Density (kg/m3),1003,1003,,,
+Act. Volume Flow (m3/h),1850,1850,,,
+Mass Enthalpy (kJ/kg),-1.203e+004,-1.203e+004,,,
+Mass Entropy (kJ/kg-C),-7.917,-7.917,,,
+Heat Capacity (kJ/kgmole-C),87.40,87.40,,,
+Mass Heat Capacity (kJ/kg-C),3.721,3.721,,,
+LHV Molar Basis (Std) (kJ/kgmole),1.612e+005,1.612e+005,,,
+HHV Molar Basis (Std) (kJ/kgmole),2.138e+005,2.138e+005,,,
+HHV Mass Basis (Std) (kJ/kg),9101,9101,,,
+CO2 Loading ,0.1238,0.1238,,,
+CO2 Apparent Mole Conc. (kgmole/m3),0.6254,0.6254,,,
+CO2 Apparent Wt. Conc. (kgmol/kg),6.234e-004,6.234e-004,,,
+LHV Mass Basis (Std) (kJ/kg),6864,6864,,,
+Phase Fraction [Vol. Basis] ,0.0000,1.000,,,
+Phase Fraction [Mass Basis] ,0.0000,1.000,,,
+Phase Fraction [Act. Vol. Basis] ,0.0000,1.000,,,
+Mass Exergy (kJ/kg),20.67,,,,
+Partial Pressure of CO2 (kPa),0.0000,,,,
+Cost Based on Flow (Cost/s),0.0000,0.0000,,,
+Act. Gas Flow (ACT_m3/h),,,,,
+Avg. Liq. Density (kgmole/m3),42.49,42.49,,,
+Specific Heat (kJ/kgmole-C),87.40,87.40,,,
+Std. Gas Flow (STD_m3/h),1.868e+006,1.868e+006,,,
+Std. Ideal Liq. Mass Density (kg/m3),998.1,998.1,,,
+Act. Liq. Flow (m3/s),0.5139,0.5139,,,
+Z Factor ,8.252e-004,8.252e-004,,,
+Watson K ,9.063,9.063,,,
+User Property ,,,,,
+Partial Pressure of H2S (kPa),0.0000,,,,
+Cp/(Cp - R) ,1.105,1.105,,,
+Cp/Cv ,1.178,1.178,,,
+Ideal Gas Cp/Cv ,1.251,1.251,,,
+Ideal Gas Cp (kJ/kgmole-C),41.46,41.46,,,
+Mass Ideal Gas Cp (kJ/kg-C),1.765,1.765,,,
+Heat of Vap. (kJ/kgmole),,,,,
+Kinematic Viscosity (cSt),0.7280,0.7280,,,
+Liq. Mass Density (Std. Cond) (kg/m3),1042,1042,,,
+Liq. Vol. Flow (Std. Cond) (m3/h),1782,1782,,,
+Liquid Fraction ,1.000,1.000,,,
+Molar Volume (m3/kgmole),2.341e-002,2.341e-002,,,
+Mass Heat of Vap. (kJ/kg),,,,,
+Phase Fraction [Molar Basis] ,0.0000,1.0000,,,
+Surface Tension (dyne/cm),53.93,53.93,,,
+Thermal Conductivity (W/m-K),0.5321,0.5321,,,
+Bubble Point Pressure (kPa),,,,,
+Viscosity (cP),0.7304,0.7304,,,
+Cv (Semi-Ideal) (kJ/kgmole-C),79.09,79.09,,,
+Mass Cv (Semi-Ideal) (kJ/kg-C),3.367,3.367,,,
+Cv (kJ/kgmole-C),74.18,74.18,,,
+Mass Cv (kJ/kg-C),3.158,3.158,,,
+Cv (Ent. Method) (kJ/kgmole-C),,,,,
+Mass Cv (Ent. Method) (kJ/kg-C),,,,,
+Cp/Cv (Ent. Method) ,,,,,
+Liq. Vol. Flow - Sum(Std. Cond) (m3/h),1782,1782,,,
+Viscosity Index ,-1.498,,,,
+COMPOSITION 
+Overall Phase ,Vapour Fraction 0.0000
+,
+COMPONENTS,MOLAR FLOW,MOLE FRACTION,MASS FLOW,MASS FRACTION,LIQUID VOLUME,LIQUID VOLUME
+, (kgmole/h), , (kg/h), ,FLOW   (m3/h),FRACTION 
+CO2,1157.0597,0.0146,50921.9640,0.0274,61.9696,0.0333
+H2O,68512.1463,0.8671,1.234265500e+06,0.6650,1236.6442,0.6650
+Oxygen,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Nitrogen,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+MEAmine,9347.5513,0.1183,570983.2086,0.3076,561.0036,0.3017
+H2S,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Total ,79016.7573,1.0000 ,1.856170672e+06,1.0000 ,1859.6174,1.0000 
+Aqueous Phase,Phase Fraction 1.000
+,
+COMPONENTS,MOLAR FLOW,MOLE FRACTION,MASS FLOW,MASS FRACTION,LIQUID VOLUME,LIQUID VOLUME
+, (kgmole/h), , (kg/h), ,FLOW   (m3/h),FRACTION 
+CO2,1157.0597,0.0146,50921.9640,0.0274,61.9696,0.0333
+H2O,68512.1463,0.8671,1.234265500e+06,0.6650,1236.6442,0.6650
+Oxygen,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Nitrogen,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+MEAmine,9347.5513,0.1183,570983.2086,0.3076,561.0036,0.3017
+H2S,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Total ,79016.7573,1.0000 ,1.856170672e+06,1.0000 ,1859.6174,1.0000 
+K VALUE 
+COMPONENTS,MIXED,LIGHT,HEAVY
+CO2,,,
+H2O,,,
+Oxygen,,,
+Nitrogen,,,
+MEAmine,,,
+H2S,,,
+FUGACITY 
+COMPONENTS,VAPOUR (kPa),LIGTH-LIQ (kPa),HEAVY-LIQ (kPa)
+CO2,,,0.1788
+H2O,,,50.93
+Oxygen,,,0.0000
+Nitrogen,,,0.0000
+MEAmine,,,0.1441
+H2S,,,0.0000
+Streams Acid Gas Performance 
+H2S Loading  0.0000,Amine Strength (wt %) 30.76
+H2S [Grains/US Gal]  0.0000,Recirculation Rate (m3/h) 1860
+H2S Composition [ppm]  0.0000,Temperature (C) 85.17
+H2S Composition [Grains/100 SCF]  0.0000,Pressure (kPa) 105.0
+CO2 Loading  0.1238,Molar Flow Rate [MMSCFD]  1586
+CO2 Composition (Mole %)  1.464,Sulfur Content (Wt %)  0.0000
+Acid Gas Loading  0.1238,
+UNIT OPERATIONS 
+FEED TO ,PRODUCT FROM ,LOGICAL CONNECTION 
+Electrolyte Makeup: MAKEUP-100,Heat Exchanger: E-100,
+UTILITIES 
+( No utilities reference this stream ) 
+PROCESS UTILITY 
+
+
+Material Stream: #013-Lean Solvent Mixed,Fluid Package: Basis-1
+,
+,Property Package: Acid Gas - Chemical Solvents
+CONDITIONS 
+,Overall,Aqueous Phase,,,
+Vapour / Phase Fraction ,0.0000,1.0000,,,
+Temperature: (C),85.23,85.23,,,
+Pressure: (kPa),105.0,105.0,,,
+Molar Flow (kgmole/h),8.163e+004,8.163e+004,,,
+Mass Flow (kg/h),1.903e+006,1.903e+006,,,
+Std Ideal Liq Vol Flow (m3/h),1907,1907,,,
+Molar Enthalpy (kJ/kgmole),-2.826e+005,-2.826e+005,,,
+Molar Entropy (kJ/kgmole-C),-184.8,-184.8,,,
+Heat Flow (kJ/h),-2.307e+010,-2.307e+010,,,
+Liq Vol Flow @Std Cond (m3/h),1829,1829,,,
+PROPERTIES 
+,Overall,Aqueous Phase,,,
+Molecular Weight ,23.32,23.32,,,
+Molar Density (kgmole/m3),43.00,43.00,,,
+Mass Density (kg/m3),1002,1002,,,
+Act. Volume Flow (m3/h),1899,1899,,,
+Mass Enthalpy (kJ/kg),-1.212e+004,-1.212e+004,,,
+Mass Entropy (kJ/kg-C),-7.925,-7.925,,,
+Heat Capacity (kJ/kgmole-C),87.06,87.06,,,
+Mass Heat Capacity (kJ/kg-C),3.734,3.734,,,
+LHV Molar Basis (Std) (kJ/kgmole),1.561e+005,1.561e+005,,,
+HHV Molar Basis (Std) (kJ/kgmole),2.082e+005,2.082e+005,,,
+HHV Mass Basis (Std) (kJ/kg),8932,8932,,,
+CO2 Loading ,0.1238,0.1238,,,
+CO2 Apparent Mole Conc. (kgmole/m3),0.6094,0.6094,,,
+CO2 Apparent Wt. Conc. (kgmol/kg),6.079e-004,6.079e-004,,,
+LHV Mass Basis (Std) (kJ/kg),6694,6694,,,
+Phase Fraction [Vol. Basis] ,0.0000,1.000,,,
+Phase Fraction [Mass Basis] ,0.0000,1.000,,,
+Phase Fraction [Act. Vol. Basis] ,0.0000,1.000,,,
+Mass Exergy (kJ/kg),20.79,,,,
+Partial Pressure of CO2 (kPa),0.0000,,,,
+Cost Based on Flow (Cost/s),0.0000,0.0000,,,
+Act. Gas Flow (ACT_m3/h),,,,,
+Avg. Liq. Density (kgmole/m3),42.81,42.81,,,
+Specific Heat (kJ/kgmole-C),87.06,87.06,,,
+Std. Gas Flow (STD_m3/h),1.930e+006,1.930e+006,,,
+Std. Ideal Liq. Mass Density (kg/m3),998.1,998.1,,,
+Act. Liq. Flow (m3/s),0.5274,0.5274,,,
+Z Factor ,8.196e-004,8.196e-004,,,
+Watson K ,9.063,9.063,,,
+User Property ,,,,,
+Partial Pressure of H2S (kPa),0.0000,,,,
+Cp/(Cp - R) ,1.106,1.106,,,
+Cp/Cv ,1.175,1.175,,,
+Ideal Gas Cp/Cv ,1.253,1.253,,,
+Ideal Gas Cp (kJ/kgmole-C),41.22,41.22,,,
+Mass Ideal Gas Cp (kJ/kg-C),1.768,1.768,,,
+Heat of Vap. (kJ/kgmole),,,,,
+Kinematic Viscosity (cSt),0.7102,0.7102,,,
+Liq. Mass Density (Std. Cond) (kg/m3),1041,1041,,,
+Liq. Vol. Flow (Std. Cond) (m3/h),1829,1829,,,
+Liquid Fraction ,1.000,1.000,,,
+Molar Volume (m3/kgmole),2.326e-002,2.326e-002,,,
+Mass Heat of Vap. (kJ/kg),,,,,
+Phase Fraction [Molar Basis] ,0.0000,1.0000,,,
+Surface Tension (dyne/cm),54.04,54.04,,,
+Thermal Conductivity (W/m-K),0.5356,0.5356,,,
+Bubble Point Pressure (kPa),,,,,
+Viscosity (cP),0.7120,0.7120,,,
+Cv (Semi-Ideal) (kJ/kgmole-C),78.74,78.74,,,
+Mass Cv (Semi-Ideal) (kJ/kg-C),3.377,3.377,,,
+Cv (kJ/kgmole-C),74.12,74.12,,,
+Mass Cv (kJ/kg-C),3.179,3.179,,,
+Cv (Ent. Method) (kJ/kgmole-C),,,,,
+Mass Cv (Ent. Method) (kJ/kg-C),,,,,
+Cp/Cv (Ent. Method) ,,,,,
+Liq. Vol. Flow - Sum(Std. Cond) (m3/h),1829,1829,,,
+Viscosity Index ,-1.905,,,,
+COMPOSITION 
+Overall Phase ,Vapour Fraction 0.0000
+,
+COMPONENTS,MOLAR FLOW,MOLE FRACTION,MASS FLOW,MASS FRACTION,LIQUID VOLUME,LIQUID VOLUME
+, (kgmole/h), , (kg/h), ,FLOW   (m3/h),FRACTION 
+CO2,1157.0597,0.0142,50921.9640,0.0268,61.9696,0.0325
+H2O,71128.3102,0.8713,1.281396424e+06,0.6732,1283.8660,0.6733
+Oxygen,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Nitrogen,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+MEAmine,9347.7214,0.1145,570993.5949,0.3000,561.0138,0.2942
+H2S,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Total ,81633.0912,1.0000 ,1.903311983e+06,1.0000 ,1906.8493,1.0000 
+Aqueous Phase,Phase Fraction 1.000
+,
+COMPONENTS,MOLAR FLOW,MOLE FRACTION,MASS FLOW,MASS FRACTION,LIQUID VOLUME,LIQUID VOLUME
+, (kgmole/h), , (kg/h), ,FLOW   (m3/h),FRACTION 
+CO2,1157.0597,0.0142,50921.9640,0.0268,61.9696,0.0325
+H2O,71128.3102,0.8713,1.281396424e+06,0.6732,1283.8660,0.6733
+Oxygen,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Nitrogen,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+MEAmine,9347.7214,0.1145,570993.5949,0.3000,561.0138,0.2942
+H2S,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Total ,81633.0912,1.0000 ,1.903311983e+06,1.0000 ,1906.8493,1.0000 
+K VALUE 
+COMPONENTS,MIXED,LIGHT,HEAVY
+CO2,,,
+H2O,,,
+Oxygen,,,
+Nitrogen,,,
+MEAmine,,,
+H2S,,,
+FUGACITY 
+COMPONENTS,VAPOUR (kPa),LIGTH-LIQ (kPa),HEAVY-LIQ (kPa)
+CO2,,,0.1868
+H2O,,,51.28
+Oxygen,,,0.0000
+Nitrogen,,,0.0000
+MEAmine,,,0.1394
+H2S,,,0.0000
+Streams Acid Gas Performance 
+H2S Loading  0.0000,Amine Strength (wt %) 30.00
+H2S [Grains/US Gal]  0.0000,Recirculation Rate (m3/h) 1907
+H2S Composition [ppm]  0.0000,Temperature (C) 85.23
+H2S Composition [Grains/100 SCF]  0.0000,Pressure (kPa) 105.0
+CO2 Loading  0.1238,Molar Flow Rate [MMSCFD]  1639
+CO2 Composition (Mole %)  1.417,Sulfur Content (Wt %)  0.0000
+Acid Gas Loading  0.1238,
+UNIT OPERATIONS 
+FEED TO ,PRODUCT FROM ,LOGICAL CONNECTION 
+Pump: Pump2,Electrolyte Makeup: MAKEUP-100,
+UTILITIES 
+( No utilities reference this stream ) 
+PROCESS UTILITY 
+
+
+Material Stream: #014-Lean Solvent Pumped,Fluid Package: Basis-1
+,
+,Property Package: Acid Gas - Chemical Solvents
+CONDITIONS 
+,Overall,Aqueous Phase,,,
+Vapour / Phase Fraction ,0.0000,1.0000,,,
+Temperature: (C),85.23,85.23,,,
+Pressure: (kPa),108.0,108.0,,,
+Molar Flow (kgmole/h),8.163e+004,8.163e+004,,,
+Mass Flow (kg/h),1.903e+006,1.903e+006,,,
+Std Ideal Liq Vol Flow (m3/h),1907,1907,,,
+Molar Enthalpy (kJ/kgmole),-2.826e+005,-2.826e+005,,,
+Molar Entropy (kJ/kgmole-C),-184.8,-184.8,,,
+Heat Flow (kJ/h),-2.307e+010,-2.307e+010,,,
+Liq Vol Flow @Std Cond (m3/h),1829,1829,,,
+PROPERTIES 
+,Overall,Aqueous Phase,,,
+Molecular Weight ,23.32,23.32,,,
+Molar Density (kgmole/m3),43.00,43.00,,,
+Mass Density (kg/m3),1002,1002,,,
+Act. Volume Flow (m3/h),1899,1899,,,
+Mass Enthalpy (kJ/kg),-1.212e+004,-1.212e+004,,,
+Mass Entropy (kJ/kg-C),-7.925,-7.925,,,
+Heat Capacity (kJ/kgmole-C),87.06,87.06,,,
+Mass Heat Capacity (kJ/kg-C),3.734,3.734,,,
+LHV Molar Basis (Std) (kJ/kgmole),1.561e+005,1.561e+005,,,
+HHV Molar Basis (Std) (kJ/kgmole),2.082e+005,2.082e+005,,,
+HHV Mass Basis (Std) (kJ/kg),8932,8932,,,
+CO2 Loading ,0.1238,0.1238,,,
+CO2 Apparent Mole Conc. (kgmole/m3),0.6094,0.6094,,,
+CO2 Apparent Wt. Conc. (kgmol/kg),6.079e-004,6.079e-004,,,
+LHV Mass Basis (Std) (kJ/kg),6694,6694,,,
+Phase Fraction [Vol. Basis] ,0.0000,1.000,,,
+Phase Fraction [Mass Basis] ,0.0000,1.000,,,
+Phase Fraction [Act. Vol. Basis] ,0.0000,1.000,,,
+Mass Exergy (kJ/kg),20.88,,,,
+Partial Pressure of CO2 (kPa),0.0000,,,,
+Cost Based on Flow (Cost/s),0.0000,0.0000,,,
+Act. Gas Flow (ACT_m3/h),,,,,
+Avg. Liq. Density (kgmole/m3),42.81,42.81,,,
+Specific Heat (kJ/kgmole-C),87.06,87.06,,,
+Std. Gas Flow (STD_m3/h),1.930e+006,1.930e+006,,,
+Std. Ideal Liq. Mass Density (kg/m3),998.1,998.1,,,
+Act. Liq. Flow (m3/s),0.5274,0.5274,,,
+Z Factor ,8.430e-004,8.430e-004,,,
+Watson K ,9.063,9.063,,,
+User Property ,,,,,
+Partial Pressure of H2S (kPa),0.0000,,,,
+Cp/(Cp - R) ,1.106,1.106,,,
+Cp/Cv ,1.175,1.175,,,
+Ideal Gas Cp/Cv ,1.253,1.253,,,
+Ideal Gas Cp (kJ/kgmole-C),41.22,41.22,,,
+Mass Ideal Gas Cp (kJ/kg-C),1.768,1.768,,,
+Heat of Vap. (kJ/kgmole),,,,,
+Kinematic Viscosity (cSt),0.7102,0.7102,,,
+Liq. Mass Density (Std. Cond) (kg/m3),1041,1041,,,
+Liq. Vol. Flow (Std. Cond) (m3/h),1829,1829,,,
+Liquid Fraction ,1.000,1.000,,,
+Molar Volume (m3/kgmole),2.326e-002,2.326e-002,,,
+Mass Heat of Vap. (kJ/kg),,,,,
+Phase Fraction [Molar Basis] ,0.0000,1.0000,,,
+Surface Tension (dyne/cm),54.04,54.04,,,
+Thermal Conductivity (W/m-K),0.5356,0.5356,,,
+Bubble Point Pressure (kPa),,,,,
+Viscosity (cP),0.7120,0.7120,,,
+Cv (Semi-Ideal) (kJ/kgmole-C),78.74,78.74,,,
+Mass Cv (Semi-Ideal) (kJ/kg-C),3.377,3.377,,,
+Cv (kJ/kgmole-C),74.12,74.12,,,
+Mass Cv (kJ/kg-C),3.179,3.179,,,
+Cv (Ent. Method) (kJ/kgmole-C),,,,,
+Mass Cv (Ent. Method) (kJ/kg-C),,,,,
+Cp/Cv (Ent. Method) ,,,,,
+Liq. Vol. Flow - Sum(Std. Cond) (m3/h),1829,1829,,,
+Viscosity Index ,-1.905,,,,
+COMPOSITION 
+Overall Phase ,Vapour Fraction 0.0000
+,
+COMPONENTS,MOLAR FLOW,MOLE FRACTION,MASS FLOW,MASS FRACTION,LIQUID VOLUME,LIQUID VOLUME
+, (kgmole/h), , (kg/h), ,FLOW   (m3/h),FRACTION 
+CO2,1157.0597,0.0142,50921.9640,0.0268,61.9696,0.0325
+H2O,71128.3102,0.8713,1.281396424e+06,0.6732,1283.8660,0.6733
+Oxygen,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Nitrogen,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+MEAmine,9347.7214,0.1145,570993.5949,0.3000,561.0138,0.2942
+H2S,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Total ,81633.0912,1.0000 ,1.903311983e+06,1.0000 ,1906.8493,1.0000 
+Aqueous Phase,Phase Fraction 1.000
+,
+COMPONENTS,MOLAR FLOW,MOLE FRACTION,MASS FLOW,MASS FRACTION,LIQUID VOLUME,LIQUID VOLUME
+, (kgmole/h), , (kg/h), ,FLOW   (m3/h),FRACTION 
+CO2,1157.0597,0.0142,50921.9640,0.0268,61.9696,0.0325
+H2O,71128.3102,0.8713,1.281396424e+06,0.6732,1283.8660,0.6733
+Oxygen,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Nitrogen,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+MEAmine,9347.7214,0.1145,570993.5949,0.3000,561.0138,0.2942
+H2S,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Total ,81633.0912,1.0000 ,1.903311983e+06,1.0000 ,1906.8493,1.0000 
+K VALUE 
+COMPONENTS,MIXED,LIGHT,HEAVY
+CO2,,,
+H2O,,,
+Oxygen,,,
+Nitrogen,,,
+MEAmine,,,
+H2S,,,
+FUGACITY 
+COMPONENTS,VAPOUR (kPa),LIGTH-LIQ (kPa),HEAVY-LIQ (kPa)
+CO2,,,0.1868
+H2O,,,51.28
+Oxygen,,,0.0000
+Nitrogen,,,0.0000
+MEAmine,,,0.1394
+H2S,,,0.0000
+Streams Acid Gas Performance 
+H2S Loading  0.0000,Amine Strength (wt %) 30.00
+H2S [Grains/US Gal]  0.0000,Recirculation Rate (m3/h) 1907
+H2S Composition [ppm]  0.0000,Temperature (C) 85.23
+H2S Composition [Grains/100 SCF]  0.0000,Pressure (kPa) 108.0
+CO2 Loading  0.1238,Molar Flow Rate [MMSCFD]  1639
+CO2 Composition (Mole %)  1.417,Sulfur Content (Wt %)  0.0000
+Acid Gas Loading  0.1238,
+UNIT OPERATIONS 
+FEED TO ,PRODUCT FROM ,LOGICAL CONNECTION 
+Cooler: Cooler,Pump: Pump2,
+UTILITIES 
+( No utilities reference this stream ) 
+PROCESS UTILITY 
+
+
+Material Stream: To RCY,Fluid Package: Basis-1
+,
+,Property Package: Acid Gas - Chemical Solvents
+CONDITIONS 
+,Overall,Aqueous Phase,,,
+Vapour / Phase Fraction ,0.0000,1.0000,,,
+Temperature: (C),37.00,37.00,,,
+Pressure: (kPa),108.0,108.0,,,
+Molar Flow (kgmole/h),8.163e+004,8.163e+004,,,
+Mass Flow (kg/h),1.903e+006,1.903e+006,,,
+Std Ideal Liq Vol Flow (m3/h),1907,1907,,,
+Molar Enthalpy (kJ/kgmole),-2.867e+005,-2.867e+005,,,
+Molar Entropy (kJ/kgmole-C),-197.2,-197.2,,,
+Heat Flow (kJ/h),-2.341e+010,-2.341e+010,,,
+Liq Vol Flow @Std Cond (m3/h),1829,1829,,,
+PROPERTIES 
+,Overall,Aqueous Phase,,,
+Molecular Weight ,23.32,23.32,,,
+Molar Density (kgmole/m3),44.26,44.26,,,
+Mass Density (kg/m3),1032,1032,,,
+Act. Volume Flow (m3/h),1844,1844,,,
+Mass Enthalpy (kJ/kg),-1.230e+004,-1.230e+004,,,
+Mass Entropy (kJ/kg-C),-8.457,-8.457,,,
+Heat Capacity (kJ/kgmole-C),85.54,85.54,,,
+Mass Heat Capacity (kJ/kg-C),3.669,3.669,,,
+LHV Molar Basis (Std) (kJ/kgmole),1.561e+005,1.561e+005,,,
+HHV Molar Basis (Std) (kJ/kgmole),2.082e+005,2.082e+005,,,
+HHV Mass Basis (Std) (kJ/kg),8932,8932,,,
+CO2 Loading ,0.1238,0.1238,,,
+CO2 Apparent Mole Conc. (kgmole/m3),0.6273,0.6273,,,
+CO2 Apparent Wt. Conc. (kgmol/kg),6.079e-004,6.079e-004,,,
+LHV Mass Basis (Std) (kJ/kg),6694,6694,,,
+Phase Fraction [Vol. Basis] ,0.0000,1.000,,,
+Phase Fraction [Mass Basis] ,0.0000,1.000,,,
+Phase Fraction [Act. Vol. Basis] ,0.0000,1.000,,,
+Mass Exergy (kJ/kg),1.257,,,,
+Partial Pressure of CO2 (kPa),0.0000,,,,
+Cost Based on Flow (Cost/s),0.0000,0.0000,,,
+Act. Gas Flow (ACT_m3/h),,,,,
+Avg. Liq. Density (kgmole/m3),42.81,42.81,,,
+Specific Heat (kJ/kgmole-C),85.54,85.54,,,
+Std. Gas Flow (STD_m3/h),1.930e+006,1.930e+006,,,
+Std. Ideal Liq. Mass Density (kg/m3),998.1,998.1,,,
+Act. Liq. Flow (m3/s),0.5123,0.5123,,,
+Z Factor ,9.463e-004,9.463e-004,,,
+Watson K ,9.063,9.063,,,
+User Property ,,,,,
+Partial Pressure of H2S (kPa),0.0000,,,,
+Cp/(Cp - R) ,1.108,1.108,,,
+Cp/Cv ,1.062,1.062,,,
+Ideal Gas Cp/Cv ,1.263,1.263,,,
+Ideal Gas Cp (kJ/kgmole-C),39.88,39.88,,,
+Mass Ideal Gas Cp (kJ/kg-C),1.710,1.710,,,
+Heat of Vap. (kJ/kgmole),,,,,
+Kinematic Viscosity (cSt),1.753,1.753,,,
+Liq. Mass Density (Std. Cond) (kg/m3),1041,1041,,,
+Liq. Vol. Flow (Std. Cond) (m3/h),1829,1829,,,
+Liquid Fraction ,1.000,1.000,,,
+Molar Volume (m3/kgmole),2.259e-002,2.259e-002,,,
+Mass Heat of Vap. (kJ/kg),,,,,
+Phase Fraction [Molar Basis] ,0.0000,1.0000,,,
+Surface Tension (dyne/cm),60.96,60.96,,,
+Thermal Conductivity (W/m-K),0.5050,0.5050,,,
+Bubble Point Pressure (kPa),,,,,
+Viscosity (cP),1.809,1.809,,,
+Cv (Semi-Ideal) (kJ/kgmole-C),77.23,77.23,,,
+Mass Cv (Semi-Ideal) (kJ/kg-C),3.312,3.312,,,
+Cv (kJ/kgmole-C),80.58,80.58,,,
+Mass Cv (kJ/kg-C),3.456,3.456,,,
+Cv (Ent. Method) (kJ/kgmole-C),,,,,
+Mass Cv (Ent. Method) (kJ/kg-C),,,,,
+Cp/Cv (Ent. Method) ,,,,,
+Liq. Vol. Flow - Sum(Std. Cond) (m3/h),1829,1829,,,
+Viscosity Index ,10.03,,,,
+COMPOSITION 
+Overall Phase ,Vapour Fraction 0.0000
+,
+COMPONENTS,MOLAR FLOW,MOLE FRACTION,MASS FLOW,MASS FRACTION,LIQUID VOLUME,LIQUID VOLUME
+, (kgmole/h), , (kg/h), ,FLOW   (m3/h),FRACTION 
+CO2,1157.0597,0.0142,50921.9640,0.0268,61.9696,0.0325
+H2O,71128.3102,0.8713,1.281396424e+06,0.6732,1283.8660,0.6733
+Oxygen,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Nitrogen,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+MEAmine,9347.7214,0.1145,570993.5949,0.3000,561.0138,0.2942
+H2S,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Total ,81633.0912,1.0000 ,1.903311983e+06,1.0000 ,1906.8493,1.0000 
+Aqueous Phase,Phase Fraction 1.000
+,
+COMPONENTS,MOLAR FLOW,MOLE FRACTION,MASS FLOW,MASS FRACTION,LIQUID VOLUME,LIQUID VOLUME
+, (kgmole/h), , (kg/h), ,FLOW   (m3/h),FRACTION 
+CO2,1157.0597,0.0142,50921.9640,0.0268,61.9696,0.0325
+H2O,71128.3102,0.8713,1.281396424e+06,0.6732,1283.8660,0.6733
+Oxygen,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Nitrogen,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+MEAmine,9347.7214,0.1145,570993.5949,0.3000,561.0138,0.2942
+H2S,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Total ,81633.0912,1.0000 ,1.903311983e+06,1.0000 ,1906.8493,1.0000 
+K VALUE 
+COMPONENTS,MIXED,LIGHT,HEAVY
+CO2,,,
+H2O,,,
+Oxygen,,,
+Nitrogen,,,
+MEAmine,,,
+H2S,,,
+FUGACITY 
+COMPONENTS,VAPOUR (kPa),LIGTH-LIQ (kPa),HEAVY-LIQ (kPa)
+CO2,,,1.806e-003
+H2O,,,5.505
+Oxygen,,,0.0000
+Nitrogen,,,0.0000
+MEAmine,,,4.027e-003
+H2S,,,0.0000
+Streams Acid Gas Performance 
+H2S Loading  0.0000,Amine Strength (wt %) 30.00
+H2S [Grains/US Gal]  0.0000,Recirculation Rate (m3/h) 1907
+H2S Composition [ppm]  0.0000,Temperature (C) 37.00
+H2S Composition [Grains/100 SCF]  0.0000,Pressure (kPa) 108.0
+CO2 Loading  0.1238,Molar Flow Rate [MMSCFD]  1639
+CO2 Composition (Mole %)  1.417,Sulfur Content (Wt %)  0.0000
+Acid Gas Loading  0.1238,
+UNIT OPERATIONS 
+FEED TO ,PRODUCT FROM ,LOGICAL CONNECTION 
+Recycle: RCY-1,Cooler: Cooler,
+UTILITIES 
+( No utilities reference this stream ) 
+PROCESS UTILITY 
+
+
+Material Stream: #015-Wash Water AbsIn,Fluid Package: Basis-1
+,
+,Property Package: Acid Gas - Chemical Solvents
+CONDITIONS 
+,Overall,Vapour Phase,Aqueous Phase,,
+Vapour / Phase Fraction ,0.0000,0.0000,1.0000,,
+Temperature: (C),38.22,38.22,38.22,,
+Pressure: (kPa),100.0,100.0,100.0,,
+Molar Flow (kgmole/h),1.202e+004,1.085e-003,1.202e+004,,
+Mass Flow (kg/h),2.177e+005,4.584e-002,2.177e+005,,
+Std Ideal Liq Vol Flow (m3/h),218.3,5.553e-005,218.3,,
+Molar Enthalpy (kJ/kgmole),-2.850e+005,-3.823e+005,-2.850e+005,,
+Molar Entropy (kJ/kgmole-C),-160.0,3.461,-160.0,,
+Heat Flow (kJ/h),-3.424e+009,-415.0,-3.424e+009,,
+Liq Vol Flow @Std Cond (m3/h),217.1,5.561e-005,217.1,,
+PROPERTIES 
+,Overall,Vapour Phase,Aqueous Phase,,
+Molecular Weight ,18.12,42.23,18.12,,
+Molar Density (kgmole/m3),54.96,3.883e-002,54.96,,
+Mass Density (kg/m3),995.6,1.640,995.7,,
+Act. Volume Flow (m3/h),218.6,2.796e-002,218.6,,
+Mass Enthalpy (kJ/kg),-1.573e+004,-9052,-1.573e+004,,
+Mass Entropy (kJ/kg-C),-8.831,8.195e-002,-8.831,,
+Heat Capacity (kJ/kgmole-C),75.31,37.67,75.31,,
+Mass Heat Capacity (kJ/kg-C),4.157,0.8920,4.157,,
+LHV Molar Basis (Std) (kJ/kgmole),1784,2.655e-003,1784,,
+HHV Molar Basis (Std) (kJ/kgmole),4.286e+004,2773,4.286e+004,,
+HHV Mass Basis (Std) (kJ/kg),2366,65.67,2366,,
+CO2 Loading ,1.290,,1.290,,
+CO2 Apparent Mole Conc. (kgmole/m3),9.277e-002,,9.277e-002,,
+CO2 Apparent Wt. Conc. (kgmol/kg),9.318e-005,,9.317e-005,,
+LHV Mass Basis (Std) (kJ/kg),98.47,6.288e-005,98.47,,
+Phase Fraction [Vol. Basis] ,2.544e-007,2.544e-007,1.000,,
+Phase Fraction [Mass Basis] ,2.106e-007,2.106e-007,1.000,,
+Phase Fraction [Act. Vol. Basis] ,1.279e-004,1.279e-004,0.9999,,
+Mass Exergy (kJ/kg),1.489,,,,
+Partial Pressure of CO2 (kPa),0.0000,,,,
+Cost Based on Flow (Cost/s),0.0000,0.0000,0.0000,,
+Act. Gas Flow (ACT_m3/h),,,,,
+Avg. Liq. Density (kgmole/m3),55.05,19.55,55.05,,
+Specific Heat (kJ/kgmole-C),75.31,37.67,75.31,,
+Std. Gas Flow (STD_m3/h),2.841e+005,2.567e-002,2.841e+005,,
+Std. Ideal Liq. Mass Density (kg/m3),997.3,825.6,997.3,,
+Act. Liq. Flow (m3/s),6.072e-002,,6.072e-002,,
+Z Factor ,,0.9949,7.028e-004,,
+Watson K ,8.886,8.564,8.886,,
+User Property ,,,,,
+Partial Pressure of H2S (kPa),0.0000,,,,
+Cp/(Cp - R) ,1.124,1.283,1.124,,
+Cp/Cv ,1.028,1.291,1.028,,
+Ideal Gas Cp/Cv ,1.326,1.285,1.326,,
+Ideal Gas Cp (kJ/kgmole-C),33.81,37.47,33.81,,
+Mass Ideal Gas Cp (kJ/kg-C),1.867,0.8871,1.867,,
+Heat of Vap. (kJ/kgmole),,,,,
+Kinematic Viscosity (cSt),0.7187,9.482,0.7187,,
+Liq. Mass Density (Std. Cond) (kg/m3),1003,824.4,1003,,
+Liq. Vol. Flow (Std. Cond) (m3/h),217.1,5.561e-005,217.1,,
+Liquid Fraction ,1.000,0.0000,1.000,,
+Molar Volume (m3/kgmole),1.820e-002,25.76,1.819e-002,,
+Mass Heat of Vap. (kJ/kg),,,,,
+Phase Fraction [Molar Basis] ,0.0000,0.0000,1.0000,,
+Surface Tension (dyne/cm),70.23,,70.23,,
+Thermal Conductivity (W/m-K),0.6217,1.768e-002,0.6217,,
+Bubble Point Pressure (kPa),,,,,
+Viscosity (cP),0.7156,1.555e-002,0.7156,,
+Cv (Semi-Ideal) (kJ/kgmole-C),66.99,29.36,66.99,,
+Mass Cv (Semi-Ideal) (kJ/kg-C),3.698,0.6952,3.698,,
+Cv (kJ/kgmole-C),73.28,29.18,73.28,,
+Mass Cv (kJ/kg-C),4.045,0.6910,4.045,,
+Cv (Ent. Method) (kJ/kgmole-C),,,,,
+Mass Cv (Ent. Method) (kJ/kg-C),,,,,
+Cp/Cv (Ent. Method) ,,,,,
+Liq. Vol. Flow - Sum(Std. Cond) (m3/h),217.1,0.0000,217.1,,
+Viscosity Index ,-1.709,,,,
+COMPOSITION 
+Overall Phase ,Vapour Fraction 0.0000
+,
+COMPONENTS,MOLAR FLOW,MOLE FRACTION,MASS FLOW,MASS FRACTION,LIQUID VOLUME,LIQUID VOLUME
+, (kgmole/h), , (kg/h), ,FLOW   (m3/h),FRACTION 
+CO2,20.2821,0.0017,892.6095,0.0041,1.0863,0.0050
+H2O,11979.5866,0.9970,215815.6064,0.9915,216.2315,0.9907
+Oxygen,0.0001,0.0000,0.0028,0.0000,0.0000,0.0000
+Nitrogen,0.0001,0.0000,0.0030,0.0000,0.0000,0.0000
+MEAmine,15.7247,0.0013,960.5262,0.0044,0.9437,0.0043
+H2S,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Total ,12015.5936,1.0000 ,217668.7478,1.0000 ,218.2615,1.0000 
+Vapour Phase,Phase Fraction 9.034e-008
+,
+COMPONENTS,MOLAR FLOW,MOLE FRACTION,MASS FLOW,MASS FRACTION,LIQUID VOLUME,LIQUID VOLUME
+, (kgmole/h), , (kg/h), ,FLOW   (m3/h),FRACTION 
+CO2,0.0010,0.9311,0.0445,0.9703,0.0001,0.9748
+H2O,0.0001,0.0676,0.0013,0.0288,0.0000,0.0239
+Oxygen,0.0000,0.0004,0.0000,0.0003,0.0000,0.0004
+Nitrogen,0.0000,0.0009,0.0000,0.0006,0.0000,0.0009
+MEAmine,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+H2S,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Total ,0.0011,1.0000 ,0.0458,1.0000 ,0.0001,1.0000 
+Aqueous Phase,Phase Fraction 1.000
+,
+COMPONENTS,MOLAR FLOW,MOLE FRACTION,MASS FLOW,MASS FRACTION,LIQUID VOLUME,LIQUID VOLUME
+, (kgmole/h), , (kg/h), ,FLOW   (m3/h),FRACTION 
+CO2,20.2811,0.0017,892.5650,0.0041,1.0862,0.0050
+H2O,11979.5865,0.9970,215815.6051,0.9915,216.2315,0.9907
+Oxygen,0.0001,0.0000,0.0027,0.0000,0.0000,0.0000
+Nitrogen,0.0001,0.0000,0.0030,0.0000,0.0000,0.0000
+MEAmine,15.7247,0.0013,960.5262,0.0044,0.9437,0.0043
+H2S,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Total ,12015.5925,1.0000 ,217668.7020,1.0000 ,218.2615,1.0000 
+K VALUE 
+COMPONENTS,MIXED,LIGHT,HEAVY
+CO2,551.6,,551.6
+H2O,6.783e-002,,6.783e-002
+Oxygen,5.305e+004,,5.305e+004
+Nitrogen,1.008e+005,,1.008e+005
+MEAmine,1.489e-006,,1.489e-006
+H2S,0.0000,,0.0000
+FUGACITY 
+COMPONENTS,VAPOUR (kPa),LIGTH-LIQ (kPa),HEAVY-LIQ (kPa)
+CO2,92.67,,92.66
+H2O,6.695,,6.695
+Oxygen,3.786e-002,,3.786e-002
+Nitrogen,8.860e-002,,8.860e-002
+MEAmine,1.894e-007,,1.894e-007
+H2S,0.0000,,0.0000
+Streams Acid Gas Performance 
+H2S Loading  0.0000,Amine Strength (wt %) 0.4413
+H2S [Grains/US Gal]  0.0000,Recirculation Rate (m3/h) 218.3
+H2S Composition [ppm]  0.0000,Temperature (C) 38.22
+H2S Composition [Grains/100 SCF]  0.0000,Pressure (kPa) 100.0
+CO2 Loading  1.290,Molar Flow Rate [MMSCFD]  241.2
+CO2 Composition (Mole %)  0.1688,Sulfur Content (Wt %)  0.0000
+Acid Gas Loading  1.290,
+UNIT OPERATIONS 
+FEED TO ,PRODUCT FROM ,LOGICAL CONNECTION 
+Absorber: Absorber,Recycle: RCY-2,
+UTILITIES 
+( No utilities reference this stream ) 
+PROCESS UTILITY 
+
+
+Material Stream: Dry Flue Gas,Fluid Package: Basis-1
+,
+,Property Package: Acid Gas - Chemical Solvents
+CONDITIONS 
+,Overall,Vapour Phase,,,
+Vapour / Phase Fraction ,1.0000,1.0000,,,
+Temperature: (C),50.00,50.00,,,
+Pressure: (kPa),108.0,108.0,,,
+Molar Flow (kgmole/h),9.860e+004,9.860e+004,,,
+Mass Flow (kg/h),2.876e+006,2.876e+006,,,
+Std Ideal Liq Vol Flow (m3/h),5281,5281,,,
+Molar Enthalpy (kJ/kgmole),-9628,-9628,,,
+Molar Entropy (kJ/kgmole-C),6.820,6.820,,,
+Heat Flow (kJ/h),-9.493e+008,-9.493e+008,,,
+Liq Vol Flow @Std Cond (m3/h),1.177e+004,1.177e+004,,,
+PROPERTIES 
+,Overall,Vapour Phase,,,
+Molecular Weight ,29.17,29.17,,,
+Molar Density (kgmole/m3),4.021e-002,4.021e-002,,,
+Mass Density (kg/m3),1.173,1.173,,,
+Act. Volume Flow (m3/h),2.452e+006,2.452e+006,,,
+Mass Enthalpy (kJ/kg),-330.1,-330.1,,,
+Mass Entropy (kJ/kg-C),0.2339,0.2339,,,
+Heat Capacity (kJ/kgmole-C),29.50,29.50,,,
+Mass Heat Capacity (kJ/kg-C),1.011,1.011,,,
+LHV Molar Basis (Std) (kJ/kgmole),0.0000,0.0000,,,
+HHV Molar Basis (Std) (kJ/kgmole),0.0000,0.0000,,,
+HHV Mass Basis (Std) (kJ/kg),0.0000,0.0000,,,
+CO2 Loading ,,,,,
+CO2 Apparent Mole Conc. (kgmole/m3),,,,,
+CO2 Apparent Wt. Conc. (kgmol/kg),,,,,
+LHV Mass Basis (Std) (kJ/kg),0.0000,0.0000,,,
+Phase Fraction [Vol. Basis] ,1.000,1.000,,,
+Phase Fraction [Mass Basis] ,1.000,1.000,,,
+Phase Fraction [Act. Vol. Basis] ,1.000,1.000,,,
+Mass Exergy (kJ/kg),6.423,,,,
+Partial Pressure of CO2 (kPa),2.842,,,,
+Cost Based on Flow (Cost/s),0.0000,0.0000,,,
+Act. Gas Flow (ACT_m3/h),2.452e+006,2.452e+006,,,
+Avg. Liq. Density (kgmole/m3),18.67,18.67,,,
+Specific Heat (kJ/kgmole-C),29.50,29.50,,,
+Std. Gas Flow (STD_m3/h),2.331e+006,2.331e+006,,,
+Std. Ideal Liq. Mass Density (kg/m3),544.6,544.6,,,
+Act. Liq. Flow (m3/s),,,,,
+Z Factor ,0.9996,0.9996,,,
+Watson K ,9.698,9.698,,,
+User Property ,,,,,
+Partial Pressure of H2S (kPa),0.0000,,,,
+Cp/(Cp - R) ,1.393,1.393,,,
+Cp/Cv ,1.395,1.395,,,
+Ideal Gas Cp/Cv ,1.393,1.393,,,
+Ideal Gas Cp (kJ/kgmole-C),29.44,29.44,,,
+Mass Ideal Gas Cp (kJ/kg-C),1.010,1.010,,,
+Heat of Vap. (kJ/kgmole),,,,,
+Kinematic Viscosity (cSt),16.48,16.48,,,
+Liq. Mass Density (Std. Cond) (kg/m3),244.3,244.3,,,
+Liq. Vol. Flow (Std. Cond) (m3/h),1.177e+004,1.177e+004,,,
+Liquid Fraction ,0.0000,0.0000,,,
+Molar Volume (m3/kgmole),24.87,24.87,,,
+Mass Heat of Vap. (kJ/kg),,,,,
+Phase Fraction [Molar Basis] ,1.0000,1.0000,,,
+Surface Tension (dyne/cm),,,,,
+Thermal Conductivity (W/m-K),2.716e-002,2.716e-002,,,
+Bubble Point Pressure (kPa),,,,,
+Viscosity (cP),1.933e-002,1.933e-002,,,
+Cv (Semi-Ideal) (kJ/kgmole-C),21.18,21.18,,,
+Mass Cv (Semi-Ideal) (kJ/kg-C),0.7263,0.7263,,,
+Cv (kJ/kgmole-C),21.14,21.14,,,
+Mass Cv (kJ/kg-C),0.7248,0.7248,,,
+Cv (Ent. Method) (kJ/kgmole-C),,,,,
+Mass Cv (Ent. Method) (kJ/kg-C),,,,,
+Cp/Cv (Ent. Method) ,,,,,
+Liq. Vol. Flow - Sum(Std. Cond) (m3/h),1.177e+004,1.177e+004,,,
+Viscosity Index ,,,,,
+COMPOSITION 
+Overall Phase ,Vapour Fraction 1.0000
+,
+COMPONENTS,MOLAR FLOW,MOLE FRACTION,MASS FLOW,MASS FRACTION,LIQUID VOLUME,LIQUID VOLUME
+, (kgmole/h), , (kg/h), ,FLOW   (m3/h),FRACTION 
+CO2,2594.6658,0.0263,114190.7213,0.0397,138.9646,0.0263
+H2O,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Oxygen,18077.8438,0.1833,578469.3097,0.2012,968.2095,0.1833
+Nitrogen,77927.4904,0.7903,2.183020194e+06,0.7591,4173.6249,0.7903
+MEAmine,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+H2S,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Total ,98600.0000,1.0000 ,2.875680225e+06,1.0000 ,5280.7991,1.0000 
+Vapour Phase,Phase Fraction 1.000
+,
+COMPONENTS,MOLAR FLOW,MOLE FRACTION,MASS FLOW,MASS FRACTION,LIQUID VOLUME,LIQUID VOLUME
+, (kgmole/h), , (kg/h), ,FLOW   (m3/h),FRACTION 
+CO2,2594.6658,0.0263,114190.7213,0.0397,138.9646,0.0263
+H2O,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Oxygen,18077.8438,0.1833,578469.3097,0.2012,968.2095,0.1833
+Nitrogen,77927.4904,0.7903,2.183020194e+06,0.7591,4173.6249,0.7903
+MEAmine,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+H2S,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Total ,98600.0000,1.0000 ,2.875680225e+06,1.0000 ,5280.7991,1.0000 
+K VALUE 
+COMPONENTS,MIXED,LIGHT,HEAVY
+CO2,,,
+H2O,,,
+Oxygen,,,
+Nitrogen,,,
+MEAmine,,,
+H2S,,,
+FUGACITY 
+COMPONENTS,VAPOUR (kPa),LIGTH-LIQ (kPa),HEAVY-LIQ (kPa)
+CO2,2.833,,
+H2O,0.0000,,
+Oxygen,19.79,,
+Nitrogen,85.34,,
+MEAmine,0.0000,,
+H2S,0.0000,,
+Streams Acid Gas Performance 
+H2S Loading  ,Amine Strength (wt %) 0.0000
+H2S [Grains/US Gal]  0.0000,Recirculation Rate (m3/h) 
+H2S Composition [ppm]  0.0000,Temperature (C) 50.00
+H2S Composition [Grains/100 SCF]  0.0000,Pressure (kPa) 108.0
+CO2 Loading  ,Molar Flow Rate [MMSCFD]  1980
+CO2 Composition (Mole %)  2.632,Sulfur Content (Wt %)  0.0000
+Acid Gas Loading  ,
+UNIT OPERATIONS 
+FEED TO ,PRODUCT FROM ,LOGICAL CONNECTION 
+Stream Saturator: Saturator,,
+UTILITIES 
+( No utilities reference this stream ) 
+PROCESS UTILITY 
+
+
+Material Stream: #001-Flue Gas,Fluid Package: Basis-1
+,
+,Property Package: Acid Gas - Chemical Solvents
+CONDITIONS 
+,Overall,Vapour Phase,,,
+Vapour / Phase Fraction ,1.0000,1.0000,,,
+Temperature: (C),50.00,50.00,,,
+Pressure: (kPa),108.0,108.0,,,
+Molar Flow (kgmole/h),1.114e+005,1.114e+005,,,
+Mass Flow (kg/h),3.107e+006,3.107e+006,,,
+Std Ideal Liq Vol Flow (m3/h),5512,5512,,,
+Molar Enthalpy (kJ/kgmole),-3.628e+004,-3.628e+004,,,
+Molar Entropy (kJ/kgmole-C),4.127,4.127,,,
+Heat Flow (kJ/h),-4.043e+009,-4.043e+009,,,
+Liq Vol Flow @Std Cond (m3/h),8647,8647,,,
+PROPERTIES 
+,Overall,Vapour Phase,,,
+Molecular Weight ,27.88,27.88,,,
+Molar Density (kgmole/m3),4.024e-002,4.024e-002,,,
+Mass Density (kg/m3),1.122,1.122,,,
+Act. Volume Flow (m3/h),2.769e+006,2.769e+006,,,
+Mass Enthalpy (kJ/kg),-1301,-1301,,,
+Mass Entropy (kJ/kg-C),0.1480,0.1480,,,
+Heat Capacity (kJ/kgmole-C),30.02,30.02,,,
+Mass Heat Capacity (kJ/kg-C),1.077,1.077,,,
+LHV Molar Basis (Std) (kJ/kgmole),0.0000,0.0000,,,
+HHV Molar Basis (Std) (kJ/kgmole),4724,4724,,,
+HHV Mass Basis (Std) (kJ/kg),169.4,169.4,,,
+CO2 Loading ,,,,,
+CO2 Apparent Mole Conc. (kgmole/m3),,,,,
+CO2 Apparent Wt. Conc. (kgmol/kg),,,,,
+LHV Mass Basis (Std) (kJ/kg),0.0000,0.0000,,,
+Phase Fraction [Vol. Basis] ,1.000,1.000,,,
+Phase Fraction [Mass Basis] ,1.000,1.000,,,
+Phase Fraction [Act. Vol. Basis] ,1.000,1.000,,,
+Mass Exergy (kJ/kg),12.88,,,,
+Partial Pressure of CO2 (kPa),2.515,,,,
+Cost Based on Flow (Cost/s),0.0000,0.0000,,,
+Act. Gas Flow (ACT_m3/h),2.769e+006,2.769e+006,,,
+Avg. Liq. Density (kgmole/m3),20.22,20.22,,,
+Specific Heat (kJ/kgmole-C),30.02,30.02,,,
+Std. Gas Flow (STD_m3/h),2.635e+006,2.635e+006,,,
+Std. Ideal Liq. Mass Density (kg/m3),563.6,563.6,,,
+Act. Liq. Flow (m3/s),,,,,
+Z Factor ,0.9988,0.9988,,,
+Watson K ,9.698,9.698,,,
+User Property ,,,,,
+Partial Pressure of H2S (kPa),0.0000,,,,
+Cp/(Cp - R) ,1.383,1.383,,,
+Cp/Cv ,1.387,1.387,,,
+Ideal Gas Cp/Cv ,1.384,1.384,,,
+Ideal Gas Cp (kJ/kgmole-C),29.95,29.95,,,
+Mass Ideal Gas Cp (kJ/kg-C),1.074,1.074,,,
+Heat of Vap. (kJ/kgmole),,,,,
+Kinematic Viscosity (cSt),16.96,16.96,,,
+Liq. Mass Density (Std. Cond) (kg/m3),359.3,359.3,,,
+Liq. Vol. Flow (Std. Cond) (m3/h),8647,8647,,,
+Liquid Fraction ,0.0000,0.0000,,,
+Molar Volume (m3/kgmole),24.85,24.85,,,
+Mass Heat of Vap. (kJ/kg),,,,,
+Phase Fraction [Molar Basis] ,1.0000,1.0000,,,
+Surface Tension (dyne/cm),,,,,
+Thermal Conductivity (W/m-K),2.631e-002,2.631e-002,,,
+Bubble Point Pressure (kPa),,,,,
+Viscosity (cP),1.903e-002,1.903e-002,,,
+Cv (Semi-Ideal) (kJ/kgmole-C),21.71,21.71,,,
+Mass Cv (Semi-Ideal) (kJ/kg-C),0.7786,0.7786,,,
+Cv (kJ/kgmole-C),21.64,21.64,,,
+Mass Cv (kJ/kg-C),0.7763,0.7763,,,
+Cv (Ent. Method) (kJ/kgmole-C),,,,,
+Mass Cv (Ent. Method) (kJ/kg-C),,,,,
+Cp/Cv (Ent. Method) ,,,,,
+Liq. Vol. Flow - Sum(Std. Cond) (m3/h),8647,8647,,,
+Viscosity Index ,,,,,
+COMPOSITION 
+Overall Phase ,Vapour Fraction 1.0000
+,
+COMPONENTS,MOLAR FLOW,MOLE FRACTION,MASS FLOW,MASS FRACTION,LIQUID VOLUME,LIQUID VOLUME
+, (kgmole/h), , (kg/h), ,FLOW   (m3/h),FRACTION 
+CO2,2594.6658,0.0233,114190.7213,0.0368,138.9646,0.0252
+H2O,12835.7238,0.1152,231239.1587,0.0744,231.6848,0.0420
+Oxygen,18077.8438,0.1622,578469.3097,0.1862,968.2095,0.1756
+Nitrogen,77927.4904,0.6993,2.183020194e+06,0.7026,4173.6249,0.7571
+MEAmine,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+H2S,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Total ,111435.7238,1.0000 ,3.106919383e+06,1.0000 ,5512.4839,1.0000 
+Vapour Phase,Phase Fraction 1.000
+,
+COMPONENTS,MOLAR FLOW,MOLE FRACTION,MASS FLOW,MASS FRACTION,LIQUID VOLUME,LIQUID VOLUME
+, (kgmole/h), , (kg/h), ,FLOW   (m3/h),FRACTION 
+CO2,2594.6658,0.0233,114190.7223,0.0368,138.9646,0.0252
+H2O,12835.7229,0.1152,231239.1426,0.0744,231.6848,0.0420
+Oxygen,18077.8440,0.1622,578469.3149,0.1862,968.2096,0.1756
+Nitrogen,77927.4911,0.6993,2.183020213e+06,0.7026,4173.6250,0.7571
+MEAmine,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+H2S,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Total ,111435.7238,1.0000 ,3.106919393e+06,1.0000 ,5512.4839,1.0000 
+K VALUE 
+COMPONENTS,MIXED,LIGHT,HEAVY
+CO2,,,
+H2O,,,
+Oxygen,,,
+Nitrogen,,,
+MEAmine,,,
+H2S,,,
+FUGACITY 
+COMPONENTS,VAPOUR (kPa),LIGTH-LIQ (kPa),HEAVY-LIQ (kPa)
+CO2,2.506,,
+H2O,12.34,,
+Oxygen,17.51,,
+Nitrogen,75.52,,
+MEAmine,0.0000,,
+H2S,0.0000,,
+Streams Acid Gas Performance 
+H2S Loading  ,Amine Strength (wt %) 0.0000
+H2S [Grains/US Gal]  0.0000,Recirculation Rate (m3/h) 
+H2S Composition [ppm]  0.0000,Temperature (C) 50.00
+H2S Composition [Grains/100 SCF]  0.0000,Pressure (kPa) 108.0
+CO2 Loading  ,Molar Flow Rate [MMSCFD]  2237
+CO2 Composition (Mole %)  2.328,Sulfur Content (Wt %)  0.0000
+Acid Gas Loading  ,
+UNIT OPERATIONS 
+FEED TO ,PRODUCT FROM ,LOGICAL CONNECTION 
+Absorber: Absorber,Stream Saturator: Saturator,
+UTILITIES 
+( No utilities reference this stream ) 
+PROCESS UTILITY 
+
+
+Material Stream: Satuate Water,Fluid Package: Basis-1
+,
+,Property Package: Acid Gas - Chemical Solvents
+CONDITIONS 
+,Overall,Vapour Phase,Aqueous Phase,,
+Vapour / Phase Fraction ,0.9573,0.9573,0.0427,,
+Temperature: (C),101.8,101.8,101.8,,
+Pressure: (kPa),108.0,108.0,108.0,,
+Molar Flow (kgmole/h),1.284e+004,1.229e+004,548.1,,
+Mass Flow (kg/h),2.312e+005,2.214e+005,9874,,
+Std Ideal Liq Vol Flow (m3/h),231.7,221.8,9.893,,
+Molar Enthalpy (kJ/kgmole),-2.410e+005,-2.393e+005,-2.800e+005,,
+Molar Entropy (kJ/kgmole-C),-41.96,-37.32,-145.9,,
+Heat Flow (kJ/h),-3.094e+009,-2.940e+009,-1.535e+008,,
+Liq Vol Flow @Std Cond (m3/h),231.4,221.5,9.882,,
+PROPERTIES 
+,Overall,Vapour Phase,Aqueous Phase,,
+Molecular Weight ,18.02,18.02,18.02,,
+Molar Density (kgmole/m3),3.652e-002,3.496e-002,53.11,,
+Mass Density (kg/m3),0.6579,0.6299,956.8,,
+Act. Volume Flow (m3/h),3.515e+005,3.515e+005,10.32,,
+Mass Enthalpy (kJ/kg),-1.338e+004,-1.328e+004,-1.554e+004,,
+Mass Entropy (kJ/kg-C),-2.329,-2.071,-8.100,,
+Heat Capacity (kJ/kgmole-C),36.33,34.44,78.75,,
+Mass Heat Capacity (kJ/kg-C),2.017,1.912,4.372,,
+LHV Molar Basis (Std) (kJ/kgmole),0.0000,0.0000,0.0000,,
+HHV Molar Basis (Std) (kJ/kgmole),4.101e+004,4.101e+004,4.101e+004,,
+HHV Mass Basis (Std) (kJ/kg),2276,2276,2276,,
+CO2 Loading ,,,,,
+CO2 Apparent Mole Conc. (kgmole/m3),,,0.0000,,
+CO2 Apparent Wt. Conc. (kgmol/kg),,,0.0000,,
+LHV Mass Basis (Std) (kJ/kg),0.0000,0.0000,0.0000,,
+Phase Fraction [Vol. Basis] ,0.9573,0.9573,4.270e-002,,
+Phase Fraction [Mass Basis] ,0.9573,0.9573,4.270e-002,,
+Phase Fraction [Act. Vol. Basis] ,1.000,1.000,2.936e-005,,
+Mass Exergy (kJ/kg),479.5,,,,
+Partial Pressure of CO2 (kPa),0.0000,,,,
+Cost Based on Flow (Cost/s),0.0000,0.0000,0.0000,,
+Act. Gas Flow (ACT_m3/h),3.515e+005,3.515e+005,,,
+Avg. Liq. Density (kgmole/m3),55.40,55.40,55.40,,
+Specific Heat (kJ/kgmole-C),36.33,34.44,78.75,,
+Std. Gas Flow (STD_m3/h),3.035e+005,2.905e+005,1.296e+004,,
+Std. Ideal Liq. Mass Density (kg/m3),998.1,998.1,998.1,,
+Act. Liq. Flow (m3/s),2.867e-003,,2.867e-003,,
+Z Factor ,,0.9908,6.523e-004,,
+Watson K ,,,,,
+User Property ,,,,,
+Partial Pressure of H2S (kPa),0.0000,,,,
+Cp/(Cp - R) ,1.297,1.318,1.118,,
+Cp/Cv ,1.293,1.331,1.118,,
+Ideal Gas Cp/Cv ,1.322,1.322,1.322,,
+Ideal Gas Cp (kJ/kgmole-C),34.15,34.15,34.15,,
+Mass Ideal Gas Cp (kJ/kg-C),1.896,1.896,1.896,,
+Heat of Vap. (kJ/kgmole),,,,,
+Kinematic Viscosity (cSt),,20.10,0.2864,,
+Liq. Mass Density (Std. Cond) (kg/m3),999.2,999.2,999.2,,
+Liq. Vol. Flow (Std. Cond) (m3/h),231.4,221.5,9.882,,
+Liquid Fraction ,4.270e-002,0.0000,1.000,,
+Molar Volume (m3/kgmole),27.38,28.60,1.883e-002,,
+Mass Heat of Vap. (kJ/kg),,,,,
+Phase Fraction [Molar Basis] ,0.9573,0.9573,0.0427,,
+Surface Tension (dyne/cm),57.90,,57.90,,
+Thermal Conductivity (W/m-K),,2.451e-002,0.6772,,
+Bubble Point Pressure (kPa),,,,,
+Viscosity (cP),,1.266e-002,0.2740,,
+Cv (Semi-Ideal) (kJ/kgmole-C),28.02,26.13,70.44,,
+Mass Cv (Semi-Ideal) (kJ/kg-C),1.555,1.450,3.910,,
+Cv (kJ/kgmole-C),28.10,25.87,70.44,,
+Mass Cv (kJ/kg-C),1.560,1.436,3.910,,
+Cv (Ent. Method) (kJ/kgmole-C),,,,,
+Mass Cv (Ent. Method) (kJ/kg-C),,,,,
+Cp/Cv (Ent. Method) ,,,,,
+Liq. Vol. Flow - Sum(Std. Cond) (m3/h),231.4,221.5,9.882,,
+Viscosity Index ,-25.22,,,,
+COMPOSITION 
+Overall Phase ,Vapour Fraction 0.9573
+,
+COMPONENTS,MOLAR FLOW,MOLE FRACTION,MASS FLOW,MASS FRACTION,LIQUID VOLUME,LIQUID VOLUME
+, (kgmole/h), , (kg/h), ,FLOW   (m3/h),FRACTION 
+CO2,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+H2O,12835.7238,1.0000,231239.1587,1.0000,231.6848,1.0000
+Oxygen,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Nitrogen,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+MEAmine,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+H2S,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Total ,12835.7238,1.0000 ,231239.1587,1.0000 ,231.6848,1.0000 
+Vapour Phase,Phase Fraction 0.9573
+,
+COMPONENTS,MOLAR FLOW,MOLE FRACTION,MASS FLOW,MASS FRACTION,LIQUID VOLUME,LIQUID VOLUME
+, (kgmole/h), , (kg/h), ,FLOW   (m3/h),FRACTION 
+CO2,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+H2O,12287.6076,1.0000,221364.6916,1.0000,221.7913,1.0000
+Oxygen,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Nitrogen,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+MEAmine,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+H2S,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Total ,12287.6076,1.0000 ,221364.6916,1.0000 ,221.7913,1.0000 
+Aqueous Phase,Phase Fraction 4.270e-002
+,
+COMPONENTS,MOLAR FLOW,MOLE FRACTION,MASS FLOW,MASS FRACTION,LIQUID VOLUME,LIQUID VOLUME
+, (kgmole/h), , (kg/h), ,FLOW   (m3/h),FRACTION 
+CO2,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+H2O,548.1162,1.0000,9874.4672,1.0000,9.8935,1.0000
+Oxygen,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Nitrogen,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+MEAmine,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+H2S,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Total ,548.1162,1.0000 ,9874.4672,1.0000 ,9.8935,1.0000 
+K VALUE 
+COMPONENTS,MIXED,LIGHT,HEAVY
+CO2,0.0000,,0.0000
+H2O,1.000,,1.000
+Oxygen,0.0000,,0.0000
+Nitrogen,0.0000,,0.0000
+MEAmine,0.0000,,0.0000
+H2S,0.0000,,0.0000
+FUGACITY 
+COMPONENTS,VAPOUR (kPa),LIGTH-LIQ (kPa),HEAVY-LIQ (kPa)
+CO2,0.0000,,0.0000
+H2O,107.0,,107.0
+Oxygen,0.0000,,0.0000
+Nitrogen,0.0000,,0.0000
+MEAmine,0.0000,,0.0000
+H2S,0.0000,,0.0000
+Streams Acid Gas Performance 
+H2S Loading  ,Amine Strength (wt %) 0.0000
+H2S [Grains/US Gal]  0.0000,Recirculation Rate (m3/h) 
+H2S Composition [ppm]  0.0000,Temperature (C) 101.8
+H2S Composition [Grains/100 SCF]  0.0000,Pressure (kPa) 108.0
+CO2 Loading  ,Molar Flow Rate [MMSCFD]  257.7
+CO2 Composition (Mole %)  0.0000,Sulfur Content (Wt %)  0.0000
+Acid Gas Loading  ,
+UNIT OPERATIONS 
+FEED TO ,PRODUCT FROM ,LOGICAL CONNECTION 
+Stream Saturator: Saturator,,
+UTILITIES 
+( No utilities reference this stream ) 
+PROCESS UTILITY 
+
+
+Material Stream: Distilled water,Fluid Package: Basis-1
+,
+,Property Package: Acid Gas - Chemical Solvents
+CONDITIONS 
+,Overall,Aqueous Phase,,,
+Vapour / Phase Fraction ,0.0000,1.0000,,,
+Temperature: (C),38.23,38.23,,,
+Pressure: (kPa),100.0,100.0,,,
+Molar Flow (kgmole/h),1.202e+004,1.202e+004,,,
+Mass Flow (kg/h),2.177e+005,2.177e+005,,,
+Std Ideal Liq Vol Flow (m3/h),218.3,218.3,,,
+Molar Enthalpy (kJ/kgmole),-2.850e+005,-2.850e+005,,,
+Molar Entropy (kJ/kgmole-C),-160.0,-160.0,,,
+Heat Flow (kJ/h),-3.424e+009,-3.424e+009,,,
+Liq Vol Flow @Std Cond (m3/h),217.1,217.1,,,
+PROPERTIES 
+,Overall,Aqueous Phase,,,
+Molecular Weight ,18.12,18.12,,,
+Molar Density (kgmole/m3),54.96,54.96,,,
+Mass Density (kg/m3),995.7,995.7,,,
+Act. Volume Flow (m3/h),218.6,218.6,,,
+Mass Enthalpy (kJ/kg),-1.573e+004,-1.573e+004,,,
+Mass Entropy (kJ/kg-C),-8.831,-8.831,,,
+Heat Capacity (kJ/kgmole-C),75.31,75.31,,,
+Mass Heat Capacity (kJ/kg-C),4.157,4.157,,,
+LHV Molar Basis (Std) (kJ/kgmole),1784,1784,,,
+HHV Molar Basis (Std) (kJ/kgmole),4.286e+004,4.286e+004,,,
+HHV Mass Basis (Std) (kJ/kg),2366,2366,,,
+CO2 Loading ,1.290,1.290,,,
+CO2 Apparent Mole Conc. (kgmole/m3),9.278e-002,9.278e-002,,,
+CO2 Apparent Wt. Conc. (kgmol/kg),9.318e-005,9.318e-005,,,
+LHV Mass Basis (Std) (kJ/kg),98.47,98.47,,,
+Phase Fraction [Vol. Basis] ,0.0000,1.000,,,
+Phase Fraction [Mass Basis] ,0.0000,1.000,,,
+Phase Fraction [Act. Vol. Basis] ,0.0000,1.000,,,
+Mass Exergy (kJ/kg),1.489,,,,
+Partial Pressure of CO2 (kPa),0.0000,,,,
+Cost Based on Flow (Cost/s),0.0000,0.0000,,,
+Act. Gas Flow (ACT_m3/h),,,,,
+Avg. Liq. Density (kgmole/m3),55.05,55.05,,,
+Specific Heat (kJ/kgmole-C),75.31,75.31,,,
+Std. Gas Flow (STD_m3/h),2.841e+005,2.841e+005,,,
+Std. Ideal Liq. Mass Density (kg/m3),997.3,997.3,,,
+Act. Liq. Flow (m3/s),6.072e-002,6.072e-002,,,
+Z Factor ,7.028e-004,7.028e-004,,,
+Watson K ,8.886,8.886,,,
+User Property ,,,,,
+Partial Pressure of H2S (kPa),0.0000,,,,
+Cp/(Cp - R) ,1.124,1.124,,,
+Cp/Cv ,1.028,1.028,,,
+Ideal Gas Cp/Cv ,1.326,1.326,,,
+Ideal Gas Cp (kJ/kgmole-C),33.81,33.81,,,
+Mass Ideal Gas Cp (kJ/kg-C),1.867,1.867,,,
+Heat of Vap. (kJ/kgmole),,,,,
+Kinematic Viscosity (cSt),0.7187,0.7187,,,
+Liq. Mass Density (Std. Cond) (kg/m3),1003,1003,,,
+Liq. Vol. Flow (Std. Cond) (m3/h),217.1,217.1,,,
+Liquid Fraction ,1.000,1.000,,,
+Molar Volume (m3/kgmole),1.819e-002,1.819e-002,,,
+Mass Heat of Vap. (kJ/kg),,,,,
+Phase Fraction [Molar Basis] ,0.0000,1.0000,,,
+Surface Tension (dyne/cm),70.23,70.23,,,
+Thermal Conductivity (W/m-K),0.6217,0.6217,,,
+Bubble Point Pressure (kPa),,,,,
+Viscosity (cP),0.7156,0.7156,,,
+Cv (Semi-Ideal) (kJ/kgmole-C),66.99,66.99,,,
+Mass Cv (Semi-Ideal) (kJ/kg-C),3.698,3.698,,,
+Cv (kJ/kgmole-C),73.28,73.28,,,
+Mass Cv (kJ/kg-C),4.045,4.045,,,
+Cv (Ent. Method) (kJ/kgmole-C),,,,,
+Mass Cv (Ent. Method) (kJ/kg-C),,,,,
+Cp/Cv (Ent. Method) ,,,,,
+Liq. Vol. Flow - Sum(Std. Cond) (m3/h),217.1,217.1,,,
+Viscosity Index ,-1.709,,,,
+COMPOSITION 
+Overall Phase ,Vapour Fraction 0.0000
+,
+COMPONENTS,MOLAR FLOW,MOLE FRACTION,MASS FLOW,MASS FRACTION,LIQUID VOLUME,LIQUID VOLUME
+, (kgmole/h), , (kg/h), ,FLOW   (m3/h),FRACTION 
+CO2,20.2821,0.0017,892.6128,0.0041,1.0863,0.0050
+H2O,11979.5865,0.9970,215815.6049,0.9915,216.2315,0.9907
+Oxygen,0.0001,0.0000,0.0028,0.0000,0.0000,0.0000
+Nitrogen,0.0001,0.0000,0.0030,0.0000,0.0000,0.0000
+MEAmine,15.7249,0.0013,960.5333,0.0044,0.9437,0.0043
+H2S,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Total ,12015.5937,1.0000 ,217668.7568,1.0000 ,218.2616,1.0000 
+Aqueous Phase,Phase Fraction 1.000
+,
+COMPONENTS,MOLAR FLOW,MOLE FRACTION,MASS FLOW,MASS FRACTION,LIQUID VOLUME,LIQUID VOLUME
+, (kgmole/h), , (kg/h), ,FLOW   (m3/h),FRACTION 
+CO2,20.2821,0.0017,892.6128,0.0041,1.0863,0.0050
+H2O,11979.5865,0.9970,215815.6049,0.9915,216.2315,0.9907
+Oxygen,0.0001,0.0000,0.0028,0.0000,0.0000,0.0000
+Nitrogen,0.0001,0.0000,0.0030,0.0000,0.0000,0.0000
+MEAmine,15.7249,0.0013,960.5333,0.0044,0.9437,0.0043
+H2S,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Total ,12015.5937,1.0000 ,217668.7568,1.0000 ,218.2616,1.0000 
+K VALUE 
+COMPONENTS,MIXED,LIGHT,HEAVY
+CO2,,,
+H2O,,,
+Oxygen,,,
+Nitrogen,,,
+MEAmine,,,
+H2S,,,
+FUGACITY 
+COMPONENTS,VAPOUR (kPa),LIGTH-LIQ (kPa),HEAVY-LIQ (kPa)
+CO2,,,92.68
+H2O,,,6.695
+Oxygen,,,3.805e-002
+Nitrogen,,,8.941e-002
+MEAmine,,,1.894e-007
+H2S,,,0.0000
+Streams Acid Gas Performance 
+H2S Loading  0.0000,Amine Strength (wt %) 0.4413
+H2S [Grains/US Gal]  0.0000,Recirculation Rate (m3/h) 218.3
+H2S Composition [ppm]  0.0000,Temperature (C) 38.23
+H2S Composition [Grains/100 SCF]  0.0000,Pressure (kPa) 100.0
+CO2 Loading  1.290,Molar Flow Rate [MMSCFD]  241.2
+CO2 Composition (Mole %)  0.1688,Sulfur Content (Wt %)  0.0000
+Acid Gas Loading  1.290,
+UNIT OPERATIONS 
+FEED TO ,PRODUCT FROM ,LOGICAL CONNECTION 
+Recycle: RCY-2,Distillation: Stripper,
+UTILITIES 
+( No utilities reference this stream ) 
+PROCESS UTILITY 
+
+
+Material Stream: Clean Gas @COL1,Fluid Package: Basis-1
+,
+,Property Package: Acid Gas - Chemical Solvents
+CONDITIONS 
+,Overall,Vapour Phase,,,
+Vapour / Phase Fraction ,1.0000,1.0000,,,
+Temperature: (C),52.07,52.07,,,
+Pressure: (kPa),100.0,100.0,,,
+Molar Flow (kgmole/h),1.113e+005,1.113e+005,,,
+Mass Flow (kg/h),3.038e+006,3.038e+006,,,
+Std Ideal Liq Vol Flow (m3/h),5419,5419,,,
+Molar Enthalpy (kJ/kgmole),-3.249e+004,-3.249e+004,,,
+Molar Entropy (kJ/kgmole-C),3.394,3.394,,,
+Heat Flow (kJ/h),-3.616e+009,-3.616e+009,,,
+Liq Vol Flow @Std Cond (m3/h),8553,8553,,,
+PROPERTIES 
+,Overall,Vapour Phase,,,
+Molecular Weight ,27.29,27.29,,,
+Molar Density (kgmole/m3),3.703e-002,3.703e-002,,,
+Mass Density (kg/m3),1.011,1.011,,,
+Act. Volume Flow (m3/h),3.006e+006,3.006e+006,,,
+Mass Enthalpy (kJ/kg),-1190,-1190,,,
+Mass Entropy (kJ/kg-C),0.1243,0.1243,,,
+Heat Capacity (kJ/kgmole-C),29.91,29.91,,,
+Mass Heat Capacity (kJ/kg-C),1.096,1.096,,,
+LHV Molar Basis (Std) (kJ/kgmole),2.081,2.081,,,
+HHV Molar Basis (Std) (kJ/kgmole),5627,5627,,,
+HHV Mass Basis (Std) (kJ/kg),206.1,206.1,,,
+CO2 Loading ,,,,,
+CO2 Apparent Mole Conc. (kgmole/m3),,,,,
+CO2 Apparent Wt. Conc. (kgmol/kg),,,,,
+LHV Mass Basis (Std) (kJ/kg),7.624e-002,7.624e-002,,,
+Phase Fraction [Vol. Basis] ,1.000,1.000,,,
+Phase Fraction [Mass Basis] ,1.000,1.000,,,
+Phase Fraction [Act. Vol. Basis] ,1.000,1.000,,,
+Mass Exergy (kJ/kg),9.326,,,,
+Partial Pressure of CO2 (kPa),3.082e-002,,,,
+Cost Based on Flow (Cost/s),0.0000,0.0000,,,
+Act. Gas Flow (ACT_m3/h),3.006e+006,3.006e+006,,,
+Avg. Liq. Density (kgmole/m3),20.54,20.54,,,
+Specific Heat (kJ/kgmole-C),29.91,29.91,,,
+Std. Gas Flow (STD_m3/h),2.632e+006,2.632e+006,,,
+Std. Ideal Liq. Mass Density (kg/m3),560.6,560.6,,,
+Act. Liq. Flow (m3/s),,,,,
+Z Factor ,0.9988,0.9988,,,
+Watson K ,9.728,9.728,,,
+User Property ,,,,,
+Partial Pressure of H2S (kPa),0.0000,,,,
+Cp/(Cp - R) ,1.385,1.385,,,
+Cp/Cv ,1.389,1.389,,,
+Ideal Gas Cp/Cv ,1.386,1.386,,,
+Ideal Gas Cp (kJ/kgmole-C),29.84,29.84,,,
+Mass Ideal Gas Cp (kJ/kg-C),1.093,1.093,,,
+Heat of Vap. (kJ/kgmole),,,,,
+Kinematic Viscosity (cSt),18.93,18.93,,,
+Liq. Mass Density (Std. Cond) (kg/m3),355.2,355.2,,,
+Liq. Vol. Flow (Std. Cond) (m3/h),8553,8553,,,
+Liquid Fraction ,0.0000,0.0000,,,
+Molar Volume (m3/kgmole),27.01,27.01,,,
+Mass Heat of Vap. (kJ/kg),,,,,
+Phase Fraction [Molar Basis] ,1.0000,1.0000,,,
+Surface Tension (dyne/cm),,,,,
+Thermal Conductivity (W/m-K),2.656e-002,2.656e-002,,,
+Bubble Point Pressure (kPa),,,,,
+Viscosity (cP),1.913e-002,1.913e-002,,,
+Cv (Semi-Ideal) (kJ/kgmole-C),21.60,21.60,,,
+Mass Cv (Semi-Ideal) (kJ/kg-C),0.7914,0.7914,,,
+Cv (kJ/kgmole-C),21.54,21.54,,,
+Mass Cv (kJ/kg-C),0.7892,0.7892,,,
+Cv (Ent. Method) (kJ/kgmole-C),,,,,
+Mass Cv (Ent. Method) (kJ/kg-C),,,,,
+Cp/Cv (Ent. Method) ,,,,,
+Liq. Vol. Flow - Sum(Std. Cond) (m3/h),8553,8553,,,
+Viscosity Index ,,,,,
+COMPOSITION 
+Overall Phase ,Vapour Fraction 1.0000
+,
+COMPONENTS,MOLAR FLOW,MOLE FRACTION,MASS FLOW,MASS FRACTION,LIQUID VOLUME,LIQUID VOLUME
+, (kgmole/h), , (kg/h), ,FLOW   (m3/h),FRACTION 
+CO2,34.3046,0.0003,1509.7407,0.0005,1.8373,0.0003
+H2O,15264.6984,0.1371,274997.8159,0.0905,275.5278,0.0508
+Oxygen,18076.8972,0.1624,578439.0185,0.1904,968.1588,0.1787
+Nitrogen,77925.2673,0.7001,2.182957917e+06,0.7186,4173.5059,0.7702
+MEAmine,0.1699,0.0000,10.3802,0.0000,0.0102,0.0000
+H2S,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Total ,111301.3375,1.0000 ,3.037914873e+06,1.0000 ,5419.0400,1.0000 
+Vapour Phase,Phase Fraction 1.000
+,
+COMPONENTS,MOLAR FLOW,MOLE FRACTION,MASS FLOW,MASS FRACTION,LIQUID VOLUME,LIQUID VOLUME
+, (kgmole/h), , (kg/h), ,FLOW   (m3/h),FRACTION 
+CO2,34.3046,0.0003,1509.7407,0.0005,1.8373,0.0003
+H2O,15264.6984,0.1371,274997.8159,0.0905,275.5278,0.0508
+Oxygen,18076.8972,0.1624,578439.0185,0.1904,968.1588,0.1787
+Nitrogen,77925.2673,0.7001,2.182957917e+06,0.7186,4173.5059,0.7702
+MEAmine,0.1699,0.0000,10.3802,0.0000,0.0102,0.0000
+H2S,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Total ,111301.3375,1.0000 ,3.037914873e+06,1.0000 ,5419.0400,1.0000 
+K VALUE 
+COMPONENTS,MIXED,LIGHT,HEAVY
+CO2,,,
+H2O,,,
+Oxygen,,,
+Nitrogen,,,
+MEAmine,,,
+H2S,,,
+FUGACITY 
+COMPONENTS,VAPOUR (kPa),LIGTH-LIQ (kPa),HEAVY-LIQ (kPa)
+CO2,3.072e-002,,
+H2O,13.61,,
+Oxygen,16.23,,
+Nitrogen,70.01,,
+MEAmine,1.504e-004,,
+H2S,0.0000,,
+Streams Acid Gas Performance 
+H2S Loading  0.0000,Amine Strength (wt %) 3.417e-004
+H2S [Grains/US Gal]  0.0000,Recirculation Rate (m3/h) 5419
+H2S Composition [ppm]  0.0000,Temperature (C) 52.07
+H2S Composition [Grains/100 SCF]  0.0000,Pressure (kPa) 100.0
+CO2 Loading  201.9,Molar Flow Rate [MMSCFD]  2235
+CO2 Composition (Mole %)  3.082e-002,Sulfur Content (Wt %)  0.0000
+Acid Gas Loading  201.9,
+UNIT OPERATIONS 
+FEED TO ,PRODUCT FROM ,LOGICAL CONNECTION 
+Material Stream: #003-Clean Gas,Tower: Main Tower @COL1,
+UTILITIES 
+( No utilities reference this stream ) 
+PROCESS UTILITY 
+
+
+Material Stream: Rich Solvent1 @COL1,Fluid Package: Basis-1
+,
+,Property Package: Acid Gas - Chemical Solvents
+CONDITIONS 
+,Overall,Vapour Phase,Liquid Phase,,
+Vapour / Phase Fraction ,0.0000,0.0000,1.0000,,
+Temperature: (C),52.48,52.48,52.48,,
+Pressure: (kPa),105.0,105.0,105.0,,
+Molar Flow (kgmole/h),9.378e+004,0.0000,9.378e+004,,
+Mass Flow (kg/h),2.190e+006,0.0000,2.190e+006,,
+Std Ideal Liq Vol Flow (m3/h),2219,0.0000,2219,,
+Molar Enthalpy (kJ/kgmole),-2.906e+005,-3.653e+004,-2.906e+005,,
+Molar Entropy (kJ/kgmole-C),-189.7,4.314,-189.7,,
+Heat Flow (kJ/h),-2.725e+010,0.0000,-2.725e+010,,
+Liq Vol Flow @Std Cond (m3/h),2012,0.0000,2012,,
+PROPERTIES 
+,Overall,Vapour Phase,Liquid Phase,,
+Molecular Weight ,23.35,27.77,23.35,,
+Molar Density (kgmole/m3),45.95,3.883e-002,45.95,,
+Mass Density (kg/m3),1073,1.078,1073,,
+Act. Volume Flow (m3/h),2041,0.0000,2041,,
+Mass Enthalpy (kJ/kg),-1.244e+004,-1315,-1.244e+004,,
+Mass Entropy (kJ/kg-C),-8.122,0.1553,-8.122,,
+Heat Capacity (kJ/kgmole-C),80.13,30.03,80.13,,
+Mass Heat Capacity (kJ/kg-C),3.431,1.081,3.431,,
+LHV Molar Basis (Std) (kJ/kgmole),1.361e+005,25.72,1.361e+005,,
+HHV Molar Basis (Std) (kJ/kgmole),1.857e+005,4995,1.857e+005,,
+HHV Mass Basis (Std) (kJ/kg),7952,179.8,7952,,
+CO2 Loading ,0.3992,,0.3992,,
+CO2 Apparent Mole Conc. (kgmole/m3),1.832,,1.832,,
+CO2 Apparent Wt. Conc. (kgmol/kg),1.707e-003,,1.707e-003,,
+LHV Mass Basis (Std) (kJ/kg),5828,0.9259,5828,,
+Phase Fraction [Vol. Basis] ,,,1.000,,
+Phase Fraction [Mass Basis] ,0.0000,0.0000,1.000,,
+Phase Fraction [Act. Vol. Basis] ,0.0000,0.0000,1.000,,
+Mass Exergy (kJ/kg),4.776,,,,
+Partial Pressure of CO2 (kPa),0.0000,,,,
+Cost Based on Flow (Cost/s),0.0000,0.0000,0.0000,,
+Act. Gas Flow (ACT_m3/h),,,,,
+Avg. Liq. Density (kgmole/m3),42.27,20.30,42.27,,
+Specific Heat (kJ/kgmole-C),80.13,30.03,80.13,,
+Std. Gas Flow (STD_m3/h),2.217e+006,0.0000,2.217e+006,,
+Std. Ideal Liq. Mass Density (kg/m3),987.1,563.9,987.1,,
+Act. Liq. Flow (m3/s),0.5669,,0.5669,,
+Z Factor ,,0.9988,8.440e-004,,
+Watson K ,9.007,9.702,9.007,,
+User Property ,,,,,
+Partial Pressure of H2S (kPa),0.0000,,,,
+Cp/(Cp - R) ,1.116,1.383,1.116,,
+Cp/Cv ,1.078,1.387,1.078,,
+Ideal Gas Cp/Cv ,1.266,1.384,1.266,,
+Ideal Gas Cp (kJ/kgmole-C),39.60,29.96,39.60,,
+Mass Ideal Gas Cp (kJ/kg-C),1.696,1.079,1.696,,
+Heat of Vap. (kJ/kgmole),,,,,
+Kinematic Viscosity (cSt),1.118,17.74,1.118,,
+Liq. Mass Density (Std. Cond) (kg/m3),1088,359.4,1088,,
+Liq. Vol. Flow (Std. Cond) (m3/h),2012,0.0000,2012,,
+Liquid Fraction ,1.000,0.0000,1.000,,
+Molar Volume (m3/kgmole),2.176e-002,25.75,2.176e-002,,
+Mass Heat of Vap. (kJ/kg),,,,,
+Phase Fraction [Molar Basis] ,0.0000,0.0000,1.0000,,
+Surface Tension (dyne/cm),66.20,,66.20,,
+Thermal Conductivity (W/m-K),0.5962,2.648e-002,0.5962,,
+Bubble Point Pressure (kPa),,,,,
+Viscosity (cP),1.199,1.913e-002,1.199,,
+Cv (Semi-Ideal) (kJ/kgmole-C),71.81,21.72,71.81,,
+Mass Cv (Semi-Ideal) (kJ/kg-C),3.075,0.7818,3.075,,
+Cv (kJ/kgmole-C),74.30,21.65,74.30,,
+Mass Cv (kJ/kg-C),3.182,0.7796,3.182,,
+Cv (Ent. Method) (kJ/kgmole-C),,,,,
+Mass Cv (Ent. Method) (kJ/kg-C),,,,,
+Cp/Cv (Ent. Method) ,,,,,
+Liq. Vol. Flow - Sum(Std. Cond) (m3/h),2012,0.0000,2012,,
+Viscosity Index ,4.736,,,,
+COMPOSITION 
+Overall Phase ,Vapour Fraction 0.0000
+,
+COMPONENTS,MOLAR FLOW,MOLE FRACTION,MASS FLOW,MASS FRACTION,LIQUID VOLUME,LIQUID VOLUME
+, (kgmole/h), , (kg/h), ,FLOW   (m3/h),FRACTION 
+CO2,3738.2019,0.0399,164517.5168,0.0751,200.2099,0.0902
+H2O,80677.7032,0.8603,1.453431413e+06,0.6637,1456.2325,0.6564
+Oxygen,0.9467,0.0000,30.2937,0.0000,0.0507,0.0000
+Nitrogen,2.2231,0.0000,62.2763,0.0000,0.1191,0.0001
+MEAmine,9363.2762,0.0998,571943.7416,0.2612,561.9473,0.2533
+H2S,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Total ,93782.3511,1.0000 ,2.189985241e+06,1.0000 ,2218.5595,1.0000 
+Vapour Phase,Phase Fraction 0.0000
+,
+COMPONENTS,MOLAR FLOW,MOLE FRACTION,MASS FLOW,MASS FRACTION,LIQUID VOLUME,LIQUID VOLUME
+, (kgmole/h), , (kg/h), ,FLOW   (m3/h),FRACTION 
+CO2,0.0000,0.0205,0.0000,0.0324,0.0000,0.0222
+H2O,0.0000,0.1211,0.0000,0.0786,0.0000,0.0444
+Oxygen,0.0000,0.1616,0.0000,0.1862,0.0000,0.1758
+Nitrogen,0.0000,0.6968,0.0000,0.7028,0.0000,0.7576
+MEAmine,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+H2S,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Total ,0.0000,1.0000 ,0.0000,1.0000 ,0.0000,1.0000 
+Liquid Phase,Phase Fraction 1.000
+,
+COMPONENTS,MOLAR FLOW,MOLE FRACTION,MASS FLOW,MASS FRACTION,LIQUID VOLUME,LIQUID VOLUME
+, (kgmole/h), , (kg/h), ,FLOW   (m3/h),FRACTION 
+CO2,3738.2019,0.0399,164517.5168,0.0751,200.2099,0.0902
+H2O,80677.7032,0.8603,1.453431413e+06,0.6637,1456.2325,0.6564
+Oxygen,0.9467,0.0000,30.2937,0.0000,0.0507,0.0000
+Nitrogen,2.2231,0.0000,62.2763,0.0000,0.1191,0.0001
+MEAmine,9363.2762,0.0998,571943.7416,0.2612,561.9473,0.2533
+H2S,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Total ,93782.3511,1.0000 ,2.189985241e+06,1.0000 ,2218.5595,1.0000 
+K VALUE 
+COMPONENTS,MIXED,LIGHT,HEAVY
+CO2,,,
+H2O,,,
+Oxygen,,,
+Nitrogen,,,
+MEAmine,,,
+H2S,,,
+FUGACITY 
+COMPONENTS,VAPOUR (kPa),LIGTH-LIQ (kPa),HEAVY-LIQ (kPa)
+CO2,2.141,0.6676,
+H2O,12.62,12.77,
+Oxygen,16.96,66.86,
+Nitrogen,73.16,288.3,
+MEAmine,1.950e-003,3.434e-003,
+H2S,0.0000,0.0000,
+Streams Acid Gas Performance 
+H2S Loading  0.0000,Amine Strength (wt %) 26.12
+H2S [Grains/US Gal]  0.0000,Recirculation Rate (m3/h) 2219
+H2S Composition [ppm]  0.0000,Temperature (C) 52.48
+H2S Composition [Grains/100 SCF]  0.0000,Pressure (kPa) 105.0
+CO2 Loading  0.3992,Molar Flow Rate [MMSCFD]  1883
+CO2 Composition (Mole %)  3.986,Sulfur Content (Wt %)  0.0000
+Acid Gas Loading  0.3992,
+UNIT OPERATIONS 
+FEED TO ,PRODUCT FROM ,LOGICAL CONNECTION 
+Material Stream: #004-Rich Solvent Abs Out,Tower: Main Tower @COL1,
+UTILITIES 
+( No utilities reference this stream ) 
+PROCESS UTILITY 
+
+
+Material Stream: Flue Gas @COL1,Fluid Package: Basis-1
+,
+,Property Package: Acid Gas - Chemical Solvents
+CONDITIONS 
+,Overall,Vapour Phase,,,
+Vapour / Phase Fraction ,1.0000,1.0000,,,
+Temperature: (C),50.00,50.00,,,
+Pressure: (kPa),108.0,108.0,,,
+Molar Flow (kgmole/h),1.114e+005,1.114e+005,,,
+Mass Flow (kg/h),3.107e+006,3.107e+006,,,
+Std Ideal Liq Vol Flow (m3/h),5512,5512,,,
+Molar Enthalpy (kJ/kgmole),-3.628e+004,-3.628e+004,,,
+Molar Entropy (kJ/kgmole-C),4.127,4.127,,,
+Heat Flow (kJ/h),-4.043e+009,-4.043e+009,,,
+Liq Vol Flow @Std Cond (m3/h),8647,8647,,,
+PROPERTIES 
+,Overall,Vapour Phase,,,
+Molecular Weight ,27.88,27.88,,,
+Molar Density (kgmole/m3),4.024e-002,4.024e-002,,,
+Mass Density (kg/m3),1.122,1.122,,,
+Act. Volume Flow (m3/h),2.769e+006,2.769e+006,,,
+Mass Enthalpy (kJ/kg),-1301,-1301,,,
+Mass Entropy (kJ/kg-C),0.1480,0.1480,,,
+Heat Capacity (kJ/kgmole-C),30.02,30.02,,,
+Mass Heat Capacity (kJ/kg-C),1.077,1.077,,,
+LHV Molar Basis (Std) (kJ/kgmole),0.0000,0.0000,,,
+HHV Molar Basis (Std) (kJ/kgmole),4724,4724,,,
+HHV Mass Basis (Std) (kJ/kg),169.4,169.4,,,
+CO2 Loading ,,,,,
+CO2 Apparent Mole Conc. (kgmole/m3),,,,,
+CO2 Apparent Wt. Conc. (kgmol/kg),,,,,
+LHV Mass Basis (Std) (kJ/kg),0.0000,0.0000,,,
+Phase Fraction [Vol. Basis] ,1.000,1.000,,,
+Phase Fraction [Mass Basis] ,1.000,1.000,,,
+Phase Fraction [Act. Vol. Basis] ,1.000,1.000,,,
+Mass Exergy (kJ/kg),12.88,,,,
+Partial Pressure of CO2 (kPa),2.515,,,,
+Cost Based on Flow (Cost/s),0.0000,0.0000,,,
+Act. Gas Flow (ACT_m3/h),2.769e+006,2.769e+006,,,
+Avg. Liq. Density (kgmole/m3),20.22,20.22,,,
+Specific Heat (kJ/kgmole-C),30.02,30.02,,,
+Std. Gas Flow (STD_m3/h),2.635e+006,2.635e+006,,,
+Std. Ideal Liq. Mass Density (kg/m3),563.6,563.6,,,
+Act. Liq. Flow (m3/s),,,,,
+Z Factor ,0.9988,0.9988,,,
+Watson K ,9.698,9.698,,,
+User Property ,,,,,
+Partial Pressure of H2S (kPa),0.0000,,,,
+Cp/(Cp - R) ,1.383,1.383,,,
+Cp/Cv ,1.387,1.387,,,
+Ideal Gas Cp/Cv ,1.384,1.384,,,
+Ideal Gas Cp (kJ/kgmole-C),29.95,29.95,,,
+Mass Ideal Gas Cp (kJ/kg-C),1.074,1.074,,,
+Heat of Vap. (kJ/kgmole),,,,,
+Kinematic Viscosity (cSt),16.96,16.96,,,
+Liq. Mass Density (Std. Cond) (kg/m3),359.3,359.3,,,
+Liq. Vol. Flow (Std. Cond) (m3/h),8647,8647,,,
+Liquid Fraction ,0.0000,0.0000,,,
+Molar Volume (m3/kgmole),24.85,24.85,,,
+Mass Heat of Vap. (kJ/kg),,,,,
+Phase Fraction [Molar Basis] ,1.0000,1.0000,,,
+Surface Tension (dyne/cm),,,,,
+Thermal Conductivity (W/m-K),2.631e-002,2.631e-002,,,
+Bubble Point Pressure (kPa),,,,,
+Viscosity (cP),1.903e-002,1.903e-002,,,
+Cv (Semi-Ideal) (kJ/kgmole-C),21.71,21.71,,,
+Mass Cv (Semi-Ideal) (kJ/kg-C),0.7786,0.7786,,,
+Cv (kJ/kgmole-C),21.64,21.64,,,
+Mass Cv (kJ/kg-C),0.7763,0.7763,,,
+Cv (Ent. Method) (kJ/kgmole-C),,,,,
+Mass Cv (Ent. Method) (kJ/kg-C),,,,,
+Cp/Cv (Ent. Method) ,,,,,
+Liq. Vol. Flow - Sum(Std. Cond) (m3/h),8647,8647,,,
+Viscosity Index ,,,,,
+COMPOSITION 
+Overall Phase ,Vapour Fraction 1.0000
+,
+COMPONENTS,MOLAR FLOW,MOLE FRACTION,MASS FLOW,MASS FRACTION,LIQUID VOLUME,LIQUID VOLUME
+, (kgmole/h), , (kg/h), ,FLOW   (m3/h),FRACTION 
+CO2,2594.6658,0.0233,114190.7213,0.0368,138.9646,0.0252
+H2O,12835.7238,0.1152,231239.1587,0.0744,231.6848,0.0420
+Oxygen,18077.8438,0.1622,578469.3097,0.1862,968.2095,0.1756
+Nitrogen,77927.4904,0.6993,2.183020194e+06,0.7026,4173.6249,0.7571
+MEAmine,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+H2S,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Total ,111435.7238,1.0000 ,3.106919383e+06,1.0000 ,5512.4839,1.0000 
+Vapour Phase,Phase Fraction 1.000
+,
+COMPONENTS,MOLAR FLOW,MOLE FRACTION,MASS FLOW,MASS FRACTION,LIQUID VOLUME,LIQUID VOLUME
+, (kgmole/h), , (kg/h), ,FLOW   (m3/h),FRACTION 
+CO2,2594.6658,0.0233,114190.7213,0.0368,138.9646,0.0252
+H2O,12835.7238,0.1152,231239.1587,0.0744,231.6848,0.0420
+Oxygen,18077.8438,0.1622,578469.3097,0.1862,968.2095,0.1756
+Nitrogen,77927.4904,0.6993,2.183020194e+06,0.7026,4173.6249,0.7571
+MEAmine,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+H2S,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Total ,111435.7238,1.0000 ,3.106919383e+06,1.0000 ,5512.4839,1.0000 
+K VALUE 
+COMPONENTS,MIXED,LIGHT,HEAVY
+CO2,,,
+H2O,,,
+Oxygen,,,
+Nitrogen,,,
+MEAmine,,,
+H2S,,,
+FUGACITY 
+COMPONENTS,VAPOUR (kPa),LIGTH-LIQ (kPa),HEAVY-LIQ (kPa)
+CO2,2.506,,
+H2O,12.34,,
+Oxygen,17.51,,
+Nitrogen,75.52,,
+MEAmine,0.0000,,
+H2S,0.0000,,
+Streams Acid Gas Performance 
+H2S Loading  ,Amine Strength (wt %) 0.0000
+H2S [Grains/US Gal]  0.0000,Recirculation Rate (m3/h) 
+H2S Composition [ppm]  0.0000,Temperature (C) 50.00
+H2S Composition [Grains/100 SCF]  0.0000,Pressure (kPa) 108.0
+CO2 Loading  ,Molar Flow Rate [MMSCFD]  2237
+CO2 Composition (Mole %)  2.328,Sulfur Content (Wt %)  0.0000
+Acid Gas Loading  ,
+UNIT OPERATIONS 
+FEED TO ,PRODUCT FROM ,LOGICAL CONNECTION 
+Tower: Main Tower @COL1,Material Stream: #001-Flue Gas,
+UTILITIES 
+( No utilities reference this stream ) 
+PROCESS UTILITY 
+
+
+Material Stream: Makeup H2O @COL1,Fluid Package: Basis-1
+,
+,Property Package: Acid Gas - Chemical Solvents
+CONDITIONS 
+,Overall,Aqueous Phase,,,
+Vapour / Phase Fraction ,0.0000,1.0000,,,
+Temperature: (C),38.22,38.22,,,
+Pressure: (kPa),100.0,100.0,,,
+Molar Flow (kgmole/h),1.202e+004,1.202e+004,,,
+Mass Flow (kg/h),2.177e+005,2.177e+005,,,
+Std Ideal Liq Vol Flow (m3/h),218.3,218.3,,,
+Molar Enthalpy (kJ/kgmole),-2.850e+005,-2.850e+005,,,
+Molar Entropy (kJ/kgmole-C),-160.0,-160.0,,,
+Heat Flow (kJ/h),-3.424e+009,-3.424e+009,,,
+Liq Vol Flow @Std Cond (m3/h),217.1,217.1,,,
+PROPERTIES 
+,Overall,Aqueous Phase,,,
+Molecular Weight ,18.12,18.12,,,
+Molar Density (kgmole/m3),54.96,54.96,,,
+Mass Density (kg/m3),995.7,995.7,,,
+Act. Volume Flow (m3/h),218.6,218.6,,,
+Mass Enthalpy (kJ/kg),-1.573e+004,-1.573e+004,,,
+Mass Entropy (kJ/kg-C),-8.831,-8.831,,,
+Heat Capacity (kJ/kgmole-C),75.31,75.31,,,
+Mass Heat Capacity (kJ/kg-C),4.157,4.157,,,
+LHV Molar Basis (Std) (kJ/kgmole),1784,1784,,,
+HHV Molar Basis (Std) (kJ/kgmole),4.286e+004,4.286e+004,,,
+HHV Mass Basis (Std) (kJ/kg),2366,2366,,,
+CO2 Loading ,1.290,1.290,,,
+CO2 Apparent Mole Conc. (kgmole/m3),9.278e-002,9.278e-002,,,
+CO2 Apparent Wt. Conc. (kgmol/kg),9.318e-005,9.318e-005,,,
+LHV Mass Basis (Std) (kJ/kg),98.47,98.47,,,
+Phase Fraction [Vol. Basis] ,0.0000,1.000,,,
+Phase Fraction [Mass Basis] ,0.0000,1.000,,,
+Phase Fraction [Act. Vol. Basis] ,0.0000,1.000,,,
+Mass Exergy (kJ/kg),1.489,,,,
+Partial Pressure of CO2 (kPa),0.0000,,,,
+Cost Based on Flow (Cost/s),0.0000,0.0000,,,
+Act. Gas Flow (ACT_m3/h),,,,,
+Avg. Liq. Density (kgmole/m3),55.05,55.05,,,
+Specific Heat (kJ/kgmole-C),75.31,75.31,,,
+Std. Gas Flow (STD_m3/h),2.841e+005,2.841e+005,,,
+Std. Ideal Liq. Mass Density (kg/m3),997.3,997.3,,,
+Act. Liq. Flow (m3/s),6.072e-002,6.072e-002,,,
+Z Factor ,7.028e-004,7.028e-004,,,
+Watson K ,8.886,8.886,,,
+User Property ,,,,,
+Partial Pressure of H2S (kPa),0.0000,,,,
+Cp/(Cp - R) ,1.124,1.124,,,
+Cp/Cv ,1.028,1.028,,,
+Ideal Gas Cp/Cv ,1.326,1.326,,,
+Ideal Gas Cp (kJ/kgmole-C),33.81,33.81,,,
+Mass Ideal Gas Cp (kJ/kg-C),1.867,1.867,,,
+Heat of Vap. (kJ/kgmole),,,,,
+Kinematic Viscosity (cSt),0.7187,0.7187,,,
+Liq. Mass Density (Std. Cond) (kg/m3),1003,1003,,,
+Liq. Vol. Flow (Std. Cond) (m3/h),217.1,217.1,,,
+Liquid Fraction ,1.000,1.000,,,
+Molar Volume (m3/kgmole),1.819e-002,1.819e-002,,,
+Mass Heat of Vap. (kJ/kg),,,,,
+Phase Fraction [Molar Basis] ,0.0000,1.0000,,,
+Surface Tension (dyne/cm),70.23,70.23,,,
+Thermal Conductivity (W/m-K),0.6217,0.6217,,,
+Bubble Point Pressure (kPa),,,,,
+Viscosity (cP),0.7156,0.7156,,,
+Cv (Semi-Ideal) (kJ/kgmole-C),66.99,66.99,,,
+Mass Cv (Semi-Ideal) (kJ/kg-C),3.698,3.698,,,
+Cv (kJ/kgmole-C),73.28,73.28,,,
+Mass Cv (kJ/kg-C),4.045,4.045,,,
+Cv (Ent. Method) (kJ/kgmole-C),,,,,
+Mass Cv (Ent. Method) (kJ/kg-C),,,,,
+Cp/Cv (Ent. Method) ,,,,,
+Liq. Vol. Flow - Sum(Std. Cond) (m3/h),217.1,217.1,,,
+Viscosity Index ,-1.709,,,,
+COMPOSITION 
+Overall Phase ,Vapour Fraction 0.0000
+,
+COMPONENTS,MOLAR FLOW,MOLE FRACTION,MASS FLOW,MASS FRACTION,LIQUID VOLUME,LIQUID VOLUME
+, (kgmole/h), , (kg/h), ,FLOW   (m3/h),FRACTION 
+CO2,20.2821,0.0017,892.6095,0.0041,1.0863,0.0050
+H2O,11979.5866,0.9970,215815.6064,0.9915,216.2315,0.9907
+Oxygen,0.0001,0.0000,0.0028,0.0000,0.0000,0.0000
+Nitrogen,0.0001,0.0000,0.0030,0.0000,0.0000,0.0000
+MEAmine,15.7247,0.0013,960.5262,0.0044,0.9437,0.0043
+H2S,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Total ,12015.5936,1.0000 ,217668.7478,1.0000 ,218.2615,1.0000 
+Aqueous Phase,Phase Fraction 1.000
+,
+COMPONENTS,MOLAR FLOW,MOLE FRACTION,MASS FLOW,MASS FRACTION,LIQUID VOLUME,LIQUID VOLUME
+, (kgmole/h), , (kg/h), ,FLOW   (m3/h),FRACTION 
+CO2,20.2821,0.0017,892.6095,0.0041,1.0863,0.0050
+H2O,11979.5866,0.9970,215815.6064,0.9915,216.2315,0.9907
+Oxygen,0.0001,0.0000,0.0028,0.0000,0.0000,0.0000
+Nitrogen,0.0001,0.0000,0.0030,0.0000,0.0000,0.0000
+MEAmine,15.7247,0.0013,960.5262,0.0044,0.9437,0.0043
+H2S,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Total ,12015.5936,1.0000 ,217668.7478,1.0000 ,218.2615,1.0000 
+K VALUE 
+COMPONENTS,MIXED,LIGHT,HEAVY
+CO2,,,
+H2O,,,
+Oxygen,,,
+Nitrogen,,,
+MEAmine,,,
+H2S,,,
+FUGACITY 
+COMPONENTS,VAPOUR (kPa),LIGTH-LIQ (kPa),HEAVY-LIQ (kPa)
+CO2,,,92.68
+H2O,,,6.695
+Oxygen,,,3.805e-002
+Nitrogen,,,8.941e-002
+MEAmine,,,1.894e-007
+H2S,,,0.0000
+Streams Acid Gas Performance 
+H2S Loading  0.0000,Amine Strength (wt %) 0.4413
+H2S [Grains/US Gal]  0.0000,Recirculation Rate (m3/h) 218.3
+H2S Composition [ppm]  0.0000,Temperature (C) 38.22
+H2S Composition [Grains/100 SCF]  0.0000,Pressure (kPa) 100.0
+CO2 Loading  1.290,Molar Flow Rate [MMSCFD]  241.2
+CO2 Composition (Mole %)  0.1688,Sulfur Content (Wt %)  0.0000
+Acid Gas Loading  1.290,
+UNIT OPERATIONS 
+FEED TO ,PRODUCT FROM ,LOGICAL CONNECTION 
+Tower: Main Tower @COL1,Material Stream: #015-Wash Water AbsIn,
+UTILITIES 
+( No utilities reference this stream ) 
+PROCESS UTILITY 
+
+
+Material Stream: Lean Solvent @COL1,Fluid Package: Basis-1
+,
+,Property Package: Acid Gas - Chemical Solvents
+CONDITIONS 
+,Overall,Aqueous Phase,,,
+Vapour / Phase Fraction ,0.0000,1.0000,,,
+Temperature: (C),37.00,37.00,,,
+Pressure: (kPa),108.0,108.0,,,
+Molar Flow (kgmole/h),8.163e+004,8.163e+004,,,
+Mass Flow (kg/h),1.903e+006,1.903e+006,,,
+Std Ideal Liq Vol Flow (m3/h),1907,1907,,,
+Molar Enthalpy (kJ/kgmole),-2.867e+005,-2.867e+005,,,
+Molar Entropy (kJ/kgmole-C),-197.2,-197.2,,,
+Heat Flow (kJ/h),-2.341e+010,-2.341e+010,,,
+Liq Vol Flow @Std Cond (m3/h),1829,1829,,,
+PROPERTIES 
+,Overall,Aqueous Phase,,,
+Molecular Weight ,23.32,23.32,,,
+Molar Density (kgmole/m3),44.26,44.26,,,
+Mass Density (kg/m3),1032,1032,,,
+Act. Volume Flow (m3/h),1844,1844,,,
+Mass Enthalpy (kJ/kg),-1.230e+004,-1.230e+004,,,
+Mass Entropy (kJ/kg-C),-8.457,-8.457,,,
+Heat Capacity (kJ/kgmole-C),85.54,85.54,,,
+Mass Heat Capacity (kJ/kg-C),3.669,3.669,,,
+LHV Molar Basis (Std) (kJ/kgmole),1.561e+005,1.561e+005,,,
+HHV Molar Basis (Std) (kJ/kgmole),2.082e+005,2.082e+005,,,
+HHV Mass Basis (Std) (kJ/kg),8932,8932,,,
+CO2 Loading ,0.1238,0.1238,,,
+CO2 Apparent Mole Conc. (kgmole/m3),0.6276,0.6276,,,
+CO2 Apparent Wt. Conc. (kgmol/kg),6.082e-004,6.082e-004,,,
+LHV Mass Basis (Std) (kJ/kg),6694,6694,,,
+Phase Fraction [Vol. Basis] ,0.0000,1.000,,,
+Phase Fraction [Mass Basis] ,0.0000,1.000,,,
+Phase Fraction [Act. Vol. Basis] ,0.0000,1.000,,,
+Mass Exergy (kJ/kg),1.257,,,,
+Partial Pressure of CO2 (kPa),0.0000,,,,
+Cost Based on Flow (Cost/s),0.0000,0.0000,,,
+Act. Gas Flow (ACT_m3/h),,,,,
+Avg. Liq. Density (kgmole/m3),42.81,42.81,,,
+Specific Heat (kJ/kgmole-C),85.54,85.54,,,
+Std. Gas Flow (STD_m3/h),1.930e+006,1.930e+006,,,
+Std. Ideal Liq. Mass Density (kg/m3),998.1,998.1,,,
+Act. Liq. Flow (m3/s),0.5123,0.5123,,,
+Z Factor ,9.463e-004,9.463e-004,,,
+Watson K ,9.063,9.063,,,
+User Property ,,,,,
+Partial Pressure of H2S (kPa),0.0000,,,,
+Cp/(Cp - R) ,1.108,1.108,,,
+Cp/Cv ,1.062,1.062,,,
+Ideal Gas Cp/Cv ,1.263,1.263,,,
+Ideal Gas Cp (kJ/kgmole-C),39.88,39.88,,,
+Mass Ideal Gas Cp (kJ/kg-C),1.710,1.710,,,
+Heat of Vap. (kJ/kgmole),,,,,
+Kinematic Viscosity (cSt),1.753,1.753,,,
+Liq. Mass Density (Std. Cond) (kg/m3),1041,1041,,,
+Liq. Vol. Flow (Std. Cond) (m3/h),1829,1829,,,
+Liquid Fraction ,1.000,1.000,,,
+Molar Volume (m3/kgmole),2.259e-002,2.259e-002,,,
+Mass Heat of Vap. (kJ/kg),,,,,
+Phase Fraction [Molar Basis] ,0.0000,1.0000,,,
+Surface Tension (dyne/cm),60.96,60.96,,,
+Thermal Conductivity (W/m-K),0.5050,0.5050,,,
+Bubble Point Pressure (kPa),,,,,
+Viscosity (cP),1.809,1.809,,,
+Cv (Semi-Ideal) (kJ/kgmole-C),77.23,77.23,,,
+Mass Cv (Semi-Ideal) (kJ/kg-C),3.312,3.312,,,
+Cv (kJ/kgmole-C),80.58,80.58,,,
+Mass Cv (kJ/kg-C),3.456,3.456,,,
+Cv (Ent. Method) (kJ/kgmole-C),,,,,
+Mass Cv (Ent. Method) (kJ/kg-C),,,,,
+Cp/Cv (Ent. Method) ,,,,,
+Liq. Vol. Flow - Sum(Std. Cond) (m3/h),1829,1829,,,
+Viscosity Index ,10.03,,,,
+COMPOSITION 
+Overall Phase ,Vapour Fraction 0.0000
+,
+COMPONENTS,MOLAR FLOW,MOLE FRACTION,MASS FLOW,MASS FRACTION,LIQUID VOLUME,LIQUID VOLUME
+, (kgmole/h), , (kg/h), ,FLOW   (m3/h),FRACTION 
+CO2,1157.5587,0.0142,50943.9266,0.0268,61.9963,0.0325
+H2O,71127.0911,0.8713,1.281374462e+06,0.6732,1283.8440,0.6733
+Oxygen,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Nitrogen,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+MEAmine,9347.7214,0.1145,570993.5949,0.3000,561.0138,0.2942
+H2S,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Total ,81632.3712,1.0000 ,1.903311983e+06,1.0000 ,1906.8541,1.0000 
+Aqueous Phase,Phase Fraction 1.000
+,
+COMPONENTS,MOLAR FLOW,MOLE FRACTION,MASS FLOW,MASS FRACTION,LIQUID VOLUME,LIQUID VOLUME
+, (kgmole/h), , (kg/h), ,FLOW   (m3/h),FRACTION 
+CO2,1157.5587,0.0142,50943.9266,0.0268,61.9963,0.0325
+H2O,71127.0911,0.8713,1.281374462e+06,0.6732,1283.8440,0.6733
+Oxygen,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Nitrogen,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+MEAmine,9347.7214,0.1145,570993.5949,0.3000,561.0138,0.2942
+H2S,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Total ,81632.3712,1.0000 ,1.903311983e+06,1.0000 ,1906.8541,1.0000 
+K VALUE 
+COMPONENTS,MIXED,LIGHT,HEAVY
+CO2,,,
+H2O,,,
+Oxygen,,,
+Nitrogen,,,
+MEAmine,,,
+H2S,,,
+FUGACITY 
+COMPONENTS,VAPOUR (kPa),LIGTH-LIQ (kPa),HEAVY-LIQ (kPa)
+CO2,,,1.808e-003
+H2O,,,5.505
+Oxygen,,,0.0000
+Nitrogen,,,0.0000
+MEAmine,,,4.027e-003
+H2S,,,0.0000
+Streams Acid Gas Performance 
+H2S Loading  0.0000,Amine Strength (wt %) 30.00
+H2S [Grains/US Gal]  0.0000,Recirculation Rate (m3/h) 1907
+H2S Composition [ppm]  0.0000,Temperature (C) 37.00
+H2S Composition [Grains/100 SCF]  0.0000,Pressure (kPa) 108.0
+CO2 Loading  0.1238,Molar Flow Rate [MMSCFD]  1639
+CO2 Composition (Mole %)  1.418,Sulfur Content (Wt %)  0.0000
+Acid Gas Loading  0.1238,
+UNIT OPERATIONS 
+FEED TO ,PRODUCT FROM ,LOGICAL CONNECTION 
+Tower: Main Tower @COL1,Material Stream: #002-Lean Solvent,
+UTILITIES 
+( No utilities reference this stream ) 
+PROCESS UTILITY 
+
+
+Material Stream: Reflux @COL2,Fluid Package: Basis-1
+,
+,Property Package: Acid Gas - Chemical Solvents
+CONDITIONS 
+,Overall,Vapour Phase,Liquid Phase,,
+Vapour / Phase Fraction ,0.0000,0.0000,1.0000,,
+Temperature: (C),38.23,38.23,38.23,,
+Pressure: (kPa),100.0,100.0,100.0,,
+Molar Flow (kgmole/h),1.646e+004,0.0000,1.646e+004,,
+Mass Flow (kg/h),2.981e+005,0.0000,2.981e+005,,
+Std Ideal Liq Vol Flow (m3/h),299.0,0.0000,299.0,,
+Molar Enthalpy (kJ/kgmole),-2.850e+005,-3.823e+005,-2.850e+005,,
+Molar Entropy (kJ/kgmole-C),-160.0,3.455,-160.0,,
+Heat Flow (kJ/h),-4.690e+009,0.0000,-4.690e+009,,
+Liq Vol Flow @Std Cond (m3/h),297.3,0.0000,297.3,,
+PROPERTIES 
+,Overall,Vapour Phase,Liquid Phase,,
+Molecular Weight ,18.12,42.23,18.12,,
+Molar Density (kgmole/m3),54.96,3.883e-002,54.96,,
+Mass Density (kg/m3),995.7,1.640,995.7,,
+Act. Volume Flow (m3/h),299.4,0.0000,299.4,,
+Mass Enthalpy (kJ/kg),-1.573e+004,-9053,-1.573e+004,,
+Mass Entropy (kJ/kg-C),-8.831,8.180e-002,-8.831,,
+Heat Capacity (kJ/kgmole-C),75.31,37.67,75.31,,
+Mass Heat Capacity (kJ/kg-C),4.157,0.8920,4.157,,
+LHV Molar Basis (Std) (kJ/kgmole),1784,2.654e-003,1784,,
+HHV Molar Basis (Std) (kJ/kgmole),4.286e+004,2773,4.286e+004,,
+HHV Mass Basis (Std) (kJ/kg),2366,65.66,2366,,
+CO2 Loading ,1.290,,1.290,,
+CO2 Apparent Mole Conc. (kgmole/m3),9.278e-002,,9.278e-002,,
+CO2 Apparent Wt. Conc. (kgmol/kg),9.318e-005,,9.318e-005,,
+LHV Mass Basis (Std) (kJ/kg),98.47,6.283e-005,98.47,,
+Phase Fraction [Vol. Basis] ,,,1.000,,
+Phase Fraction [Mass Basis] ,0.0000,0.0000,1.000,,
+Phase Fraction [Act. Vol. Basis] ,0.0000,0.0000,1.000,,
+Mass Exergy (kJ/kg),1.489,,,,
+Partial Pressure of CO2 (kPa),0.0000,,,,
+Cost Based on Flow (Cost/s),0.0000,0.0000,0.0000,,
+Act. Gas Flow (ACT_m3/h),,,,,
+Avg. Liq. Density (kgmole/m3),55.05,19.55,55.05,,
+Specific Heat (kJ/kgmole-C),75.31,37.67,75.31,,
+Std. Gas Flow (STD_m3/h),3.891e+005,0.0000,3.891e+005,,
+Std. Ideal Liq. Mass Density (kg/m3),997.3,825.6,997.3,,
+Act. Liq. Flow (m3/s),8.317e-002,,8.317e-002,,
+Z Factor ,,0.9949,7.028e-004,,
+Watson K ,8.886,8.564,8.886,,
+User Property ,,,,,
+Partial Pressure of H2S (kPa),0.0000,,,,
+Cp/(Cp - R) ,1.124,1.283,1.124,,
+Cp/Cv ,1.028,1.291,1.028,,
+Ideal Gas Cp/Cv ,1.326,1.285,1.326,,
+Ideal Gas Cp (kJ/kgmole-C),33.81,37.47,33.81,,
+Mass Ideal Gas Cp (kJ/kg-C),1.867,0.8871,1.867,,
+Heat of Vap. (kJ/kgmole),,,,,
+Kinematic Viscosity (cSt),0.7187,9.481,0.7187,,
+Liq. Mass Density (Std. Cond) (kg/m3),1003,824.5,1003,,
+Liq. Vol. Flow (Std. Cond) (m3/h),297.3,0.0000,297.3,,
+Liquid Fraction ,1.000,0.0000,1.000,,
+Molar Volume (m3/kgmole),1.819e-002,25.76,1.819e-002,,
+Mass Heat of Vap. (kJ/kg),,,,,
+Phase Fraction [Molar Basis] ,0.0000,0.0000,1.0000,,
+Surface Tension (dyne/cm),70.23,,70.23,,
+Thermal Conductivity (W/m-K),0.6217,1.768e-002,0.6217,,
+Bubble Point Pressure (kPa),,,,,
+Viscosity (cP),0.7156,1.555e-002,0.7156,,
+Cv (Semi-Ideal) (kJ/kgmole-C),66.99,29.36,66.99,,
+Mass Cv (Semi-Ideal) (kJ/kg-C),3.698,0.6952,3.698,,
+Cv (kJ/kgmole-C),73.28,29.18,73.28,,
+Mass Cv (kJ/kg-C),4.045,0.6910,4.045,,
+Cv (Ent. Method) (kJ/kgmole-C),,,,,
+Mass Cv (Ent. Method) (kJ/kg-C),,,,,
+Cp/Cv (Ent. Method) ,,,,,
+Liq. Vol. Flow - Sum(Std. Cond) (m3/h),297.3,0.0000,297.3,,
+Viscosity Index ,-1.709,,,,
+COMPOSITION 
+Overall Phase ,Vapour Fraction 0.0000
+,
+COMPONENTS,MOLAR FLOW,MOLE FRACTION,MASS FLOW,MASS FRACTION,LIQUID VOLUME,LIQUID VOLUME
+, (kgmole/h), , (kg/h), ,FLOW   (m3/h),FRACTION 
+CO2,27.7804,0.0017,1222.6103,0.0041,1.4879,0.0050
+H2O,16408.4200,0.9970,295602.2812,0.9915,296.1720,0.9907
+Oxygen,0.0001,0.0000,0.0038,0.0000,0.0000,0.0000
+Nitrogen,0.0001,0.0000,0.0041,0.0000,0.0000,0.0000
+MEAmine,21.5383,0.0013,1315.6408,0.0044,1.2926,0.0043
+H2S,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Total ,16457.7390,1.0000 ,298140.5403,1.0000 ,298.9525,1.0000 
+Vapour Phase,Phase Fraction 0.0000
+,
+COMPONENTS,MOLAR FLOW,MOLE FRACTION,MASS FLOW,MASS FRACTION,LIQUID VOLUME,LIQUID VOLUME
+, (kgmole/h), , (kg/h), ,FLOW   (m3/h),FRACTION 
+CO2,0.0000,0.9312,0.0000,0.9704,0.0000,0.9749
+H2O,0.0000,0.0676,0.0000,0.0288,0.0000,0.0239
+Oxygen,0.0000,0.0003,0.0000,0.0003,0.0000,0.0004
+Nitrogen,0.0000,0.0008,0.0000,0.0005,0.0000,0.0008
+MEAmine,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+H2S,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Total ,0.0000,1.0000 ,0.0000,1.0000 ,0.0000,1.0000 
+Liquid Phase,Phase Fraction 1.000
+,
+COMPONENTS,MOLAR FLOW,MOLE FRACTION,MASS FLOW,MASS FRACTION,LIQUID VOLUME,LIQUID VOLUME
+, (kgmole/h), , (kg/h), ,FLOW   (m3/h),FRACTION 
+CO2,27.7804,0.0017,1222.6103,0.0041,1.4879,0.0050
+H2O,16408.4200,0.9970,295602.2812,0.9915,296.1720,0.9907
+Oxygen,0.0001,0.0000,0.0038,0.0000,0.0000,0.0000
+Nitrogen,0.0001,0.0000,0.0041,0.0000,0.0000,0.0000
+MEAmine,21.5383,0.0013,1315.6408,0.0044,1.2926,0.0043
+H2S,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Total ,16457.7390,1.0000 ,298140.5403,1.0000 ,298.9525,1.0000 
+K VALUE 
+COMPONENTS,MIXED,LIGHT,HEAVY
+CO2,,,
+H2O,,,
+Oxygen,,,
+Nitrogen,,,
+MEAmine,,,
+H2S,,,
+FUGACITY 
+COMPONENTS,VAPOUR (kPa),LIGTH-LIQ (kPa),HEAVY-LIQ (kPa)
+CO2,92.68,92.68,
+H2O,6.694,6.695,
+Oxygen,3.445e-002,3.805e-002,
+Nitrogen,8.095e-002,8.941e-002,
+MEAmine,1.893e-007,1.894e-007,
+H2S,0.0000,0.0000,
+Streams Acid Gas Performance 
+H2S Loading  0.0000,Amine Strength (wt %) 0.4413
+H2S [Grains/US Gal]  0.0000,Recirculation Rate (m3/h) 299.0
+H2S Composition [ppm]  0.0000,Temperature (C) 38.23
+H2S Composition [Grains/100 SCF]  0.0000,Pressure (kPa) 100.0
+CO2 Loading  1.290,Molar Flow Rate [MMSCFD]  330.4
+CO2 Composition (Mole %)  0.1688,Sulfur Content (Wt %)  0.0000
+Acid Gas Loading  1.290,
+UNIT OPERATIONS 
+FEED TO ,PRODUCT FROM ,LOGICAL CONNECTION 
+Tower: Main Tower @COL2,Partial Condenser: Condenser @COL2,
+UTILITIES 
+( No utilities reference this stream ) 
+PROCESS UTILITY 
+
+
+Material Stream: To Condenser @COL2,Fluid Package: Basis-1
+,
+,Property Package: Acid Gas - Chemical Solvents
+CONDITIONS 
+,Overall,Vapour Phase,,,
+Vapour / Phase Fraction ,1.0000,1.0000,,,
+Temperature: (C),98.01,98.01,,,
+Pressure: (kPa),100.0,100.0,,,
+Molar Flow (kgmole/h),1.921e+004,1.921e+004,,,
+Mass Flow (kg/h),4.143e+005,4.143e+005,,,
+Std Ideal Liq Vol Flow (m3/h),439.6,439.6,,,
+Molar Enthalpy (kJ/kgmole),-2.597e+005,-2.597e+005,,,
+Molar Entropy (kJ/kgmole-C),-27.43,-27.43,,,
+Heat Flow (kJ/h),-4.989e+009,-4.989e+009,,,
+Liq Vol Flow @Std Cond (m3/h),438.1,438.1,,,
+PROPERTIES 
+,Overall,Vapour Phase,,,
+Molecular Weight ,21.57,21.57,,,
+Molar Density (kgmole/m3),3.265e-002,3.265e-002,,,
+Mass Density (kg/m3),0.7043,0.7043,,,
+Act. Volume Flow (m3/h),5.882e+005,5.882e+005,,,
+Mass Enthalpy (kJ/kg),-1.204e+004,-1.204e+004,,,
+Mass Entropy (kJ/kg-C),-1.272,-1.272,,,
+Heat Capacity (kJ/kgmole-C),35.26,35.26,,,
+Mass Heat Capacity (kJ/kg-C),1.635,1.635,,,
+LHV Molar Basis (Std) (kJ/kgmole),1528,1528,,,
+HHV Molar Basis (Std) (kJ/kgmole),3.712e+004,3.712e+004,,,
+HHV Mass Basis (Std) (kJ/kg),1721,1721,,,
+CO2 Loading ,,,,,
+CO2 Apparent Mole Conc. (kgmole/m3),,,,,
+CO2 Apparent Wt. Conc. (kgmol/kg),,,,,
+LHV Mass Basis (Std) (kJ/kg),70.86,70.86,,,
+Phase Fraction [Vol. Basis] ,1.000,1.000,,,
+Phase Fraction [Mass Basis] ,1.000,1.000,,,
+Phase Fraction [Act. Vol. Basis] ,1.000,1.000,,,
+Mass Exergy (kJ/kg),310.7,,,,
+Partial Pressure of CO2 (kPa),13.48,,,,
+Cost Based on Flow (Cost/s),0.0000,0.0000,,,
+Act. Gas Flow (ACT_m3/h),5.882e+005,5.882e+005,,,
+Avg. Liq. Density (kgmole/m3),43.69,43.69,,,
+Specific Heat (kJ/kgmole-C),35.26,35.26,,,
+Std. Gas Flow (STD_m3/h),4.542e+005,4.542e+005,,,
+Std. Ideal Liq. Mass Density (kg/m3),942.3,942.3,,,
+Act. Liq. Flow (m3/s),,,,,
+Z Factor ,0.9924,0.9924,,,
+Watson K ,8.572,8.572,,,
+User Property ,,,,,
+Partial Pressure of H2S (kPa),0.0000,,,,
+Cp/(Cp - R) ,1.309,1.309,,,
+Cp/Cv ,1.319,1.319,,,
+Ideal Gas Cp/Cv ,1.311,1.311,,,
+Ideal Gas Cp (kJ/kgmole-C),35.01,35.01,,,
+Mass Ideal Gas Cp (kJ/kg-C),1.623,1.623,,,
+Heat of Vap. (kJ/kgmole),,,,,
+Kinematic Viscosity (cSt),20.00,20.00,,,
+Liq. Mass Density (Std. Cond) (kg/m3),945.6,945.6,,,
+Liq. Vol. Flow (Std. Cond) (m3/h),438.1,438.1,,,
+Liquid Fraction ,0.0000,0.0000,,,
+Molar Volume (m3/kgmole),30.63,30.63,,,
+Mass Heat of Vap. (kJ/kg),,,,,
+Phase Fraction [Molar Basis] ,1.0000,1.0000,,,
+Surface Tension (dyne/cm),,,,,
+Thermal Conductivity (W/m-K),2.415e-002,2.415e-002,,,
+Bubble Point Pressure (kPa),,,,,
+Viscosity (cP),1.408e-002,1.408e-002,,,
+Cv (Semi-Ideal) (kJ/kgmole-C),26.95,26.95,,,
+Mass Cv (Semi-Ideal) (kJ/kg-C),1.249,1.249,,,
+Cv (kJ/kgmole-C),26.73,26.73,,,
+Mass Cv (kJ/kg-C),1.239,1.239,,,
+Cv (Ent. Method) (kJ/kgmole-C),,,,,
+Mass Cv (Ent. Method) (kJ/kg-C),,,,,
+Cp/Cv (Ent. Method) ,,,,,
+Liq. Vol. Flow - Sum(Std. Cond) (m3/h),438.1,438.1,,,
+Viscosity Index ,,,,,
+COMPOSITION 
+Overall Phase ,Vapour Fraction 1.0000
+,
+COMPONENTS,MOLAR FLOW,MOLE FRACTION,MASS FLOW,MASS FRACTION,LIQUID VOLUME,LIQUID VOLUME
+, (kgmole/h), , (kg/h), ,FLOW   (m3/h),FRACTION 
+CO2,2588.6405,0.1348,113925.5496,0.2750,138.6419,0.3154
+H2O,16594.3904,0.8639,298952.5890,0.7216,299.5287,0.6813
+Oxygen,0.9467,0.0000,30.2947,0.0001,0.0507,0.0001
+Nitrogen,2.2231,0.0001,62.2774,0.0002,0.1191,0.0003
+MEAmine,21.5383,0.0011,1315.6412,0.0032,1.2926,0.0029
+H2S,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Total ,19207.7390,1.0000 ,414286.3519,1.0000 ,439.6331,1.0000 
+Vapour Phase,Phase Fraction 1.000
+,
+COMPONENTS,MOLAR FLOW,MOLE FRACTION,MASS FLOW,MASS FRACTION,LIQUID VOLUME,LIQUID VOLUME
+, (kgmole/h), , (kg/h), ,FLOW   (m3/h),FRACTION 
+CO2,2588.6405,0.1348,113925.5496,0.2750,138.6419,0.3154
+H2O,16594.3904,0.8639,298952.5890,0.7216,299.5287,0.6813
+Oxygen,0.9467,0.0000,30.2947,0.0001,0.0507,0.0001
+Nitrogen,2.2231,0.0001,62.2774,0.0002,0.1191,0.0003
+MEAmine,21.5383,0.0011,1315.6412,0.0032,1.2926,0.0029
+H2S,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Total ,19207.7390,1.0000 ,414286.3519,1.0000 ,439.6331,1.0000 
+K VALUE 
+COMPONENTS,MIXED,LIGHT,HEAVY
+CO2,,,
+H2O,,,
+Oxygen,,,
+Nitrogen,,,
+MEAmine,,,
+H2S,,,
+FUGACITY 
+COMPONENTS,VAPOUR (kPa),LIGTH-LIQ (kPa),HEAVY-LIQ (kPa)
+CO2,13.47,,
+H2O,85.65,,
+Oxygen,4.945e-003,,
+Nitrogen,1.162e-002,,
+MEAmine,0.1095,,
+H2S,0.0000,,
+Streams Acid Gas Performance 
+H2S Loading  0.0000,Amine Strength (wt %) 0.3176
+H2S [Grains/US Gal]  0.0000,Recirculation Rate (m3/h) 439.6
+H2S Composition [ppm]  0.0000,Temperature (C) 98.01
+H2S Composition [Grains/100 SCF]  0.0000,Pressure (kPa) 100.0
+CO2 Loading  120.2,Molar Flow Rate [MMSCFD]  385.6
+CO2 Composition (Mole %)  13.48,Sulfur Content (Wt %)  0.0000
+Acid Gas Loading  120.2,
+UNIT OPERATIONS 
+FEED TO ,PRODUCT FROM ,LOGICAL CONNECTION 
+Partial Condenser: Condenser @COL2,Tower: Main Tower @COL2,
+UTILITIES 
+( No utilities reference this stream ) 
+PROCESS UTILITY 
+
+
+Material Stream: Boilup @COL2,Fluid Package: Basis-1
+,
+,Property Package: Acid Gas - Chemical Solvents
+CONDITIONS 
+,Overall,Vapour Phase,,,
+Vapour / Phase Fraction ,1.0000,1.0000,,,
+Temperature: (C),104.3,104.3,,,
+Pressure: (kPa),105.0,105.0,,,
+Molar Flow (kgmole/h),2.887e+004,2.887e+004,,,
+Mass Flow (kg/h),5.318e+005,5.318e+005,,,
+Std Ideal Liq Vol Flow (m3/h),535.0,535.0,,,
+Molar Enthalpy (kJ/kgmole),-2.403e+005,-2.403e+005,,,
+Molar Entropy (kJ/kgmole-C),-37.02,-37.02,,,
+Heat Flow (kJ/h),-6.938e+009,-6.938e+009,,,
+Liq Vol Flow @Std Cond (m3/h),527.0,527.0,,,
+PROPERTIES 
+,Overall,Vapour Phase,,,
+Molecular Weight ,18.42,18.42,,,
+Molar Density (kgmole/m3),3.376e-002,3.376e-002,,,
+Mass Density (kg/m3),0.6218,0.6218,,,
+Act. Volume Flow (m3/h),8.552e+005,8.552e+005,,,
+Mass Enthalpy (kJ/kg),-1.305e+004,-1.305e+004,,,
+Mass Entropy (kJ/kg-C),-2.010,-2.010,,,
+Heat Capacity (kJ/kgmole-C),34.78,34.78,,,
+Mass Heat Capacity (kJ/kg-C),1.888,1.888,,,
+LHV Molar Basis (Std) (kJ/kgmole),5745,5745,,,
+HHV Molar Basis (Std) (kJ/kgmole),4.684e+004,4.684e+004,,,
+HHV Mass Basis (Std) (kJ/kg),2543,2543,,,
+CO2 Loading ,,,,,
+CO2 Apparent Mole Conc. (kgmole/m3),,,,,
+CO2 Apparent Wt. Conc. (kgmol/kg),,,,,
+LHV Mass Basis (Std) (kJ/kg),311.9,311.9,,,
+Phase Fraction [Vol. Basis] ,1.000,1.000,,,
+Phase Fraction [Mass Basis] ,1.000,1.000,,,
+Phase Fraction [Act. Vol. Basis] ,1.000,1.000,,,
+Mass Exergy (kJ/kg),482.2,,,,
+Partial Pressure of CO2 (kPa),0.9009,,,,
+Cost Based on Flow (Cost/s),0.0000,0.0000,,,
+Act. Gas Flow (ACT_m3/h),8.552e+005,8.552e+005,,,
+Avg. Liq. Density (kgmole/m3),53.96,53.96,,,
+Specific Heat (kJ/kgmole-C),34.78,34.78,,,
+Std. Gas Flow (STD_m3/h),6.826e+005,6.826e+005,,,
+Std. Ideal Liq. Mass Density (kg/m3),994.0,994.0,,,
+Act. Liq. Flow (m3/s),,,,,
+Z Factor ,0.9913,0.9913,,,
+Watson K ,8.826,8.826,,,
+User Property ,,,,,
+Partial Pressure of H2S (kPa),0.0000,,,,
+Cp/(Cp - R) ,1.314,1.314,,,
+Cp/Cv ,1.327,1.327,,,
+Ideal Gas Cp/Cv ,1.318,1.318,,,
+Ideal Gas Cp (kJ/kgmole-C),34.50,34.50,,,
+Mass Ideal Gas Cp (kJ/kg-C),1.873,1.873,,,
+Heat of Vap. (kJ/kgmole),,,,,
+Kinematic Viscosity (cSt),20.66,20.66,,,
+Liq. Mass Density (Std. Cond) (kg/m3),1009,1009,,,
+Liq. Vol. Flow (Std. Cond) (m3/h),527.0,527.0,,,
+Liquid Fraction ,0.0000,0.0000,,,
+Molar Volume (m3/kgmole),29.62,29.62,,,
+Mass Heat of Vap. (kJ/kg),,,,,
+Phase Fraction [Molar Basis] ,1.0000,1.0000,,,
+Surface Tension (dyne/cm),,,,,
+Thermal Conductivity (W/m-K),2.470e-002,2.470e-002,,,
+Bubble Point Pressure (kPa),,,,,
+Viscosity (cP),1.284e-002,1.284e-002,,,
+Cv (Semi-Ideal) (kJ/kgmole-C),26.46,26.46,,,
+Mass Cv (Semi-Ideal) (kJ/kg-C),1.437,1.437,,,
+Cv (kJ/kgmole-C),26.22,26.22,,,
+Mass Cv (kJ/kg-C),1.423,1.423,,,
+Cv (Ent. Method) (kJ/kgmole-C),,,,,
+Mass Cv (Ent. Method) (kJ/kg-C),,,,,
+Cp/Cv (Ent. Method) ,,,,,
+Liq. Vol. Flow - Sum(Std. Cond) (m3/h),527.0,527.0,,,
+Viscosity Index ,-23.46,,,,
+COMPOSITION 
+Overall Phase ,Vapour Fraction 1.0000
+,
+COMPONENTS,MOLAR FLOW,MOLE FRACTION,MASS FLOW,MASS FRACTION,LIQUID VOLUME,LIQUID VOLUME
+, (kgmole/h), , (kg/h), ,FLOW   (m3/h),FRACTION 
+CO2,247.6891,0.0086,10900.7468,0.0205,13.2657,0.0248
+H2O,28499.4071,0.9872,513424.7980,0.9655,514.4143,0.9616
+Oxygen,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Nitrogen,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+MEAmine,121.6778,0.0042,7432.5310,0.0140,7.3026,0.0137
+H2S,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Total ,28868.7739,1.0000 ,531758.0758,1.0000 ,534.9826,1.0000 
+Vapour Phase,Phase Fraction 1.000
+,
+COMPONENTS,MOLAR FLOW,MOLE FRACTION,MASS FLOW,MASS FRACTION,LIQUID VOLUME,LIQUID VOLUME
+, (kgmole/h), , (kg/h), ,FLOW   (m3/h),FRACTION 
+CO2,247.6891,0.0086,10900.7468,0.0205,13.2657,0.0248
+H2O,28499.4071,0.9872,513424.7980,0.9655,514.4143,0.9616
+Oxygen,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Nitrogen,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+MEAmine,121.6778,0.0042,7432.5310,0.0140,7.3026,0.0137
+H2S,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Total ,28868.7739,1.0000 ,531758.0758,1.0000 ,534.9826,1.0000 
+K VALUE 
+COMPONENTS,MIXED,LIGHT,HEAVY
+CO2,,,
+H2O,,,
+Oxygen,,,
+Nitrogen,,,
+MEAmine,,,
+H2S,,,
+FUGACITY 
+COMPONENTS,VAPOUR (kPa),LIGTH-LIQ (kPa),HEAVY-LIQ (kPa)
+CO2,0.9010,,
+H2O,102.8,,
+Oxygen,6.483e-012,,
+Nitrogen,0.0000,,
+MEAmine,0.4318,,
+H2S,0.0000,,
+Streams Acid Gas Performance 
+H2S Loading  0.0000,Amine Strength (wt %) 1.398
+H2S [Grains/US Gal]  0.0000,Recirculation Rate (m3/h) 535.0
+H2S Composition [ppm]  0.0000,Temperature (C) 104.3
+H2S Composition [Grains/100 SCF]  0.0000,Pressure (kPa) 105.0
+CO2 Loading  2.036,Molar Flow Rate [MMSCFD]  579.6
+CO2 Composition (Mole %)  0.8580,Sulfur Content (Wt %)  0.0000
+Acid Gas Loading  2.036,
+UNIT OPERATIONS 
+FEED TO ,PRODUCT FROM ,LOGICAL CONNECTION 
+Tower: Main Tower @COL2,Reboiler: Reboiler @COL2,
+UTILITIES 
+( No utilities reference this stream ) 
+PROCESS UTILITY 
+
+
+Material Stream: To Reboiler @COL2,Fluid Package: Basis-1
+,
+,Property Package: Acid Gas - Chemical Solvents
+CONDITIONS 
+,Overall,Vapour Phase,Liquid Phase,,
+Vapour / Phase Fraction ,0.0000,0.0000,1.0000,,
+Temperature: (C),103.2,103.2,103.2,,
+Pressure: (kPa),105.0,105.0,105.0,,
+Molar Flow (kgmole/h),1.079e+005,0.0000,1.079e+005,,
+Mass Flow (kg/h),2.388e+006,0.0000,2.388e+006,,
+Std Ideal Liq Vol Flow (m3/h),2395,0.0000,2395,,
+Molar Enthalpy (kJ/kgmole),-2.812e+005,-2.407e+005,-2.812e+005,,
+Molar Entropy (kJ/kgmole-C),-172.3,-36.73,-172.3,,
+Heat Flow (kJ/h),-3.034e+010,0.0000,-3.034e+010,,
+Liq Vol Flow @Std Cond (m3/h),2303,0.0000,2303,,
+PROPERTIES 
+,Overall,Vapour Phase,Liquid Phase,,
+Molecular Weight ,22.13,18.45,22.13,,
+Molar Density (kgmole/m3),44.58,3.386e-002,44.58,,
+Mass Density (kg/m3),986.8,0.6245,986.8,,
+Act. Volume Flow (m3/h),2420,0.0000,2420,,
+Mass Enthalpy (kJ/kg),-1.270e+004,-1.305e+004,-1.270e+004,,
+Mass Entropy (kJ/kg-C),-7.785,-1.991,-7.785,,
+Heat Capacity (kJ/kgmole-C),85.11,34.73,85.11,,
+Mass Heat Capacity (kJ/kg-C),3.845,1.883,3.845,,
+LHV Molar Basis (Std) (kJ/kgmole),1.196e+005,4695,1.196e+005,,
+HHV Molar Basis (Std) (kJ/kgmole),1.691e+005,4.561e+004,1.691e+005,,
+HHV Mass Basis (Std) (kJ/kg),7640,2473,7640,,
+CO2 Loading ,0.1483,,0.1483,,
+CO2 Apparent Mole Conc. (kgmole/m3),0.5805,,0.5805,,
+CO2 Apparent Wt. Conc. (kgmol/kg),5.883e-004,,5.883e-004,,
+LHV Mass Basis (Std) (kJ/kg),5405,254.5,5405,,
+Phase Fraction [Vol. Basis] ,,,1.000,,
+Phase Fraction [Mass Basis] ,0.0000,0.0000,1.000,,
+Phase Fraction [Act. Vol. Basis] ,0.0000,0.0000,1.000,,
+Mass Exergy (kJ/kg),34.45,,,,
+Partial Pressure of CO2 (kPa),0.0000,,,,
+Cost Based on Flow (Cost/s),0.0000,0.0000,0.0000,,
+Act. Gas Flow (ACT_m3/h),,,,,
+Avg. Liq. Density (kgmole/m3),45.05,53.82,45.05,,
+Specific Heat (kJ/kgmole-C),85.11,34.73,85.11,,
+Std. Gas Flow (STD_m3/h),2.551e+006,0.0000,2.551e+006,,
+Std. Ideal Liq. Mass Density (kg/m3),997.2,992.8,997.2,,
+Act. Liq. Flow (m3/s),0.6722,,0.6722,,
+Z Factor ,,0.9912,7.527e-004,,
+Watson K ,9.058,8.768,9.058,,
+User Property ,,,,,
+Partial Pressure of H2S (kPa),0.0000,,,,
+Cp/(Cp - R) ,1.108,1.315,1.108,,
+Cp/Cv ,0.2994,1.327,0.2994,,
+Ideal Gas Cp/Cv ,1.263,1.318,1.263,,
+Ideal Gas Cp (kJ/kgmole-C),39.97,34.45,39.97,,
+Mass Ideal Gas Cp (kJ/kg-C),1.806,1.868,1.806,,
+Heat of Vap. (kJ/kgmole),,,,,
+Kinematic Viscosity (cSt),0.4854,20.55,0.4854,,
+Liq. Mass Density (Std. Cond) (kg/m3),1037,1005,1037,,
+Liq. Vol. Flow (Std. Cond) (m3/h),2303,0.0000,2303,,
+Liquid Fraction ,1.000,0.0000,1.000,,
+Molar Volume (m3/kgmole),2.243e-002,29.54,2.243e-002,,
+Mass Heat of Vap. (kJ/kg),,,,,
+Phase Fraction [Molar Basis] ,0.0000,0.0000,1.0000,,
+Surface Tension (dyne/cm),52.68,,52.68,,
+Thermal Conductivity (W/m-K),0.5721,2.461e-002,0.5721,,
+Bubble Point Pressure (kPa),,,,,
+Viscosity (cP),0.4790,1.284e-002,0.4790,,
+Cv (Semi-Ideal) (kJ/kgmole-C),76.80,26.42,76.80,,
+Mass Cv (Semi-Ideal) (kJ/kg-C),3.470,1.432,3.470,,
+Cv (kJ/kgmole-C),284.2,26.17,284.2,,
+Mass Cv (kJ/kg-C),12.84,1.419,12.84,,
+Cv (Ent. Method) (kJ/kgmole-C),,,,,
+Mass Cv (Ent. Method) (kJ/kg-C),,,,,
+Cp/Cv (Ent. Method) ,,,,,
+Liq. Vol. Flow - Sum(Std. Cond) (m3/h),2303,0.0000,2303,,
+Viscosity Index ,-9.114,,,,
+COMPOSITION 
+Overall Phase ,Vapour Fraction 0.0000
+,
+COMPONENTS,MOLAR FLOW,MOLE FRACTION,MASS FLOW,MASS FRACTION,LIQUID VOLUME,LIQUID VOLUME
+, (kgmole/h), , (kg/h), ,FLOW   (m3/h),FRACTION 
+CO2,1404.7487,0.0130,61822.7106,0.0259,75.2353,0.0314
+H2O,97011.5532,0.8992,1.747690293e+06,0.7319,1751.0585,0.7313
+Oxygen,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Nitrogen,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+MEAmine,9469.2291,0.0878,578415.7380,0.2422,568.3062,0.2373
+H2S,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Total ,107885.5310,1.0000 ,2.387928742e+06,1.0000 ,2394.6000,1.0000 
+Vapour Phase,Phase Fraction 0.0000
+,
+COMPONENTS,MOLAR FLOW,MOLE FRACTION,MASS FLOW,MASS FRACTION,LIQUID VOLUME,LIQUID VOLUME
+, (kgmole/h), , (kg/h), ,FLOW   (m3/h),FRACTION 
+CO2,0.0000,0.0109,0.0000,0.0259,0.0000,0.0313
+H2O,0.0000,0.9857,0.0000,0.9627,0.0000,0.9576
+Oxygen,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Nitrogen,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+MEAmine,0.0000,0.0034,0.0000,0.0114,0.0000,0.0111
+H2S,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Total ,0.0000,1.0000 ,0.0000,1.0000 ,0.0000,1.0000 
+Liquid Phase,Phase Fraction 1.000
+,
+COMPONENTS,MOLAR FLOW,MOLE FRACTION,MASS FLOW,MASS FRACTION,LIQUID VOLUME,LIQUID VOLUME
+, (kgmole/h), , (kg/h), ,FLOW   (m3/h),FRACTION 
+CO2,1404.7487,0.0130,61822.7106,0.0259,75.2353,0.0314
+H2O,97011.5532,0.8992,1.747690293e+06,0.7319,1751.0585,0.7313
+Oxygen,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Nitrogen,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+MEAmine,9469.2291,0.0878,578415.7380,0.2422,568.3062,0.2373
+H2S,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Total ,107885.5310,1.0000 ,2.387928742e+06,1.0000 ,2394.6000,1.0000 
+K VALUE 
+COMPONENTS,MIXED,LIGHT,HEAVY
+CO2,,,
+H2O,,,
+Oxygen,,,
+Nitrogen,,,
+MEAmine,,,
+H2S,,,
+FUGACITY 
+COMPONENTS,VAPOUR (kPa),LIGTH-LIQ (kPa),HEAVY-LIQ (kPa)
+CO2,1.141,1.695,
+H2O,102.6,102.5,
+Oxygen,8.288e-011,1.218e-007,
+Nitrogen,0.0000,0.0000,
+MEAmine,0.3528,0.2746,
+H2S,0.0000,0.0000,
+Streams Acid Gas Performance 
+H2S Loading  0.0000,Amine Strength (wt %) 24.22
+H2S [Grains/US Gal]  0.0000,Recirculation Rate (m3/h) 2395
+H2S Composition [ppm]  0.0000,Temperature (C) 103.2
+H2S Composition [Grains/100 SCF]  0.0000,Pressure (kPa) 105.0
+CO2 Loading  0.1483,Molar Flow Rate [MMSCFD]  2166
+CO2 Composition (Mole %)  1.302,Sulfur Content (Wt %)  0.0000
+Acid Gas Loading  0.1483,
+UNIT OPERATIONS 
+FEED TO ,PRODUCT FROM ,LOGICAL CONNECTION 
+Reboiler: Reboiler @COL2,Tower: Main Tower @COL2,
+UTILITIES 
+( No utilities reference this stream ) 
+PROCESS UTILITY 
+
+
+Material Stream: Bottom1 @COL2,Fluid Package: Basis-1
+,
+,Property Package: Acid Gas - Chemical Solvents
+CONDITIONS 
+,Overall,Vapour Phase,Aqueous Phase,,
+Vapour / Phase Fraction ,0.0000,0.0000,1.0000,,
+Temperature: (C),104.3,104.3,104.3,,
+Pressure: (kPa),105.0,105.0,105.0,,
+Molar Flow (kgmole/h),7.902e+004,0.0000,7.902e+004,,
+Mass Flow (kg/h),1.856e+006,0.0000,1.856e+006,,
+Std Ideal Liq Vol Flow (m3/h),1860,0.0000,1860,,
+Molar Enthalpy (kJ/kgmole),-2.809e+005,-2.403e+005,-2.809e+005,,
+Molar Entropy (kJ/kgmole-C),-181.4,-37.02,-181.4,,
+Heat Flow (kJ/h),-2.220e+010,0.0000,-2.220e+010,,
+Liq Vol Flow @Std Cond (m3/h),1782,0.0000,1782,,
+PROPERTIES 
+,Overall,Vapour Phase,Aqueous Phase,,
+Molecular Weight ,23.49,18.42,23.49,,
+Molar Density (kgmole/m3),42.09,3.376e-002,42.09,,
+Mass Density (kg/m3),988.8,0.6218,988.8,,
+Act. Volume Flow (m3/h),1877,0.0000,1877,,
+Mass Enthalpy (kJ/kg),-1.196e+004,-1.305e+004,-1.196e+004,,
+Mass Entropy (kJ/kg-C),-7.724,-2.010,-7.724,,
+Heat Capacity (kJ/kgmole-C),88.46,34.78,88.46,,
+Mass Heat Capacity (kJ/kg-C),3.766,1.888,3.766,,
+LHV Molar Basis (Std) (kJ/kgmole),1.612e+005,5745,1.612e+005,,
+HHV Molar Basis (Std) (kJ/kgmole),2.138e+005,4.684e+004,2.138e+005,,
+HHV Mass Basis (Std) (kJ/kg),9101,2543,9101,,
+CO2 Loading ,0.1238,,0.1238,,
+CO2 Apparent Mole Conc. (kgmole/m3),0.6164,,0.6164,,
+CO2 Apparent Wt. Conc. (kgmol/kg),6.234e-004,,6.234e-004,,
+LHV Mass Basis (Std) (kJ/kg),6864,311.9,6864,,
+Phase Fraction [Vol. Basis] ,,,1.000,,
+Phase Fraction [Mass Basis] ,0.0000,0.0000,1.000,,
+Phase Fraction [Act. Vol. Basis] ,0.0000,0.0000,1.000,,
+Mass Exergy (kJ/kg),34.47,,,,
+Partial Pressure of CO2 (kPa),0.0000,,,,
+Cost Based on Flow (Cost/s),0.0000,0.0000,0.0000,,
+Act. Gas Flow (ACT_m3/h),,,,,
+Avg. Liq. Density (kgmole/m3),42.49,53.96,42.49,,
+Specific Heat (kJ/kgmole-C),88.46,34.78,88.46,,
+Std. Gas Flow (STD_m3/h),1.868e+006,0.0000,1.868e+006,,
+Std. Ideal Liq. Mass Density (kg/m3),998.1,994.0,998.1,,
+Act. Liq. Flow (m3/s),0.5214,,0.5214,,
+Z Factor ,,0.9913,7.949e-004,,
+Watson K ,9.063,8.826,9.063,,
+User Property ,,,,,
+Partial Pressure of H2S (kPa),0.0000,,,,
+Cp/(Cp - R) ,1.104,1.314,1.104,,
+Cp/Cv ,0.2846,1.327,0.2846,,
+Ideal Gas Cp/Cv ,1.247,1.318,1.247,,
+Ideal Gas Cp (kJ/kgmole-C),42.00,34.50,42.00,,
+Mass Ideal Gas Cp (kJ/kg-C),1.788,1.873,1.788,,
+Heat of Vap. (kJ/kgmole),,,,,
+Kinematic Viscosity (cSt),0.5660,20.66,0.5660,,
+Liq. Mass Density (Std. Cond) (kg/m3),1042,1009,1042,,
+Liq. Vol. Flow (Std. Cond) (m3/h),1782,0.0000,1782,,
+Liquid Fraction ,1.000,0.0000,1.000,,
+Molar Volume (m3/kgmole),2.376e-002,29.62,2.376e-002,,
+Mass Heat of Vap. (kJ/kg),,,,,
+Phase Fraction [Molar Basis] ,0.0000,0.0000,1.0000,,
+Surface Tension (dyne/cm),51.21,,51.21,,
+Thermal Conductivity (W/m-K),0.5375,2.470e-002,0.5375,,
+Bubble Point Pressure (kPa),,,,,
+Viscosity (cP),0.5597,1.284e-002,0.5597,,
+Cv (Semi-Ideal) (kJ/kgmole-C),80.14,26.46,80.14,,
+Mass Cv (Semi-Ideal) (kJ/kg-C),3.412,1.437,3.412,,
+Cv (kJ/kgmole-C),310.8,26.22,310.8,,
+Mass Cv (kJ/kg-C),13.23,1.423,13.23,,
+Cv (Ent. Method) (kJ/kgmole-C),,,,,
+Mass Cv (Ent. Method) (kJ/kg-C),,,,,
+Cp/Cv (Ent. Method) ,,,,,
+Liq. Vol. Flow - Sum(Std. Cond) (m3/h),1782,0.0000,1782,,
+Viscosity Index ,-5.961,,,,
+COMPOSITION 
+Overall Phase ,Vapour Fraction 0.0000
+,
+COMPONENTS,MOLAR FLOW,MOLE FRACTION,MASS FLOW,MASS FRACTION,LIQUID VOLUME,LIQUID VOLUME
+, (kgmole/h), , (kg/h), ,FLOW   (m3/h),FRACTION 
+CO2,1157.0597,0.0146,50921.9640,0.0274,61.9696,0.0333
+H2O,68512.1463,0.8671,1.234265500e+06,0.6650,1236.6442,0.6650
+Oxygen,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Nitrogen,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+MEAmine,9347.5513,0.1183,570983.2086,0.3076,561.0036,0.3017
+H2S,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Total ,79016.7573,1.0000 ,1.856170672e+06,1.0000 ,1859.6174,1.0000 
+Vapour Phase,Phase Fraction 0.0000
+,
+COMPONENTS,MOLAR FLOW,MOLE FRACTION,MASS FLOW,MASS FRACTION,LIQUID VOLUME,LIQUID VOLUME
+, (kgmole/h), , (kg/h), ,FLOW   (m3/h),FRACTION 
+CO2,0.0000,0.0086,0.0000,0.0205,0.0000,0.0248
+H2O,0.0000,0.9872,0.0000,0.9655,0.0000,0.9616
+Oxygen,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Nitrogen,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+MEAmine,0.0000,0.0042,0.0000,0.0140,0.0000,0.0137
+H2S,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Total ,0.0000,1.0000 ,0.0000,1.0000 ,0.0000,1.0000 
+Aqueous Phase,Phase Fraction 1.000
+,
+COMPONENTS,MOLAR FLOW,MOLE FRACTION,MASS FLOW,MASS FRACTION,LIQUID VOLUME,LIQUID VOLUME
+, (kgmole/h), , (kg/h), ,FLOW   (m3/h),FRACTION 
+CO2,1157.0597,0.0146,50921.9640,0.0274,61.9696,0.0333
+H2O,68512.1463,0.8671,1.234265500e+06,0.6650,1236.6442,0.6650
+Oxygen,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Nitrogen,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+MEAmine,9347.5513,0.1183,570983.2086,0.3076,561.0036,0.3017
+H2S,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Total ,79016.7573,1.0000 ,1.856170672e+06,1.0000 ,1859.6174,1.0000 
+K VALUE 
+COMPONENTS,MIXED,LIGHT,HEAVY
+CO2,,,
+H2O,,,
+Oxygen,,,
+Nitrogen,,,
+MEAmine,,,
+H2S,,,
+FUGACITY 
+COMPONENTS,VAPOUR (kPa),LIGTH-LIQ (kPa),HEAVY-LIQ (kPa)
+CO2,0.9010,,0.9010
+H2O,102.8,,102.8
+Oxygen,6.483e-012,,0.0000
+Nitrogen,0.0000,,0.0000
+MEAmine,0.4318,,0.4318
+H2S,0.0000,,0.0000
+Streams Acid Gas Performance 
+H2S Loading  0.0000,Amine Strength (wt %) 30.76
+H2S [Grains/US Gal]  0.0000,Recirculation Rate (m3/h) 1860
+H2S Composition [ppm]  0.0000,Temperature (C) 104.3
+H2S Composition [Grains/100 SCF]  0.0000,Pressure (kPa) 105.0
+CO2 Loading  0.1238,Molar Flow Rate [MMSCFD]  1586
+CO2 Composition (Mole %)  1.464,Sulfur Content (Wt %)  0.0000
+Acid Gas Loading  0.1238,
+UNIT OPERATIONS 
+FEED TO ,PRODUCT FROM ,LOGICAL CONNECTION 
+Material Stream: #008-Hot Lean Solvent,Reboiler: Reboiler @COL2,
+UTILITIES 
+( No utilities reference this stream ) 
+PROCESS UTILITY 
+
+
+Material Stream: Distill8 @COL2,Fluid Package: Basis-1
+,
+,Property Package: Acid Gas - Chemical Solvents
+CONDITIONS 
+,Overall,Vapour Phase,,,
+Vapour / Phase Fraction ,1.0000,1.0000,,,
+Temperature: (C),38.23,38.23,,,
+Pressure: (kPa),100.0,100.0,,,
+Molar Flow (kgmole/h),2750,2750,,,
+Mass Flow (kg/h),1.161e+005,1.161e+005,,,
+Std Ideal Liq Vol Flow (m3/h),140.7,140.7,,,
+Molar Enthalpy (kJ/kgmole),-3.823e+005,-3.823e+005,,,
+Molar Entropy (kJ/kgmole-C),3.455,3.455,,,
+Heat Flow (kJ/h),-1.051e+009,-1.051e+009,,,
+Liq Vol Flow @Std Cond (m3/h),140.9,140.9,,,
+PROPERTIES 
+,Overall,Vapour Phase,,,
+Molecular Weight ,42.23,42.23,,,
+Molar Density (kgmole/m3),3.883e-002,3.883e-002,,,
+Mass Density (kg/m3),1.640,1.640,,,
+Act. Volume Flow (m3/h),7.083e+004,7.083e+004,,,
+Mass Enthalpy (kJ/kg),-9053,-9053,,,
+Mass Entropy (kJ/kg-C),8.180e-002,8.180e-002,,,
+Heat Capacity (kJ/kgmole-C),37.67,37.67,,,
+Mass Heat Capacity (kJ/kg-C),0.8920,0.8920,,,
+LHV Molar Basis (Std) (kJ/kgmole),2.654e-003,2.654e-003,,,
+HHV Molar Basis (Std) (kJ/kgmole),2773,2773,,,
+HHV Mass Basis (Std) (kJ/kg),65.66,65.66,,,
+CO2 Loading ,,,,,
+CO2 Apparent Mole Conc. (kgmole/m3),,,,,
+CO2 Apparent Wt. Conc. (kgmol/kg),,,,,
+LHV Mass Basis (Std) (kJ/kg),6.283e-005,6.283e-005,,,
+Phase Fraction [Vol. Basis] ,1.000,1.000,,,
+Phase Fraction [Mass Basis] ,1.000,1.000,,,
+Phase Fraction [Act. Vol. Basis] ,1.000,1.000,,,
+Mass Exergy (kJ/kg),0.4277,,,,
+Partial Pressure of CO2 (kPa),93.12,,,,
+Cost Based on Flow (Cost/s),0.0000,0.0000,,,
+Act. Gas Flow (ACT_m3/h),7.083e+004,7.083e+004,,,
+Avg. Liq. Density (kgmole/m3),19.55,19.55,,,
+Specific Heat (kJ/kgmole-C),37.67,37.67,,,
+Std. Gas Flow (STD_m3/h),6.502e+004,6.502e+004,,,
+Std. Ideal Liq. Mass Density (kg/m3),825.6,825.6,,,
+Act. Liq. Flow (m3/s),,,,,
+Z Factor ,0.9949,0.9949,,,
+Watson K ,8.564,8.564,,,
+User Property ,,,,,
+Partial Pressure of H2S (kPa),0.0000,,,,
+Cp/(Cp - R) ,1.283,1.283,,,
+Cp/Cv ,1.291,1.291,,,
+Ideal Gas Cp/Cv ,1.285,1.285,,,
+Ideal Gas Cp (kJ/kgmole-C),37.47,37.47,,,
+Mass Ideal Gas Cp (kJ/kg-C),0.8871,0.8871,,,
+Heat of Vap. (kJ/kgmole),,,,,
+Kinematic Viscosity (cSt),9.481,9.481,,,
+Liq. Mass Density (Std. Cond) (kg/m3),824.5,824.5,,,
+Liq. Vol. Flow (Std. Cond) (m3/h),140.9,140.9,,,
+Liquid Fraction ,0.0000,0.0000,,,
+Molar Volume (m3/kgmole),25.76,25.76,,,
+Mass Heat of Vap. (kJ/kg),,,,,
+Phase Fraction [Molar Basis] ,1.0000,1.0000,,,
+Surface Tension (dyne/cm),,,,,
+Thermal Conductivity (W/m-K),1.768e-002,1.768e-002,,,
+Bubble Point Pressure (kPa),,,,,
+Viscosity (cP),1.555e-002,1.555e-002,,,
+Cv (Semi-Ideal) (kJ/kgmole-C),29.36,29.36,,,
+Mass Cv (Semi-Ideal) (kJ/kg-C),0.6952,0.6952,,,
+Cv (kJ/kgmole-C),29.18,29.18,,,
+Mass Cv (kJ/kg-C),0.6910,0.6910,,,
+Cv (Ent. Method) (kJ/kgmole-C),,,,,
+Mass Cv (Ent. Method) (kJ/kg-C),,,,,
+Cp/Cv (Ent. Method) ,,,,,
+Liq. Vol. Flow - Sum(Std. Cond) (m3/h),140.9,140.9,,,
+Viscosity Index ,,,,,
+COMPOSITION 
+Overall Phase ,Vapour Fraction 1.0000
+,
+COMPONENTS,MOLAR FLOW,MOLE FRACTION,MASS FLOW,MASS FRACTION,LIQUID VOLUME,LIQUID VOLUME
+, (kgmole/h), , (kg/h), ,FLOW   (m3/h),FRACTION 
+CO2,2560.8601,0.9312,112702.9400,0.9704,137.1540,0.9749
+H2O,185.9703,0.0676,3350.3075,0.0288,3.3568,0.0239
+Oxygen,0.9466,0.0003,30.2909,0.0003,0.0507,0.0004
+Nitrogen,2.2230,0.0008,62.2733,0.0005,0.1191,0.0008
+MEAmine,0.0000,0.0000,0.0003,0.0000,0.0000,0.0000
+H2S,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Total ,2750.0000,1.0000 ,116145.8121,1.0000 ,140.6806,1.0000 
+Vapour Phase,Phase Fraction 1.000
+,
+COMPONENTS,MOLAR FLOW,MOLE FRACTION,MASS FLOW,MASS FRACTION,LIQUID VOLUME,LIQUID VOLUME
+, (kgmole/h), , (kg/h), ,FLOW   (m3/h),FRACTION 
+CO2,2560.8601,0.9312,112702.9400,0.9704,137.1540,0.9749
+H2O,185.9703,0.0676,3350.3075,0.0288,3.3568,0.0239
+Oxygen,0.9466,0.0003,30.2909,0.0003,0.0507,0.0004
+Nitrogen,2.2230,0.0008,62.2733,0.0005,0.1191,0.0008
+MEAmine,0.0000,0.0000,0.0003,0.0000,0.0000,0.0000
+H2S,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Total ,2750.0000,1.0000 ,116145.8121,1.0000 ,140.6806,1.0000 
+K VALUE 
+COMPONENTS,MIXED,LIGHT,HEAVY
+CO2,,,
+H2O,,,
+Oxygen,,,
+Nitrogen,,,
+MEAmine,,,
+H2S,,,
+FUGACITY 
+COMPONENTS,VAPOUR (kPa),LIGTH-LIQ (kPa),HEAVY-LIQ (kPa)
+CO2,92.68,,
+H2O,6.694,,
+Oxygen,3.445e-002,,
+Nitrogen,8.095e-002,,
+MEAmine,1.893e-007,,
+H2S,0.0000,,
+Streams Acid Gas Performance 
+H2S Loading  0.0000,Amine Strength (wt %) 2.816e-007
+H2S [Grains/US Gal]  0.0000,Recirculation Rate (m3/h) 140.7
+H2S Composition [ppm]  0.0000,Temperature (C) 38.23
+H2S Composition [Grains/100 SCF]  0.0000,Pressure (kPa) 100.0
+CO2 Loading  4.783e+008,Molar Flow Rate [MMSCFD]  55.21
+CO2 Composition (Mole %)  93.12,Sulfur Content (Wt %)  0.0000
+Acid Gas Loading  4.783e+008,
+UNIT OPERATIONS 
+FEED TO ,PRODUCT FROM ,LOGICAL CONNECTION 
+Material Stream: #007-CO2 Product,Partial Condenser: Condenser @COL2,
+UTILITIES 
+( No utilities reference this stream ) 
+PROCESS UTILITY 
+
+
+Material Stream: Rich Solvent3 @COL2,Fluid Package: Basis-1
+,
+,Property Package: Acid Gas - Chemical Solvents
+CONDITIONS 
+,Overall,Vapour Phase,Aqueous Phase,,
+Vapour / Phase Fraction ,0.0000,0.0000,1.0000,,
+Temperature: (C),70.00,70.00,70.00,,
+Pressure: (kPa),105.0,105.0,105.0,,
+Molar Flow (kgmole/h),9.378e+004,3.612,9.378e+004,,
+Mass Flow (kg/h),2.190e+006,95.86,2.190e+006,,
+Std Ideal Liq Vol Flow (m3/h),2219,0.1584,2218,,
+Molar Enthalpy (kJ/kgmole),-2.892e+005,-7.714e+004,-2.892e+005,,
+Molar Entropy (kJ/kgmole-C),-185.5,1.231,-185.5,,
+Heat Flow (kJ/h),-2.712e+010,-2.786e+005,-2.712e+010,,
+Liq Vol Flow @Std Cond (m3/h),2012,0.2370,2012,,
+PROPERTIES 
+,Overall,Vapour Phase,Aqueous Phase,,
+Molecular Weight ,23.35,26.54,23.35,,
+Molar Density (kgmole/m3),43.44,3.688e-002,45.50,,
+Mass Density (kg/m3),1014,0.9788,1063,,
+Act. Volume Flow (m3/h),2159,97.93,2061,,
+Mass Enthalpy (kJ/kg),-1.238e+004,-2906,-1.238e+004,,
+Mass Entropy (kJ/kg-C),-7.942,4.638e-002,-7.942,,
+Heat Capacity (kJ/kgmole-C),81.30,30.97,81.30,,
+Mass Heat Capacity (kJ/kg-C),3.482,1.167,3.482,,
+LHV Molar Basis (Std) (kJ/kgmole),1.361e+005,174.0,1.361e+005,,
+HHV Molar Basis (Std) (kJ/kgmole),1.857e+005,1.141e+004,1.857e+005,,
+HHV Mass Basis (Std) (kJ/kg),7952,429.9,7952,,
+CO2 Loading ,0.3992,,0.3992,,
+CO2 Apparent Mole Conc. (kgmole/m3),1.732,,1.814,,
+CO2 Apparent Wt. Conc. (kgmol/kg),1.707e-003,,1.707e-003,,
+LHV Mass Basis (Std) (kJ/kg),5828,6.555,5828,,
+Phase Fraction [Vol. Basis] ,7.138e-005,7.138e-005,0.9999,,
+Phase Fraction [Mass Basis] ,4.377e-005,4.377e-005,1.000,,
+Phase Fraction [Act. Vol. Basis] ,4.536e-002,4.536e-002,0.9546,,
+Mass Exergy (kJ/kg),11.57,,,,
+Partial Pressure of CO2 (kPa),3.292,,,,
+Cost Based on Flow (Cost/s),0.0000,0.0000,0.0000,,
+Act. Gas Flow (ACT_m3/h),97.93,97.93,,,
+Avg. Liq. Density (kgmole/m3),42.27,22.81,42.27,,
+Specific Heat (kJ/kgmole-C),81.30,30.97,81.30,,
+Std. Gas Flow (STD_m3/h),2.217e+006,85.40,2.217e+006,,
+Std. Ideal Liq. Mass Density (kg/m3),987.1,605.3,987.1,,
+Act. Liq. Flow (m3/s),0.5725,,0.5725,,
+Z Factor ,,0.9979,8.088e-004,,
+Watson K ,9.007,9.613,9.007,,
+User Property ,,,,,
+Partial Pressure of H2S (kPa),0.0000,,,,
+Cp/(Cp - R) ,1.114,1.367,1.114,,
+Cp/Cv ,1.114,1.372,1.114,,
+Ideal Gas Cp/Cv ,1.262,1.369,1.262,,
+Ideal Gas Cp (kJ/kgmole-C),40.06,30.87,40.06,,
+Mass Ideal Gas Cp (kJ/kg-C),1.716,1.163,1.716,,
+Heat of Vap. (kJ/kgmole),,,,,
+Kinematic Viscosity (cSt),0.8462,19.77,0.8462,,
+Liq. Mass Density (Std. Cond) (kg/m3),1088,404.5,1089,,
+Liq. Vol. Flow (Std. Cond) (m3/h),2012,0.2370,2012,,
+Liquid Fraction ,1.000,0.0000,1.000,,
+Molar Volume (m3/kgmole),2.302e-002,27.11,2.198e-002,,
+Mass Heat of Vap. (kJ/kg),,,,,
+Phase Fraction [Molar Basis] ,0.0000,0.0000,1.0000,,
+Surface Tension (dyne/cm),63.28,,63.28,,
+Thermal Conductivity (W/m-K),0.6080,2.665e-002,0.6080,,
+Bubble Point Pressure (kPa),,,,,
+Viscosity (cP),0.8992,1.935e-002,0.8992,,
+Cv (Semi-Ideal) (kJ/kgmole-C),72.99,22.65,72.99,,
+Mass Cv (Semi-Ideal) (kJ/kg-C),3.126,0.8536,3.126,,
+Cv (kJ/kgmole-C),72.97,22.57,72.97,,
+Mass Cv (kJ/kg-C),3.125,0.8504,3.125,,
+Cv (Ent. Method) (kJ/kgmole-C),,,,,
+Mass Cv (Ent. Method) (kJ/kg-C),,,,,
+Cp/Cv (Ent. Method) ,,,,,
+Liq. Vol. Flow - Sum(Std. Cond) (m3/h),2012,0.2370,2012,,
+Viscosity Index ,0.8526,,,,
+COMPOSITION 
+Overall Phase ,Vapour Fraction 0.0000
+,
+COMPONENTS,MOLAR FLOW,MOLE FRACTION,MASS FLOW,MASS FRACTION,LIQUID VOLUME,LIQUID VOLUME
+, (kgmole/h), , (kg/h), ,FLOW   (m3/h),FRACTION 
+CO2,3738.2019,0.0399,164517.5168,0.0751,200.2099,0.0902
+H2O,80677.7032,0.8603,1.453431413e+06,0.6637,1456.2325,0.6564
+Oxygen,0.9467,0.0000,30.2937,0.0000,0.0507,0.0000
+Nitrogen,2.2231,0.0000,62.2763,0.0000,0.1191,0.0001
+MEAmine,9363.2762,0.0998,571943.7416,0.2612,561.9473,0.2533
+H2S,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Total ,93782.3511,1.0000 ,2.189985241e+06,1.0000 ,2218.5595,1.0000 
+Vapour Phase,Phase Fraction 3.851e-005
+,
+COMPONENTS,MOLAR FLOW,MOLE FRACTION,MASS FLOW,MASS FRACTION,LIQUID VOLUME,LIQUID VOLUME
+, (kgmole/h), , (kg/h), ,FLOW   (m3/h),FRACTION 
+CO2,0.1132,0.0314,4.9836,0.0520,0.0061,0.0383
+H2O,0.9878,0.2735,17.7954,0.1856,0.0178,0.1126
+Oxygen,0.6849,0.1896,21.9149,0.2286,0.0367,0.2316
+Nitrogen,1.8253,0.5054,51.1342,0.5334,0.0978,0.6173
+MEAmine,0.0005,0.0001,0.0282,0.0003,0.0000,0.0002
+H2S,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Total ,3.6117,1.0000 ,95.8563,1.0000 ,0.1584,1.0000 
+Aqueous Phase,Phase Fraction 1.000
+,
+COMPONENTS,MOLAR FLOW,MOLE FRACTION,MASS FLOW,MASS FRACTION,LIQUID VOLUME,LIQUID VOLUME
+, (kgmole/h), , (kg/h), ,FLOW   (m3/h),FRACTION 
+CO2,3738.0886,0.0399,164512.5332,0.0751,200.2038,0.0902
+H2O,80676.7154,0.8603,1.453413618e+06,0.6637,1456.2147,0.6564
+Oxygen,0.2618,0.0000,8.3788,0.0000,0.0140,0.0000
+Nitrogen,0.3977,0.0000,11.1421,0.0000,0.0213,0.0000
+MEAmine,9363.2757,0.0998,571943.7135,0.2612,561.9473,0.2533
+H2S,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Total ,93778.7394,1.0000 ,2.189889385e+06,1.0000 ,2218.4011,1.0000 
+K VALUE 
+COMPONENTS,MIXED,LIGHT,HEAVY
+CO2,0.7866,,0.7866
+H2O,0.3179,,0.3179
+Oxygen,6.791e+004,,6.791e+004
+Nitrogen,1.192e+005,,1.192e+005
+MEAmine,1.278e-003,,1.278e-003
+H2S,0.0000,,0.0000
+FUGACITY 
+COMPONENTS,VAPOUR (kPa),LIGTH-LIQ (kPa),HEAVY-LIQ (kPa)
+CO2,3.282,,3.282
+H2O,28.48,,28.48
+Oxygen,19.91,,19.91
+Nitrogen,53.09,,53.09
+MEAmine,1.317e-002,,1.317e-002
+H2S,0.0000,,0.0000
+Streams Acid Gas Performance 
+H2S Loading  0.0000,Amine Strength (wt %) 26.12
+H2S [Grains/US Gal]  0.0000,Recirculation Rate (m3/h) 2219
+H2S Composition [ppm]  0.0000,Temperature (C) 70.00
+H2S Composition [Grains/100 SCF]  0.0000,Pressure (kPa) 105.0
+CO2 Loading  0.3992,Molar Flow Rate [MMSCFD]  1883
+CO2 Composition (Mole %)  3.986,Sulfur Content (Wt %)  0.0000
+Acid Gas Loading  0.3992,
+UNIT OPERATIONS 
+FEED TO ,PRODUCT FROM ,LOGICAL CONNECTION 
+Tower: Main Tower @COL2,Material Stream: #006-Rich Solvent Stripin,
+UTILITIES 
+( No utilities reference this stream ) 
+PROCESS UTILITY 
+
+
+Material Stream: Distilled water @COL2,Fluid Package: Basis-1
+,
+,Property Package: Acid Gas - Chemical Solvents
+CONDITIONS 
+,Overall,Vapour Phase,Liquid Phase,,
+Vapour / Phase Fraction ,0.0000,0.0000,1.0000,,
+Temperature: (C),38.23,38.23,38.23,,
+Pressure: (kPa),100.0,100.0,100.0,,
+Molar Flow (kgmole/h),1.202e+004,0.0000,1.202e+004,,
+Mass Flow (kg/h),2.177e+005,0.0000,2.177e+005,,
+Std Ideal Liq Vol Flow (m3/h),218.3,0.0000,218.3,,
+Molar Enthalpy (kJ/kgmole),-2.850e+005,-3.823e+005,-2.850e+005,,
+Molar Entropy (kJ/kgmole-C),-160.0,3.455,-160.0,,
+Heat Flow (kJ/h),-3.424e+009,0.0000,-3.424e+009,,
+Liq Vol Flow @Std Cond (m3/h),217.1,0.0000,217.1,,
+PROPERTIES 
+,Overall,Vapour Phase,Liquid Phase,,
+Molecular Weight ,18.12,42.23,18.12,,
+Molar Density (kgmole/m3),54.96,3.883e-002,54.96,,
+Mass Density (kg/m3),995.7,1.640,995.7,,
+Act. Volume Flow (m3/h),218.6,0.0000,218.6,,
+Mass Enthalpy (kJ/kg),-1.573e+004,-9053,-1.573e+004,,
+Mass Entropy (kJ/kg-C),-8.831,8.180e-002,-8.831,,
+Heat Capacity (kJ/kgmole-C),75.31,37.67,75.31,,
+Mass Heat Capacity (kJ/kg-C),4.157,0.8920,4.157,,
+LHV Molar Basis (Std) (kJ/kgmole),1784,2.654e-003,1784,,
+HHV Molar Basis (Std) (kJ/kgmole),4.286e+004,2773,4.286e+004,,
+HHV Mass Basis (Std) (kJ/kg),2366,65.66,2366,,
+CO2 Loading ,1.290,,1.290,,
+CO2 Apparent Mole Conc. (kgmole/m3),9.278e-002,,9.278e-002,,
+CO2 Apparent Wt. Conc. (kgmol/kg),9.318e-005,,9.318e-005,,
+LHV Mass Basis (Std) (kJ/kg),98.47,6.283e-005,98.47,,
+Phase Fraction [Vol. Basis] ,,,1.000,,
+Phase Fraction [Mass Basis] ,0.0000,0.0000,1.000,,
+Phase Fraction [Act. Vol. Basis] ,0.0000,0.0000,1.000,,
+Mass Exergy (kJ/kg),1.489,,,,
+Partial Pressure of CO2 (kPa),0.0000,,,,
+Cost Based on Flow (Cost/s),0.0000,0.0000,0.0000,,
+Act. Gas Flow (ACT_m3/h),,,,,
+Avg. Liq. Density (kgmole/m3),55.05,19.55,55.05,,
+Specific Heat (kJ/kgmole-C),75.31,37.67,75.31,,
+Std. Gas Flow (STD_m3/h),2.841e+005,0.0000,2.841e+005,,
+Std. Ideal Liq. Mass Density (kg/m3),997.3,825.6,997.3,,
+Act. Liq. Flow (m3/s),6.072e-002,,6.072e-002,,
+Z Factor ,,0.9949,7.028e-004,,
+Watson K ,8.886,8.564,8.886,,
+User Property ,,,,,
+Partial Pressure of H2S (kPa),0.0000,,,,
+Cp/(Cp - R) ,1.124,1.283,1.124,,
+Cp/Cv ,1.028,1.291,1.028,,
+Ideal Gas Cp/Cv ,1.326,1.285,1.326,,
+Ideal Gas Cp (kJ/kgmole-C),33.81,37.47,33.81,,
+Mass Ideal Gas Cp (kJ/kg-C),1.867,0.8871,1.867,,
+Heat of Vap. (kJ/kgmole),,,,,
+Kinematic Viscosity (cSt),0.7187,9.481,0.7187,,
+Liq. Mass Density (Std. Cond) (kg/m3),1003,824.5,1003,,
+Liq. Vol. Flow (Std. Cond) (m3/h),217.1,0.0000,217.1,,
+Liquid Fraction ,1.000,0.0000,1.000,,
+Molar Volume (m3/kgmole),1.819e-002,25.76,1.819e-002,,
+Mass Heat of Vap. (kJ/kg),,,,,
+Phase Fraction [Molar Basis] ,0.0000,0.0000,1.0000,,
+Surface Tension (dyne/cm),70.23,,70.23,,
+Thermal Conductivity (W/m-K),0.6217,1.768e-002,0.6217,,
+Bubble Point Pressure (kPa),,,,,
+Viscosity (cP),0.7156,1.555e-002,0.7156,,
+Cv (Semi-Ideal) (kJ/kgmole-C),66.99,29.36,66.99,,
+Mass Cv (Semi-Ideal) (kJ/kg-C),3.698,0.6952,3.698,,
+Cv (kJ/kgmole-C),73.28,29.18,73.28,,
+Mass Cv (kJ/kg-C),4.045,0.6910,4.045,,
+Cv (Ent. Method) (kJ/kgmole-C),,,,,
+Mass Cv (Ent. Method) (kJ/kg-C),,,,,
+Cp/Cv (Ent. Method) ,,,,,
+Liq. Vol. Flow - Sum(Std. Cond) (m3/h),217.1,0.0000,217.1,,
+Viscosity Index ,-1.709,,,,
+COMPOSITION 
+Overall Phase ,Vapour Fraction 0.0000
+,
+COMPONENTS,MOLAR FLOW,MOLE FRACTION,MASS FLOW,MASS FRACTION,LIQUID VOLUME,LIQUID VOLUME
+, (kgmole/h), , (kg/h), ,FLOW   (m3/h),FRACTION 
+CO2,20.2821,0.0017,892.6128,0.0041,1.0863,0.0050
+H2O,11979.5865,0.9970,215815.6049,0.9915,216.2315,0.9907
+Oxygen,0.0001,0.0000,0.0028,0.0000,0.0000,0.0000
+Nitrogen,0.0001,0.0000,0.0030,0.0000,0.0000,0.0000
+MEAmine,15.7249,0.0013,960.5333,0.0044,0.9437,0.0043
+H2S,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Total ,12015.5937,1.0000 ,217668.7568,1.0000 ,218.2616,1.0000 
+Vapour Phase,Phase Fraction 0.0000
+,
+COMPONENTS,MOLAR FLOW,MOLE FRACTION,MASS FLOW,MASS FRACTION,LIQUID VOLUME,LIQUID VOLUME
+, (kgmole/h), , (kg/h), ,FLOW   (m3/h),FRACTION 
+CO2,0.0000,0.9312,0.0000,0.9704,0.0000,0.9749
+H2O,0.0000,0.0676,0.0000,0.0288,0.0000,0.0239
+Oxygen,0.0000,0.0003,0.0000,0.0003,0.0000,0.0004
+Nitrogen,0.0000,0.0008,0.0000,0.0005,0.0000,0.0008
+MEAmine,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+H2S,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Total ,0.0000,1.0000 ,0.0000,1.0000 ,0.0000,1.0000 
+Liquid Phase,Phase Fraction 1.000
+,
+COMPONENTS,MOLAR FLOW,MOLE FRACTION,MASS FLOW,MASS FRACTION,LIQUID VOLUME,LIQUID VOLUME
+, (kgmole/h), , (kg/h), ,FLOW   (m3/h),FRACTION 
+CO2,20.2821,0.0017,892.6128,0.0041,1.0863,0.0050
+H2O,11979.5865,0.9970,215815.6049,0.9915,216.2315,0.9907
+Oxygen,0.0001,0.0000,0.0028,0.0000,0.0000,0.0000
+Nitrogen,0.0001,0.0000,0.0030,0.0000,0.0000,0.0000
+MEAmine,15.7249,0.0013,960.5333,0.0044,0.9437,0.0043
+H2S,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Total ,12015.5937,1.0000 ,217668.7568,1.0000 ,218.2616,1.0000 
+K VALUE 
+COMPONENTS,MIXED,LIGHT,HEAVY
+CO2,,,
+H2O,,,
+Oxygen,,,
+Nitrogen,,,
+MEAmine,,,
+H2S,,,
+FUGACITY 
+COMPONENTS,VAPOUR (kPa),LIGTH-LIQ (kPa),HEAVY-LIQ (kPa)
+CO2,92.68,92.68,
+H2O,6.694,6.695,
+Oxygen,3.445e-002,3.805e-002,
+Nitrogen,8.095e-002,8.941e-002,
+MEAmine,1.893e-007,1.894e-007,
+H2S,0.0000,0.0000,
+Streams Acid Gas Performance 
+H2S Loading  0.0000,Amine Strength (wt %) 0.4413
+H2S [Grains/US Gal]  0.0000,Recirculation Rate (m3/h) 218.3
+H2S Composition [ppm]  0.0000,Temperature (C) 38.23
+H2S Composition [Grains/100 SCF]  0.0000,Pressure (kPa) 100.0
+CO2 Loading  1.290,Molar Flow Rate [MMSCFD]  241.2
+CO2 Composition (Mole %)  0.1688,Sulfur Content (Wt %)  0.0000
+Acid Gas Loading  1.290,
+UNIT OPERATIONS 
+FEED TO ,PRODUCT FROM ,LOGICAL CONNECTION 
+Material Stream: Distilled water,Partial Condenser: Condenser @COL2,
+UTILITIES 
+( No utilities reference this stream ) 
+PROCESS UTILITY 
+
+
