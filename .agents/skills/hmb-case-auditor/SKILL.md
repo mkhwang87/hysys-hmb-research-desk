@@ -1,11 +1,11 @@
 ---
 name: hmb-case-auditor
-description: "Generate EPC-standard 2-phase (Vapor/Liquid) Heat and Material Balance (H&MB) tables from Aspen HYSYS Streams Report CSV exports, compare Base vs. Alternative simulation cases, audit Design Criteria violations, and deliver chemical engineering root-cause diagnosis and redesign recommendations. Use when the user uploads or pastes Aspen HYSYS Streams Report CSVs, H&MB stream data, or primary audit summaries for case comparison or design-criteria auditing. Do not use for CAPEX/OPEX cost estimation, PSV relief valve sizing, P&ID drafting, dynamic control tuning, or general chemical engineering textbook Q&A without HYSYS H&MB case data."
+description: "Audit Aspen HYSYS simulation cases, EPC 2-phase (Vapor/Liquid) H&MB tables, and deterministic dashboard audit summaries (Base vs. Alt comparisons, DC-01 to DC-05 Design Criteria violations, QR/Q-cooler heat duties, MEA slip, and Stripper redesign diagnosis). Use when the user uploads Aspen HYSYS Streams Report CSVs OR pastes H&MB stream data, primary audit summaries, or DC-01/DC-05 violation tables requesting root-cause diagnosis or redesign recommendations. Do not use for CAPEX/OPEX cost estimation, PSV relief valve sizing, P&ID drafting, dynamic control tuning, or general chemical engineering textbook Q&A without H&MB case data or audit summaries."
 license: MIT
 compatibility: "Open Agent Skills standard (Gemini Skills, CLI coding agents, and web chat UIs)"
 metadata:
   author: mkhwang87
-  version: "1.0.0"
+  version: "1.0.1"
   domain: chemical-process-engineering
 ---
 
