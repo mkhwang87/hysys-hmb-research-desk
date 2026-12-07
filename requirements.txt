@@ -1,0 +1,3 @@
+# HYSYS Simulation H&MB Research Desk - Python Requirements
+# Uses Python 3.12+ standard library only (csv, json, re, argparse, pathlib, zipfile).
+# No external third-party packages are required; `pip install -r requirements.txt` succeeds cleanly.

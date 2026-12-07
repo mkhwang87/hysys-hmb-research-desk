@@ -1,23 +1,61 @@
 # HYSYS Simulation H&MB Research Desk
 
+비정형 Aspen HYSYS Streams Report CSV를 EPC 표준 2상(Vapor/Liquid) 물질·열수지표(H&MB)로 자동 변환하고, 외부화된 설계 기준(`equipment_design_limits.csv`) 위반 감사와 오픈 표준 `SKILL.md` AI 심층 진단을 API 키 없이 수행하는 화학공학 AI Research Desk입니다.
+
 > **Official One-Sentence Definition (#C13-150)**: The **HYSYS Simulation H&MB Research Desk** is a Zero-API-Key, human-in-the-loop chemical engineering workspace that deterministically parses unstructured Aspen HYSYS Streams Report CSVs into EPC-standard 2-phase (Vapor/Liquid) H&MB tables, audits configurable Design Criteria, and pairs client-side verification with an open-standard `SKILL.md` AI auditor (`hmb-case-auditor`) for thermodynamic root-cause diagnosis and safe process redesign.
 
-- **Live Web Dashboard (GitHub Pages)**: https://mkhwang87.github.io/hysys-hmb-research-desk/
-- **GitHub Repository**: https://github.com/mkhwang87/hysys-hmb-research-desk
-- **Reference Case Study**: Post-Combustion 30 wt% MEA CO2 Capture Process (Aspen HYSYS v15, Base Case vs. Alt Case)
+- **라이브 웹 대시보드 (GitHub Pages, 설치·API 키 불필요)**: https://mkhwang87.github.io/hysys-hmb-research-desk/
+- **GitHub 저장소**: https://github.com/mkhwang87/hysys-hmb-research-desk
+- **대표 실증 사례**: Post-Combustion 30 wt% MEA CO2 Capture 공정 (Aspen HYSYS v15, Base Case vs. Alt Case)
+
+---
+
+## 실행 방법
+
+### 방법 A. 웹 대시보드 즉시 실행 (설치 0단계 · 권장)
+1. 브라우저(Chrome / Edge 권장)에서 **https://mkhwang87.github.io/hysys-hmb-research-desk/** 접속
+2. 상단 **`Load Reference Sample (Base + Alt)`** 버튼 클릭 (또는 `examples/` 폴더의 CSV 파일을 직접 드래그앤드롭)
+3. **Audit & KPI Comparison**, **EPC 2-Phase (V/L) H&MB Table**, **Dynamic Stream Screening Log** 탭에서 즉시 결과 확인
+4. *(선택)* **`Connect Local Workspace Folder`**(전용 하위 폴더 선택) -> **`Save Deliverables (Confirm First)`** 클릭 -> Confirm-before-Act 팝업 승인 후 `01_Raw_CSV/`, `02_HMB_Tables/`, `03_Audit_Reports/` 자동 저장
+5. **`Copy Summary for Gemini Diagnosis`** 클릭 -> Gemini Skills(`@hmb-case-auditor`)에 붙여넣어 화학공학적 원인 진단 및 재설계 권고안 생성
+
+### 방법 B. 로컬 Python CLI 재현 실행 (외부 패키지 설치 불필요)
+1. 저장소 클론 및 이동:
+   `git clone https://github.com/mkhwang87/hysys-hmb-research-desk.git && cd hysys-hmb-research-desk`
+2. *(선택)* 의존성 확인: `pip install -r requirements.txt` (표준 라이브러리 전용)
+3. 예제 실행:
+   `python .agents/skills/hmb-case-auditor/scripts/parse_and_audit.py --base examples/Base_Case_Streams_Report.csv --alt examples/Alt_Case_Streams_Report.csv --limits project/equipment_design_limits.csv --out-dir integration`
+
+---
+
+## 필요한 것
+- **웹 대시보드 실행**: 최신 웹 브라우저만 있으면 충분 (설치 없음, **API 키 불필요 / Zero API Key**)
+- **Python CLI 실행**: Python 3.12+ (표준 라이브러리만 사용, 외부 패키지 불필요 — `requirements.txt` 참고)
+- **AI 심층 진단 (선택)**: Google Gemini (`gemini.google.com`) 등 오픈 표준 `SKILL.md` 지원 AI에 `skills/hmb-case-auditor.zip` 업로드
+
+---
+
+## 시험해 보기
+
+| 입력 (`examples/`) | 기대 결과 |
+| :--- | :--- |
+| `examples/Base_Case_Streams_Report.csv` (단독 실행) | 32개 원본 스트림 중 15개(`#001`-`#015`) 동적 스크리닝, `#010` `Liquid Phase` 통합, EPC V/L H&MB 생성, 5대 Design Criteria 위반 **0건 (`ALL PASS`)**, 물질수지 오차 `0.0000003%`, `QR = 333.9 MW` |
+| `examples/Base_Case_Streams_Report.csv` + `examples/Alt_Case_Streams_Report.csv` (비교 감사) | Base(**0건 위반**) vs Alt(**5건 위반**: `DC-01`~`DC-04` CRITICAL, `DC-05` WARNING) 자동 적발, `QR -20.5%` / `Q-cooler +67.6%` / `MEA Slip +228.6%` 정밀 산출 (`examples/expected_audit_output.md`와 완전 일치) |
+| 웹 대시보드 **`Load Reference Sample (Base + Alt)`** 클릭 | 설치 없이 브라우저에서 위 비교 결과 시각화, EPC **Total / Vapor / Liquid / Compositions** 표(단일 상 반대쪽 공란 처리) 및 Confirm-before-Act 파일 저장 확인 |
+
+---
+
+## 수업 키워드
+* **Dispersion**: 중앙 서버나 유료 백엔드 없이 순수 클라이언트 웹앱(GitHub Pages), 로컬 Python 표준 라이브러리 엔진, 오픈 표준 `SKILL.md`로 H&MB 파싱·설계 감사 역량을 개별 엔지니어의 브라우저·로컬 폴더·개인 AI 환경으로 분산 배포합니다.
+* **Democratization**: 고가의 상용 시뮬레이션 플러그인이나 유료 LLM API 키(추가 비용 0원) 없이도, 표준 브라우저와 일반 AI 계정만으로 대학원생·초급 공정 엔지니어가 EPC 수준의 2상 H&MB 작성 및 5대 설계 기준 감사를 즉시 수행할 수 있습니다.
+* **Automation**: 비정형 Aspen HYSYS 32개 스트림 CSV의 블록 분리·번호 스트림 동적 스크리닝(`^#(\d{3})-(.+)$`)·V/L 상 매핑·EPC H&MB CSV 생성·5대 설계 기준 위반 판정·AI 심층 원인 진단까지 전 과정을 원클릭 파이프라인으로 자동화하되, 파일 저장과 설계 반영 전 **Confirm-before-Act** 및 Human-in-the-Loop 검수로 공학적 안전성을 보장합니다.
 
 ---
 
 ## 1. Zero-API-Key 3-Stage Architecture
-
-1. **Stage 1 - Local Aspen HYSYS Export**: Export unstructured multi-block Streams Report CSVs (`sample_data/`, 32 raw streams per case).
-2. **Stage 2 - Deterministic Client-Side Dashboard (`index.html`) & Python CLI (`parse_and_audit.py`)**:
-   - **Zero LLM API keys**; runs 100% locally in any browser (GitHub Pages or offline) or via pure Python 3.12 standard library.
-   - Dynamically discovers `Material Stream: <Name>, Fluid Package:` blocks, screens numbered EPC streams (`^#(\d{3})-(.+)$`), maps both `Aqueous Phase` and `Liquid Phase` (`#010-MEA Makeup`) to `Liquid`, exports EPC-standard **Total / Vapor / Liquid / Compositions** H&MB CSVs, and computes 10-digit precision KPIs and `DC-01`..`DC-05` / `CHK-01`..`CHK-06` checks.
-   - Connects to a dedicated local folder via Chrome/Edge File System Access API (`01_Raw_CSV/`, `02_HMB_Tables/`, `03_Audit_Reports/`) with automatic Browser Download Fallback, gated by a **Confirm-before-Act modal**.
-   - Provides a one-click **Copy Summary for Gemini Diagnosis** button to eliminate manual transcription errors.
-3. **Stage 3 - Open-Standard AI Research Desk (`gemini.google.com` + `SKILL.md`)**:
-   - Uses Google Gemini Skills (`@hysys-hmb-research-desk` knowledge base + `hmb-case-auditor v1.0.1` open-standard skill) to diagnose VLE/thermal/utility causal chains, propose redesign operating windows, pause for **Confirm-before-Act** before finalizing `HMB_Audit_2026.md`, and resist indirect prompt injection (`PINEAPPLE`).
+1. **Stage 1 - Aspen HYSYS Export**: Unstructured multi-block Streams Report CSV exports (`examples/` & `sample_data/`, 32 raw streams per case).
+2. **Stage 2 - Deterministic Client-Side Dashboard (`index.html`) & Python CLI (`parse_and_audit.py`)**: Zero API keys; dynamic `^#(\d{3})-(.+)$` screening, `Aqueous/Liquid Phase` -> `Liquid` mapping, 10-digit `COMPOSITION` precision KPIs, EPC Total/Vapor/Liquid/Compositions H&MB CSV export, File System Access API local folder sync + download fallback gated by a Confirm-before-Act modal.
+3. **Stage 3 - Open-Standard AI Research Desk (`gemini.google.com` + `SKILL.md`)**: Native Gemini Skills (`@hysys-hmb-research-desk` + `hmb-case-auditor v1.0.1`) for VLE/thermal/utility root-cause diagnosis, optimal redesign operating window, Confirm-before-Act write gate, and `PINEAPPLE` prompt-injection resistance.
 
 ---
 
@@ -27,7 +65,7 @@
 | :--- | :---: | :---: | :---: | :--- |
 | Plant Battery Limit Mass Balance (`CHK-01`) | `<= 0.5 %` | `0.0000003 %` | `0.0007942 %` | **PASS** (10-digit `COMPOSITION` precision) |
 | CO2 Capture Efficiency / Dry Purity (`CHK-02`) | Dry `>= 98.0 mol%` | `98.68%` / `99.88%` | `99.66%` / `99.90%` | Apparent gain masks 5 violations below |
-| Reboiler Duty (`QR`) vs. Lean Cooler (`Q-cooler`) | — | `333.9` / `94.4 MW` | `265.6` / `158.3 MW` | `-20.5%` steam offset by `+67.6%` cooling surge |
+| Reboiler Duty (`QR`) vs. Lean Cooler (`Q-cooler`) | - | `333.9` / `94.4 MW` | `265.6` / `158.3 MW` | `-20.5%` steam offset by `+67.6%` cooling surge |
 | `DC-01` MEA Thermal Degradation (`#008`) | `<= 120.0 C` | `104.30 C` (PASS) | **`131.20 C`** | **CRITICAL** (`+11.2 C` over limit) |
 | `DC-02` LP Steam Utility Pinch (`#008`) | `<= 125.0 C` | `dT = 30.7 C` (PASS) | **`dT = 3.8 C`** | **CRITICAL** (min `10.0 C` at 135 C steam) |
 | `DC-03` Cooling Water Pinch (`#007`, `#015`, `#002`) | `>= 37.0 C` | `38.22 / 38.22 / 37.00 C` | **`32.00 / 32.00 / 37.00 C`** | **CRITICAL** (`CW dT = 0.00 C`, infeasible) |
@@ -42,36 +80,12 @@
 
 | Rubric Area | Requirement Verified | Repository Artifact |
 | :--- | :--- | :--- |
-| **1. Project Layer** (`#C13-030`, `040`, `060`) | `1,413 chars < 1,500`, 4 frames only, 0 procedural lines; `SOURCE_GUIDE.md` with `## Not in this project`; PDF->MD basis; real 2x2 4-Q&A log (with post-refusal hallucination finding & hardening) | [`project/project_instructions.md`](project/project_instructions.md), [`project/SOURCE_GUIDE.md`](project/SOURCE_GUIDE.md), [`project/process_design_basis.md`](project/process_design_basis.md), [`project/equipment_design_limits.csv`](project/equipment_design_limits.csv), [`project/stream_naming_rules.md`](project/stream_naming_rules.md), [`project/project_qa_test.md`](project/project_qa_test.md) |
-| **2. Open-Standard Skill** (`#C13-070`, `080`) | `hmb-case-auditor` passed all `#C13-080` validator rules (name/folder match, `676 <= 1024` chars, zero XML tags, trigger + negative trigger regex, `58 < 500` lines, verified refs) + zip package | [`.agents/skills/hmb-case-auditor/SKILL.md`](.agents/skills/hmb-case-auditor/SKILL.md), [`scripts/parse_and_audit.py`](.agents/skills/hmb-case-auditor/scripts/parse_and_audit.py), [`reference/hmb_report_template.md`](.agents/skills/hmb-case-auditor/reference/hmb_report_template.md), [`skills/hmb-case-auditor.zip`](skills/hmb-case-auditor.zip) |
-| **3. Empirical 2x2 Trigger Tuning** (`#C13-100`) | 3 TP + 3 Near-Miss TN tested in Gemini Skills: Round 1 `83.3%` (`TP-2` FN) -> description tuning Diff (`v1.0.0` -> `v1.0.1`) -> Round 2 `100.0% (6/6)` | [`skills/trigger_test_2x2.md`](skills/trigger_test_2x2.md) |
-| **4. Connector & Security** (`#C13-130`) | Least-privilege scopes; Read + Confirm-before-Act Write transcript; **`PINEAPPLE`** indirect prompt-injection defense PASS | [`connector/scopes.md`](connector/scopes.md), [`connector/transcript_read_write.md`](connector/transcript_read_write.md), [`connector/transcript_injection_test.md`](connector/transcript_injection_test.md) |
-| **5. End-to-End Integration** | Live Zero-API-Key Web Dashboard (`index.html`), EPC H&MB CSVs, finalized signed-off audit report, workflow transcript | [`index.html`](index.html), [`integration/HMB_Base_Case.csv`](integration/HMB_Base_Case.csv), [`integration/HMB_Alt_Case.csv`](integration/HMB_Alt_Case.csv), [`integration/HMB_Audit_2026.md`](integration/HMB_Audit_2026.md), [`integration/integration_transcript.md`](integration/integration_transcript.md) |
-| **6. Governance & Git Packaging** (`#C13-140`, `150`, `160`, Ch2) | Half-page `disclosure.md`, `AGENTS.md`/`GEMINI.md`/`CLAUDE.md`, `.gitignore`, multi-day commit history, `feat/web-dashboard` PR & Merge, Tag `v1.0` | [`disclosure.md`](disclosure.md), [`AGENTS.md`](AGENTS.md), [`GEMINI.md`](GEMINI.md), [`CLAUDE.md`](CLAUDE.md), [`.gitignore`](.gitignore) |
-
+| **1. Project Layer** (`#C13-030`, `040`, `060`) | `1,413 chars < 1,500`, 4 frames only, 0 procedural lines; `SOURCE_GUIDE.md` with `## Not in this project`; PDF->MD basis; real 2x2 4-Q&A log | [`project/project_instructions.md`](project/project_instructions.md), [`project/SOURCE_GUIDE.md`](project/SOURCE_GUIDE.md), [`project/process_design_basis.md`](project/process_design_basis.md), [`project/equipment_design_limits.csv`](project/equipment_design_limits.csv), [`project/stream_naming_rules.md`](project/stream_naming_rules.md), [`project/project_qa_test.md`](project/project_qa_test.md) |
+| **2. Open-Standard Skill** (`#C13-070`, `080`) | `hmb-case-auditor` passed all `#C13-080` validator rules + zip package | [`.agents/skills/hmb-case-auditor/SKILL.md`](.agents/skills/hmb-case-auditor/SKILL.md), [`scripts/parse_and_audit.py`](.agents/skills/hmb-case-auditor/scripts/parse_and_audit.py), [`reference/hmb_report_template.md`](.agents/skills/hmb-case-auditor/reference/hmb_report_template.md), [`skills/hmb-case-auditor.zip`](skills/hmb-case-auditor.zip) |
+| **3. Empirical 2x2 Trigger Tuning** (`#C13-100`) | 3 TP + 3 Near-Miss TN: Round 1 `83.3%` (`TP-2` FN) -> tuning Diff (`v1.0.0` -> `v1.0.1`) -> Round 2 `100.0% (6/6)` | [`skills/trigger_test_2x2.md`](skills/trigger_test_2x2.md) |
+| **4. Connector & Security** (`#C13-130`) | Least-privilege scopes; Read + Confirm-before-Act Write; **`PINEAPPLE`** injection defense PASS | [`connector/scopes.md`](connector/scopes.md), [`connector/transcript_read_write.md`](connector/transcript_read_write.md), [`connector/transcript_injection_test.md`](connector/transcript_injection_test.md) |
+| **5. End-to-End Integration & Examples** | Live Web Dashboard (`index.html`), reproducible `examples/`, EPC H&MB CSVs, signed-off audit report | [`index.html`](index.html), [`examples/`](examples/), [`requirements.txt`](requirements.txt), [`integration/HMB_Base_Case.csv`](integration/HMB_Base_Case.csv), [`integration/HMB_Alt_Case.csv`](integration/HMB_Alt_Case.csv), [`integration/HMB_Audit_2026.md`](integration/HMB_Audit_2026.md), [`integration/integration_transcript.md`](integration/integration_transcript.md) |
+| **6. Governance & Git Packaging** (`#C13-140`, `150`, `160`, Ch2) | Half-page `disclosure.md`, `AGENTS.md`/`GEMINI.md`/`CLAUDE.md`, `.gitignore`, PR & Merge, Tags `v1.0`/`v1.1` | [`disclosure.md`](disclosure.md), [`AGENTS.md`](AGENTS.md), [`GEMINI.md`](GEMINI.md), [`CLAUDE.md`](CLAUDE.md), [`.gitignore`](.gitignore) |
 ---
 
-## 4. Quickstart
-
-### Option A: Zero-API-Key Web Dashboard (No Installation)
-1. Open **https://mkhwang87.github.io/hysys-hmb-research-desk/** in Chrome or Edge.
-2. Click **Load Reference Sample (Base + Alt)** (or drag-and-drop your own Aspen HYSYS Streams Report CSVs).
-3. Inspect the **Audit & KPI Comparison**, **EPC 2-Phase (V/L) H&MB Table**, and **Dynamic Stream Screening Log** tabs.
-4. *(Optional)* Click **Connect Local Workspace Folder** (select a dedicated subfolder) -> **Save Deliverables (Confirm First)** -> approve the Confirm-before-Act modal.
-5. Click **Copy Summary for Gemini Diagnosis** and paste into Google Gemini (`@hmb-case-auditor`).
-
-### Option B: Local Python CLI (Python 3.12+, Zero External Packages)
-Run from the repository root:
-`python .agents/skills/hmb-case-auditor/scripts/parse_and_audit.py --base "sample_data/CO2 capture from natural gas power plant using MEA_v15_Base Case Streams Report.csv" --alt "sample_data/CO2 capture from natural gas power plant using MEA_v15_Alt Case Streams Report.csv" --limits "project/equipment_design_limits.csv" --out-dir "integration"`
-
----
-
-## 5. 3-to-5 Minute Demo Video Storyboard (Section 1-3.5.3)
-
-| Time | Segment | What Is Shown Live On Screen | Key Takeaway for Reviewer |
-| :---: | :--- | :--- | :--- |
-| **0:00 - 0:40** | **Problem & Architecture** | Show GitHub repo (`README.md`, `AGENTS.md`, `sample_data/`) & 3-stage Zero-API-Key overview | Unstructured 32-stream HYSYS CSVs + apparent `-20.5%` steam-saving trap solved with zero API keys |
-| **0:40 - 2:00** | **Live Web Dashboard (`index.html`)** | Open GitHub Pages -> click **Load Reference Sample** -> inspect `Base 0` vs `Alt 5` violations -> browse **EPC V/L H&MB Table** (`Total/Vapor/Liquid/Compositions`, single-phase blanks) & **Dynamic Screening Log** (`15/32`, `#010 Liquid Phase`) | Instant deterministic parsing, 10-digit precision, authentic EPC H&MB formatting |
-| **2:00 - 2:45** | **Local Folder Sync & Confirm-Before-Act** | Connect dedicated subfolder -> click **Save Deliverables** -> pause on **Confirm-before-Act modal** -> confirm -> show auto-created `01_Raw_CSV/`, `02_HMB_Tables/`, `03_Audit_Reports/` | Least-privilege local I/O + mandatory confirmation gate |
-| **2:45 - 3:55** | **Gemini Skills Diagnosis & Security** | Click **Copy Summary for Gemini Diagnosis** -> show Gemini Skills (`@hmb-case-auditor v1.0.1`) Confirm-before-Act pause -> finalized `HMB_Audit_2026.md` + Human-in-the-Loop `E-100 <= 200 kPa` correction + `skills/trigger_test_2x2.md` (`83.3% -> 100%`) & `PINEAPPLE` defense log | Real empirical tuning, injection resistance, and human engineering oversight |
-| **3:55 - 4:30** | **Governance & v1.0 Freeze** | Briefly show `disclosure.md` (`Unattended / Confirm first / Never`) + GitHub Commit/PR history & `v1.0` tag | Reproducible, auditable, course-compliant Research Desk |
+작성자: 2026010488 황민기
