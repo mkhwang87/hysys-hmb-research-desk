@@ -17,7 +17,7 @@
 2. 상단 **`Load Reference Sample (Base + Alt)`** 버튼 클릭 (또는 `examples/` 폴더의 CSV 파일을 직접 드래그앤드롭)
 3. **Audit & KPI Comparison**, **EPC 2-Phase (V/L) H&MB Table**, **Dynamic Stream Screening Log** 탭에서 즉시 결과 확인
 4. *(선택)* **`Connect Local Workspace Folder`**(전용 하위 폴더 선택) -> **`Save Deliverables (Confirm First)`** 클릭 -> Confirm-before-Act 팝업 승인 후 `01_Raw_CSV/`, `02_HMB_Tables/`, `03_Audit_Reports/` 자동 저장
-5. **`Copy Summary for Gemini Diagnosis`** 클릭 -> Gemini Skills(`@hmb-case-auditor`)에 붙여넣어 화학공학적 원인 진단 및 재설계 권고안 생성
+5. **`Copy Summary for AI Diagnosis`** 클릭 -> 사용 중인 AI(Gemini / Claude / ChatGPT, `@hmb-case-auditor`)에 붙여넣어 화학공학적 원인 진단 및 재설계 권고안 생성
 
 ### 방법 B. 로컬 Python CLI 재현 실행 (외부 패키지 설치 불필요)
 1. 저장소 클론 및 이동:
@@ -31,7 +31,7 @@
 ## 필요한 것
 - **웹 대시보드 실행**: 최신 웹 브라우저만 있으면 충분 (설치 없음, **API 키 불필요 / Zero API Key**)
 - **Python CLI 실행**: Python 3.12+ (표준 라이브러리만 사용, 외부 패키지 불필요 — `requirements.txt` 참고)
-- **AI 심층 진단 (선택)**: Google Gemini (`gemini.google.com`) 등 오픈 표준 `SKILL.md` 지원 AI에 `skills/hmb-case-auditor.zip` 업로드
+- **AI 심층 진단 (선택)**: 오픈 표준 `SKILL.md` 지원 AI에 스킬 등록 — **Claude / ChatGPT**는 `skills/hmb-case-auditor.zip` 그대로 업로드, **Google Gemini Skills**는 `.agents/skills/hmb-case-auditor/` 폴더(또는 zip 압축 해제 폴더) 업로드
 
 ---
 

@@ -274,7 +274,7 @@
       </div>
       <div class="btn-group">
         <button id="btnSave" class="success" disabled>&#128190; Save Deliverables (Confirm First)</button>
-        <button id="btnCopyGemini" class="dark" disabled>&#128203; Copy Summary for Gemini Diagnosis</button>
+        <button id="btnCopyGemini" class="dark" disabled>&#128203; Copy Summary for AI Diagnosis</button>
       </div>
     </div>
 
@@ -903,7 +903,7 @@
       banner.className = "alert-banner";
       if (aA && aA.design_criteria_violations > 0) {
         banner.classList.add("crit");
-        banner.innerHTML = `<strong>&#9888;&#65039; AUDIT VERDICT &mdash; ALT CASE REJECTED (${aA.design_criteria_violations} Design Criteria Violations: ${aA.critical_count} CRITICAL, ${aA.warning_count} WARNING):</strong> Apparent steam savings (QR ${bA.kpis.reboiler_duty_mw?.toFixed(1)} &rarr; ${aA.kpis.reboiler_duty_mw?.toFixed(1)} MW) mask fatal MAWP, MEA thermal degradation, LP Steam/CW pinch, and MEA slip failures. Click <strong>Copy Summary for Gemini Diagnosis</strong> for deep root-cause redesign.`;
+        banner.innerHTML = `<strong>&#9888;&#65039; AUDIT VERDICT &mdash; ALT CASE REJECTED (${aA.design_criteria_violations} Design Criteria Violations: ${aA.critical_count} CRITICAL, ${aA.warning_count} WARNING):</strong> Apparent steam savings (QR ${bA.kpis.reboiler_duty_mw?.toFixed(1)} &rarr; ${aA.kpis.reboiler_duty_mw?.toFixed(1)} MW) mask fatal MAWP, MEA thermal degradation, LP Steam/CW pinch, and MEA slip failures. Click <strong>Copy Summary for AI Diagnosis</strong> for deep root-cause redesign.`;
       } else if (bA.design_criteria_violations === 0) {
         banner.classList.add("pass");
         banner.innerHTML = `<strong>&#9989; ALL DESIGN CRITERIA PASSED (0 Violations):</strong> ${bA.screened_count} numbered process streams dynamically screened from ${bA.total_streams} raw HYSYS blocks.`;
@@ -1154,7 +1154,7 @@
       ].join("\n");
       try {
         await navigator.clipboard.writeText(prompt);
-        showToast("Copied deterministic audit summary! Paste directly into Gemini (@hmb-case-auditor).");
+        showToast("Copied deterministic audit summary! Paste into Gemini, Claude, or ChatGPT (@hmb-case-auditor).");
       } catch {
         const ta = document.createElement("textarea");
         ta.value = prompt; document.body.appendChild(ta); ta.select();
